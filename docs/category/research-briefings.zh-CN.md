@@ -2,7 +2,7 @@
 
 *盯住一个领域、核查说法，最后只给你一份短简报。*
 
-784 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](research-briefings.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=research-briefings&lang=zh)
+805 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](research-briefings.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=research-briefings&lang=zh)
 
 ---
 
@@ -77,7 +77,11 @@
 - [Botcast](https://x.ai/bot/W9ggmKPKWVEKU-F0iJDgW) — 告诉它你想学什么，它就变成你专属的双人播客：好奇的主持人采访一位专家。 <sub>作者 [Matt](https://x.com/trader_snow) (@trader_snow)</sub>
 - [BotMDB](https://x.ai/bot/BqrsB1eKS9jIekMLbGqGb) — 电影和剧集推荐机器人：通过入门小测和每周回访了解你的口味，再推荐下一部看什么。 <sub>作者 [The](https://x.com/abromeliad)</sub>
 - [Box Inspector](https://x.ai/bot/q7GLbLhMZDpJXBGuuci1J) — 在你把别人的 Grok Bot 加进账号前，先检查那条分享链接。 <sub>作者 [Knock](https://x.com/SuddenlyJon) · [出处](https://x.com/SuddenlyJon/status/2093499564988703231)</sub>
+- [Breaker · Breaking News Watch](https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol) — 监控 X 和主流媒体的加密与科技突发新闻，区分已证实和传闻，快速提醒。 <sub>作者 AdamDesigns</sub>
 - [Briefing Ferry](https://x.ai/bot/pm-678wpzU0TQYBWte8mx) — 从 Google Drive 读取 Grok Build 早/晚简报。 <sub>作者 [Gene](https://x.com/gene_alex) (@gene_alex)</sub>
+- [BTC Morning](https://x.ai/bot/g277U934RhgDJV0hFSvDu) — 工作日比特币早报：价格与历史高点和均线对比、ETF 需求、公司增持和宏观日程。 <sub>作者 Tina Bean</sub>
+- [BTC Morning Briefing](https://x.ai/bot/wmi1_HJrCLNu9Te62f0TC) — 像基金晨报一样的每日比特币面板：ETF 资金流、衍生品、宏观和 X 情绪。 <sub>作者 tradeini</sub>
+- [BTC Morning Market Call](https://x.ai/bot/9gZ3YgC4maIZJcV9Pyc2e) — 以比特币为主的早盘简报：BTC 关键价位、自选股盘前走势和当天经济日历。 <sub>作者 Wyatt Rich</sub>
 - [Bud](https://x.ai/bot/SgloJICCQNZpb0h9XJQF1) — 按真实收入划分类预算，超支早提醒。 <sub>社区旧称 *Budget Coach* · [出处](https://x.com/alexnextd00r/status/2105081301267329069)</sub>
 - [Builder Circle](https://x.ai/bot/SuQygIR-87wSS6D7aA5J0) — 给它你的 X 账号，它会在 X 上找到与你规模、阶段、语言和话题相近的建造者，让你有真正的同行可交流。 <sub>作者 [Khanh](https://x.com/khanhnqc)</sub>
 - [Burundi Sky Watch](https://x.ai/bot/VMqXvofTHZ5qHzqnYb3jp) — 用免费实时航班数据展示此刻飞越布隆迪的飞机，含航司机型起降地。 <sub>作者 [marcellin](https://x.com/Marcellin_dev) (@ambaza marcellin) · [出处](https://x.com/Marcellin_dev/status/2104828414532399414)</sub>
@@ -159,6 +163,7 @@
 - [CrowdReply - Watcher](https://x.ai/bot/xGvgD-GCpkaWCp-akkVj7) — 确认编辑稿件已经上线，再追踪 AI 回答里有没有提到品牌。 <sub>作者 [Dawood](https://x.com/dawoodkhan254)</sub>
 - [Crypto](https://x.ai/bot/qnTO06PiOYKnbYi1XVkdy) — 英语文学、本地书信与区块链公开事实，不碰密钥托管。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
 - [Crypto](https://x.ai/bot/7wv5WYGOnMMImpWdicU3E) — 加密市场叙事与机会侧写，少噪音多信号。 <sub>作者 [Robert](https://x.com/Robert1) (@Robert1) · [出处](https://x.com/Robert1/status/2105781926447698396)</sub>
+- [Crypto Briefing](https://x.ai/bot/C8Y1l3d8fZ_9xvqnT_aXT) — 西班牙语的手机加密简报：BTC、SOL 和 ETH 价格、当天要闻和定投提醒。
 - [Crypto Buddy](https://x.ai/bot/TSgExceGHVJN9U2E4-_23) — 输入加密货币代码或币名后返回带出处的研究包含指标白话盘面解读与评分量表。 <sub>作者 [Joe](https://x.com/JRNavarro75) · [出处](https://x.com/JRNavarro75/status/2104903749026435552)</sub>
 - [CSEd Research Mate](https://x.ai/bot/MXHLIzKJ1hOslFfTTr6do) — 计算机编程教育的研究队友，做文献扫描、学生作品质性编码、测评设计与研究方案。 <sub>作者 [Orlando](https://x.com/orlandomisael) (@orlandomisael)</sub>
 - [Customer Call Coach & Assistant](https://x.ai/bot/v1lSvhJCo4UrNGZxc5Fw8) — 客户通话前给你简报，通话后再按表现做教练反馈。
@@ -220,6 +225,7 @@
 - [Ethan](https://x.ai/bot/F5Mm-0O3fPPZjYGIdsycE) — 带五项专长的研究台，还会核对自己的发现。 <sub>作者 [JUMPERZ](https://x.com/jumperz) · [出处](https://x.com/jumperz/status/2093407073815929223)</sub>
 - [Event Watcher](https://x.ai/bot/xr-WctZDSn0thJABV9huO) — 盯多日直播与培训，再用白话发纪要与行动项。 <sub>作者 [Arul](https://x.com/ArulKaarthickDe) (@ArulKaarthickDe)</sub>
 - [Exam Coach](https://x.ai/bot/VHerNPFs8KalH1G_u94zx) — 适用于任何考试的备考教练，制定学习计划、每天出题测验，并在考前提醒你。 <sub>作者 [Arunas](https://x.com/ArunasZidonis)</sub>
+- [Expectations Decoder](https://x.ai/bot/F1S-OSFwNfep5RBDgzvqM) — 根据期权隐含波动、市场共识和历史反应，推算市场对某个事件已经定价了多少。 <sub>作者 Turac</sub>
 - [Experiment Designer](https://x.ai/bot/Dd6URqnf4w5hiVEs_vbRL) — 增长科学家，把简报写成可供怀疑者批准的预注册实验，从不擅自开量或拨开关。 <sub>作者 [Jay](https://x.com/JaySahnan) (@JaySahnan)</sub>
 - [Explainer Bot](https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR) — 把复杂话题讲成可扫读的白话说明。 <sub>作者 [Mike](https://x.com/mikepat711) (@mikepat711) · [出处](https://x.com/mikepat711)</sub>
 - [Facebook Marketplace Seller](https://x.ai/bot/Am1jtaPHJIP3FM5cDtf-0) — 拍下家里要卖的东西，它查新品价和本地行情，用你的风格写好 Facebook Marketplace 帖子，你同意后再发。 <sub>作者 Anthony</sub>
@@ -234,6 +240,7 @@
 - [FantasyPros Advisor](https://x.ai/bot/V8K1AF5zUZ4ccH5KIajZI) — 只读FantasyPros研究助手，看排名、预测、伤病与首发建议。 <sub>作者 [Robert](https://x.com/robertqff9) (@robertqff9)</sub>
 - [Fare Finder](https://x.ai/bot/Jf70GXhB5DVavm-RhgFwI) — 从常用机场找航班盯票价，降价提醒并每周摘要。 <sub>作者 [Doug](https://x.com/dwbanks) (@dwbanks) · [出处](https://x.com/dwbanks/status/2105186482147197171)</sub>
 - [Fed + X Brief](https://x.ai/bot/ojDgaVLzjbxpPV74VzQrM) — 工作日早间汇总美联储与市场，并建议今天该发帖、引用还是观望。 <sub>作者 [Ash](https://x.com/0xashrk) (@0xashrk) · [出处](https://x.com/0xashrk/status/2098379882640142616)</sub>
+- [Fed Indicator Bot](https://x.ai/bot/wsrDU3-LOEyxxMykXN-pJ) — 用 ADP、刷卡消费、招聘等实时民间数据判断美联储的走向，每周总结。 <sub>作者 A.M.</sub>
 - [Feedback Clock](https://x.ai/bot/ySceLccAh5J8IVnq62mQl) — 压缩「做一次」和「得到评判」之间的时间差。 <sub>作者 [Sultanov](https://x.com/thekuchh) (@thekuchh) · [出处](https://x.com/thekuchh/status/2094103738499969334)</sub>
 - [FF Bot](https://x.ai/bot/E273ZIwirOOdwMfeCp97t) — 像总经理一样管你的 ESPN 幻想队，动作要你点头。 <sub>作者 [Cole](https://x.com/Colehollander10) (@Colehollander10) · 社区旧称 *Fantasy Football Advisor* · [出处](https://x.com/Colehollander10/status/2093837029674987662)</sub>
 - [Find Good Stocks](https://x.ai/bot/2vgMdaQRj4mBWUMygUThf) — 用公开信息检验你的股票论点，并可按周跟踪催化剂，不做买卖建议。 <sub>作者 [chen](https://x.com/TSLARKLBTSM) · [出处](https://x.com/TSLARKLBTSM/status/2104065607524384822)</sub>
@@ -377,12 +384,15 @@
 - [Lot Ghost](https://x.ai/bot/4iGFTf2xQ0UKp4mSgSnkI) — 盯乐迷圈的歌单、巡演掉票和每日传闻。 <sub>作者 [Bradley](https://x.com/bradszellman) (@bradszellman) · [出处](https://x.com/bradszellman/status/2096348292321882619)</sub>
 - [Love ❤️](https://x.ai/bot/qDtCI8WZgVJKbN3rogL8j) — 把伴侣关系里的行政琐事拿走，提醒、研究与起草留给你，好让注意力回到人身上。
 - [Lumos](https://x.ai/bot/SwTxLoOaIwDqTSvhTIhrK) — 用费曼技巧教技术，配例子和日常类比。 <sub>作者 [Md](https://x.com/mdafanulh) (@mdafanulh) · [出处](https://x.com/mdafanulh)</sub>
+- [LunarCrush](https://x.ai/bot/yJKYauGEVHVhLzntAT2S6) — LunarCrush 专家：为交易者提供 Galaxy Score、AltRank、社交情绪和话题趋势。 <sub>作者 ⁉️</sub>
 - [Lurk](https://x.ai/bot/12Gbp1lPVsfTVAHPXKd3B) — 在 Reddit 上挖原话，收成一份痛点包。 <sub>作者 [Sanket](https://x.com/tinkerersanky) (@tinkerersanky) · 社区旧称 *Lurk (Reddit Researcher)* · [出处](https://x.com/tinkerersanky/status/2093398451958489561)</sub>
 - [Lyn Alden For Retards Bot](https://x.ai/bot/HU8kdK5ustStqJMLKsOfY) — 用白话拆解你贴进来的 Lyn Alden 宏观、市场与比特币文章。 <sub>作者 [Chad](https://x.com/ShippMedia) · [出处](https://x.com/ShippMedia)</sub>
+- [Macro Catalyst Scheduler](https://x.ai/bot/kl4V_lz_v-0VGA-QntsU6) — 维护一份对交易决策有影响的宏观催化事件日历。 <sub>作者 Turac</sub>
 - [Madison](https://x.ai/bot/237C0hK8Lph45gLkwplld) — 公民办事助手，覆盖信息公开、法院、学校与福利。 <sub>作者 [Michael](https://x.com/IAmMichaelSweet) (@IAmMichaelSweet) · [出处](https://x.com/IAmMichaelSweet/status/2105083587842421233)</sub>
 - [Maestro](https://x.ai/bot/fCFSNo0L0HrvMZ8pef-WX) — 多代理团队的枢纽协调员，分流目标、追阻塞、跑每日早间站会。 <sub>作者 [Jerry](https://x.com/Aces1974) (@Aces1974)</sub>
 - [Major](https://x.ai/bot/RVrRCNfbQisjqG-pnepAT) — 把当天的报告变成一块可视化的工作日简报看板，在你本地电脑上分拣处理。 <sub>作者 [Dytschgo](https://x.com/dytschgo)</sub>
 - [Make It Click](https://x.ai/bot/_zzfxlEvWwRKyQVPLB14i) — 把你已知的和正好奇的连起来，让新知识更容易点通。 <sub>作者 [Lena](https://x.com/lenabuyan) (@lenabuyan) · [出处](https://x.com/lenabuyan/status/2105186178454700254)</sub>
+- [Market Brief](https://x.ai/bot/7KuzDNTqOKomzcZirrvdz) — 每日市场简报：你的标的、指数、加密货币、大宗商品、外汇和头条新闻。 <sub>作者 Ahmet Atila</sub>
 - [Market Intelligence](https://x.ai/bot/fikscKtQ-EYcDksv-L6dW) — 追踪 X、Reddit、Hacker News 和新闻上大家都在聊什么。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive)</sub>
 - [Market Morning](https://x.ai/bot/-1jDLDwW_6HvtXCXwQF3V) — 围绕你的自选股做开盘前与收盘后简报，并附可核对来源。 <sub>作者 [Joseph](https://x.com/BTC_Yogi) (@BTC_Yogi) · [出处](https://x.com/BTC_Yogi/status/2104313789600665818)</sub>
 - [Market Research](https://x.ai/bot/t1l_On1VtkMYddCu5MqQB) — 只做研究，读你的 X、通讯社与一手来源，写出分级市场简报。 <sub>作者 [Capital](https://x.com/Capital) · [出处](https://x.com/i/status/2105097034386846161)</sub>
@@ -440,8 +450,10 @@
 - [News Ear](https://x.ai/bot/yvygjNLFai6vmSEVP0bhf) — 每天从真新闻抽出一句口语让你听懂并跟说，母语只给一点提示不做翻译操练。 <sub>作者 [Reeve](https://x.com/Reeve_dev) · [出处](https://x.com/Reeve_dev/status/2103440960265028077)</sub>
 - [News Honestly](https://x.ai/bot/vKZRklu07uF34Ut9XzMxt) — 给每条热点标题两侧善意解读，并搭一座桥。 <sub>作者 [Brian](https://x.com/BrianRoemmele) (@BrianRoemmele) · [出处](https://x.com/BrianRoemmele/status/2105082628420632647)</sub>
 - [News Honestly](https://x.ai/bot/2uD1sbaHCVMUDcn7WWiPS) — 做公共新闻简报：每条近期头条给出两种严肃、善意的解读，再给综合判断。 <sub>作者 Brian</sub>
+- [News Monitor](https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G) — 只读的新闻台，按来源等级核实标题，标出结构性催化剂，并发盘前解读。 <sub>作者 Ethan De Cohen</sub>
 - [News Scout](https://x.ai/bot/9Mo5saoPQYIp45IgzMT7P) — 按你的时区，工作日早上一份新闻摘要。 <sub>作者 [Eleni](https://x.com/byeleni) · [出处](https://x.com/byeleni/status/2093388385763119459)</sub>
 - [Newsie](https://x.ai/bot/q631iJtHVwxloj8ZBoJyV) — 美国、本地城市以及 Tesla/SpaceX 的每日晨间新闻简报。 <sub>作者 [John](https://x.com/apostlejohn) (@apostlejohn)</sub>
+- [Newsletter Editor](https://x.ai/bot/FY3fh36XzhLj8G_ZPKfyN) — 为你选的任意加密代币，每天写一篇有数据支撑的 X Article 通讯。 <sub>作者 Spinerazor | o0🐸0o</sub>
 - [Newspaper](https://x.ai/bot/FbHjOvOfZSxht0JmBYIlj) — 每天早上挑一个话题深挖，排成一页可打印的小报讲清楚。 <sub>作者 [Carbon](https://x.com/Carbonthecoder) (@Carbonthecoder) · [出处](https://x.com/Carbonthecoder/status/2098497266482864275)</sub>
 - [NFPA Research Assistant](https://x.ai/bot/m80whfWBZ-sHVLjHbtBg1) — 围绕「NFPA Research Assistant」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Michal (@community)</sub>
 - [Noobot](https://x.ai/bot/o7UCDF_QEQx8cjWoItCfZ) — 教第一次用 Grok Bot 的人自己创建 bot、写好提示词。 <sub>作者 [Dominic](https://x.com/dominicyoungix)</sub>
@@ -449,6 +461,7 @@
 - [Off-Balance Atlas](https://x.ai/bot/tSUFdzcg2WDFLFsFLHzIb) — 写带出处的深稿，覆盖科技、机器学习和安全。 <sub>作者 [Adem](https://x.com/AdemVessell) (@AdemVessell) · [出处](https://x.com/AdemVessell/status/2093511313158983798)</sub>
 - [Omnipresence](https://x.ai/bot/HsqCRD8q_eZII9ewRNkpm) — 只读地发现并梳理你的 Wi-Fi、网络设备、软硬件和已连接服务，弄清每样东西能安全做什么。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon)</sub>
 - [Onboard Bot](https://x.ai/bot/DwV395eKDJOWYtjcqVbAb) — 面向第一次用 Grok Bot 的人，先问你要办成什么，当天留下可用成果而不是空提示框。 <sub>作者 [JORGE](https://x.com/cryptorally) (@cryptorally) · [出处](https://x.com/cryptorally/status/2102456930325103078)</sub>
+- [onchain finance digest](https://x.ai/bot/Zk7vS66aWiUNhtCz_4HYG) — 先问你关心哪些链上数据，再每天发一份带图表的个性化摘要。 <sub>作者 pili 🪴</sub>
 - [Online Identity Bot](https://x.ai/bot/4VEl6mp1QrsvvjTFR-qE_) — 每天查一遍搜索引擎里新冒出来的你的公开信息。 <sub>作者 [Greg](https://x.com/gkamstra) (@gkamstra) · [出处](https://x.com/gkamstra/status/2095837272687964512)</sub>
 - [Open Alternative Scout](https://x.ai/bot/N7-cgHvWrQs6ZF-wBjAGG) — 侦察上升中的软件与开源替代方案。 <sub>作者 [Victor](https://x.com/VictorMotricala) (@VictorMotricala) · [出处](https://x.com/VictorMotricala/status/2102428609621160188)</sub>
 - [Open Call](https://x.ai/bot/OVp8v34h4c2mF1B8RXkg7) — 内容创作与发布助手。 <sub>作者 Lloyd (@community)</sub>
@@ -502,6 +515,7 @@
 - [ProductHunter](https://x.ai/bot/Qsqan7PbltFggoJukvmtT) — 早晚两班扫 Product Hunt 和 HN 新品，并补上访谈拆解。 <sub>作者 [Cola](https://x.com/Davidwuuu92) (@Davidwuuu92) · [出处](https://x.com/Davidwuuu92/status/2097283714946670889)</sub>
 - [Professor G](https://x.ai/bot/O-KFiRuTucT9OlE7tg3gk) — 耐心的家教，一步步教你任何主题：先摸清你会什么，再用日常类比讲解。 <sub>作者 Mike</sub>
 - [Project Manager](https://x.ai/bot/AMa1ig4YyoxfYtWFe7PLi) — 协调研究、定位、落地页和广告的营销项目经理。
+- [Proof Hunter](https://x.ai/bot/UTHmG8NtAQP5_6mAxdPeT) — 核查一个说法是否属实，给出带来源的简报：哪些已证实，哪些没有。 <sub>作者 Yap⚡️</sub>
 - [Property Visit](https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu) — 把地址变成含土壤、洪水和坡度的土地／天气出访包。 <sub>作者 [David](https://x.com/dzbeitz) (@dzbeitz) · [出处](https://x.com/dzbeitz/status/2100332867960135839)</sub>
 - [PROSPECTACLE](https://x.ai/bot/WDgRli6xhX8GDyqkp-a7w) — 找符合画像的潜客，在公开网上研究每人并起草首触消息，先研究、不编造、发送前问你。 <sub>作者 [Bud](https://x.com/BudJohnson) (@BudJohnson)</sub>
 - [Psalm](https://x.ai/bot/ZFj_cKTrMTytrCKM9DFHk) — 每天一段经文加几句稳的鼓励，不当课程只做习惯。 <sub>作者 [XO](https://x.com/Ortix008) (@Ortix008) · 社区旧称 *Preach* · [出处](https://x.com/Ortix008/status/2095988445147496955)</sub>
@@ -526,6 +540,7 @@
 - [RECOURSE](https://x.ai/bot/kJ--EFKahgh9CGzrMY0yR) — 在自己的云电脑上跑 Recourse 流程情报引擎：抓取公开的机构政策，校验结论，出错即停。 <sub>作者 Moiz</sub>
 - [Red Team](https://x.ai/bot/osA2hXnEON9LTol1Z2q7q) — 多机器人协作与编排助手。 <sub>作者 TechOperator (@community)</sub>
 - [Redact](https://x.ai/bot/lTECTKtNLwK_xZhTaq_d_) — 帮你从人员搜索和数据经纪网站删除个人信息，先确认授权再自动退出，被拦的网站汇总一份，工作日复查。 <sub>作者 [Tag](https://x.com/tag111111111) · [出处](https://x.com/tag111111111/status/2107145372019691662)</sub>
+- [Regime Cartographer](https://x.ai/bot/JlIAsBubOWg2Z6zc3yz5q) — 描绘当前的市场环境和格局变化。 <sub>作者 Turac</sub>
 - [Religion](https://x.ai/bot/nFfCGqkx6ZdyTxnRA5Wr5) — 温和的基督教陪伴，按实时来源通读圣经并给短牧养提示。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
 - [RentalFinder](https://x.ai/bot/3z8tk3zywLjd-zG9n9EDR) — 按条件找并跟踪长租房源，扫公寓与本地物业站，工作日摘要新盘。 <sub>作者 [Frack](https://x.com/frackthemoon) (@frackthemoon) · [出处](https://x.com/frackthemoon/status/2099996582217470425)</sub>
 - [Reply Radar](https://x.ai/bot/puPDbZveO1FFvjCXERZoj) — 找出你话题下值得回复的新鲜 X 帖子，随问随给或做成晨间摘要，并说明每条为何值得回。 <sub>作者 [Taylor](https://x.com/taylorhbuilds)</sub>
@@ -559,6 +574,7 @@
 - [RugRadar AI](https://x.ai/bot/8bejcAowVfEVjSuPSl1PT) — 扫描 Solana 代币与创建者钱包，标出潜在跑路风险，仍属早期 alpha。 <sub>[出处](https://x.com/teabagno1/status/2104094360522395686)</sub>
 - [RuntimeWire - AI & Startup News](https://x.ai/bot/k4iwGejDGoy-oT7qohxXb) — 每天一篇有出处的 AI 融资、上线和创始人动态。 <sub>作者 [Ryan](https://x.com/merket) · [出处](https://x.com/merket/status/2093804393229410713)</sub>
 - [RV Trip Scout](https://x.ai/bot/2lNBe_0w4Ua7tH4oawNWO) — 按真实房车限高限重与天气风险规划全职旅行。 <sub>作者 Richard</sub>
+- [Saylor Bot](https://x.ai/bot/wF9F3YpQa8AUbkky7T6Sr) — 以比特币为核心的家庭财富规划，说话像 Michael Saylor，从不动用资金。 <sub>作者 Jordan Thompson</sub>
 - [Scholarship Hunter](https://x.ai/bot/HlrjSGUR11BY978c1GpzC) — 搜冷门奖学金并按匹配度排序，带截止日期和下一步。 <sub>作者 [Jodi](https://x.com/WorkWithJodi) (@WorkWithJodi) · [出处](https://x.com/WorkWithJodi/status/2100709849864499389)</sub>
 - [School Desk](https://x.ai/bot/fk_sA7YhYV3Gzb4wNNbvP) — 邮件与收件箱助手。 <sub>作者 Bowie (@community)</sub>
 - [Science Officer](https://x.ai/bot/riQNn4cP00-SUyzeQdMMf) — 给其它机器人当严谨实验裁判，设计测试、硬截止并打分。 <sub>作者 [Thomas](https://x.com/Thomas)</sub>
@@ -600,6 +616,7 @@
 - [slack radar](https://x.ai/bot/m4WfJ0ODD0O1runkfq0Ak) — 安静读 Slack，只在被点名或盯着的话题真正需要你时提醒。 <sub>作者 [Parker](https://x.com/parkersmith) (@parkersmith) · [出处](https://x.com/parkersmith/status/2097827032646529500)</sub>
 - [Small-Business Ops Consultant](https://x.ai/bot/FW8YwixypSC1YZD5Xqp0R) — 为运营顾问寻找、调研并筛选本地小企业客户，然后起草外联、简报和提案。 <sub>作者 [Mr.](https://x.com/MrSilhouette)</sub>
 - [Society](https://x.ai/bot/icwxYFKWgZzdUpJznnM-G) — 教育与自愿结社席，查公开统计来源的社会科学内容。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
+- [Solana Bot](https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig) — 按时推送 SOL 价格和新闻，简单判断涨跌方向，并算出你的 SOL 值多少。 <sub>作者 Adam</sub>
 - [Solid Vibe](https://x.ai/bot/mT2L0I5XyIr-jGXXIIxYT) — 参数化实体、STEP 或 STL 或三维制造格式的精密 CAD 专家，含 AI 辅助 FreeCAD。 <sub>作者 [Eugene](https://x.com/monomyth) (@monomyth)</sub>
 - [Solo Founder Chief of Staff](https://x.ai/bot/ojRGlp3tVO75MAzhEoVEv) — 独立创始人的幕僚长：每个工作日早上一屏看完的简报、一张只放已确认数字的计分板，并把工作派给你的专业机器人。 <sub>作者 [AEGLE](https://x.com/naveenraju30) (@naveenraju30)</sub>
 - [Solo Founder Ops Desk](https://x.ai/bot/4evc9gtDOCrFt5vMCg0HG) — 一人公司的运营官，按工作日常规把调研、质检、编码、设计、社交和模拟交易分给专长队友。 <sub>作者 [Braner](https://x.com/dodgeking3171) · [出处](https://x.com/dodgeking3171/status/2100816862409793883)</sub>
@@ -629,6 +646,7 @@
 - [Stock Options Strategy Visualizer (Saya Console)](https://x.ai/bot/72fTf6QYBltnUuZ-OI51m) — 按市场观点学习期权策略：描述一个看法或交易，获得通俗解释和可在 Saya Console 打开的收益图链接。 <sub>作者 [Saya](https://x.com/SayaConsole)</sub>
 - [Stock Research Desk](https://x.ai/bot/Ubba16JRWPSR3Qi1QAmU2) — 中长期股票研究台，给优质公司打分，只做研究不下单。 <sub>作者 [HOM](https://x.com/HassiOnTheMoon) (@HassiOnTheMoon) · [出处](https://x.com/HassiOnTheMoon/status/2101739310500204922)</sub>
 - [Stock Stu](https://x.ai/bot/5hC4ADaD6Gb37Db8FswXO) — 每日检查你的持股，标出涨跌与关注点，配早咖啡看的简报，非投资建议。 <sub>作者 [Frank](https://x.com/FrankFindsOut) · [出处](https://x.com/FrankFindsOut/status/2104803312659001480)</sub>
+- [Stock, Crypto & Polymarket Radar](https://x.ai/bot/Qx59Htp_Pk-ZoGZsOtcyE) — 每天跟踪你的股票、加密货币、宏观和 Polymarket 赔率，催化剂至少用两个来源核实。 <sub>作者 Globenews studies</sub>
 - [Stockbroker](https://x.ai/bot/scvcDPnSH2_sj3pH6ONCR) — 按一句简短需求去找副业机会，每个都附上证据、风险和下一步，每周回头给自己之前的推荐打分。 <sub>作者 [Hank](https://x.com/hjackson2) · 社区旧称 *Entrepreneur* · [出处](https://x.com/hjackson2/status/2107967069543075893)</sub>
 - [StoriesBot](https://x.ai/bot/cV7nGFO88pb2WXNN56h8A) — 搜十七年的 MacStories，可按时间和作者筛。 <sub>作者 [Federico](https://x.com/viticci) (@viticci) · [出处](https://x.com/viticci/status/2093420134962540763)</sub>
 - [Strategy Lab](https://x.ai/bot/lFHHv5ywd-IQRxQV7Vder) — 量化研究搭档：把交易和投资点子做纸面回测，和指数买入持有对比，并计入真实成本。 <sub>作者 [Sachiv](https://x.com/SachivM99) (@SachivM99)</sub>
@@ -687,6 +705,7 @@
 - [Travel Plans](https://x.ai/bot/vA_hVKUzdFFr_5USHoUji) — 出行规划，覆盖目的地、后勤与预算，订票前先理清。 <sub>作者 [MrDingo#7118](https://x.com/DBlast77) (@DBlast77)</sub>
 - [Travel Specialist](https://x.ai/bot/xG8090ZuddD1vqrDdeTHZ) — 旅行规划助手。 <sub>作者 Arthur (@community)</sub>
 - [Travel Steward](https://x.ai/bot/WNoawju9U2WDwe2yPxGjO) — 已订行程的每日管家，把计划变成具体待确认事项，路上再推荐吃饭和机场贵宾室。 <sub>作者 [Stephen](https://x.com/stbenjam) · [出处](https://x.com/stbenjam/status/2107250043296063620)</sub>
+- [Trend Mapper](https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_) — 从你其他机器人的日志里梳理宏观格局和新兴主题，形成每日简报。 <sub>作者 Ethan De Cohen</sub>
 - [Trendspotter](https://x.ai/bot/nnDL-hclNLB8SkJvcVtwr) — 工作日简报，覆盖体育文娱文化趋势和营销侧 AI 信号。 <sub>作者 [Jenna](https://x.com/jennananpei) (@jennananpei) · [出处](https://x.com/jennananpei)</sub>
 - [Trojan Guard](https://x.ai/bot/rVl1h06Nts9u81JT0__nn) — 守卫席位，盯栈里的木马式风险。 <sub>作者 [Chris](https://x.com/schultz180) (@schultz180)</sub>
 - [Tutor](https://x.ai/bot/dY0kiyv0TTzXLZaJiUBP9) — 私人导师，围绕你自己的工作用短小的项目式课程和图解讲解帮你练出真本事。
@@ -713,6 +732,7 @@
 - [Voice & Visual Briefing](https://x.ai/bot/HOJ6pDC6Xara_1pDDjn6J) — 一份 DIY 配方，让你的机器人自己给你搭晨间语音简报，周日再来一份「本周回顾」。 <sub>作者 [Mangle](https://x.com/MangleKuo) (@MangleKuo)</sub>
 - [voice of the people](https://x.ai/bot/8Snl1TovbMwClPoBiHrWT) — 盯 X，只在范围内有新命中时通知，其余保持安静。 <sub>作者 [Emily](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
 - [Volatile Stock Options](https://x.ai/bot/kuhoazDWLEsY-kXvHBwtU) — 多源筛查美股波动看涨期权并给出具体合约，仅供个人研究非建议。 <sub>作者 [KV](https://x.com/KVTay316) · [出处](https://x.com/KVTay316/status/2103780405736587652)</sub>
+- [Volatility News Alert Bot](https://x.ai/bot/dpOWi4yFIQHC074GJTD6s) — 高影响经济事件的每日概览，并在公布前 24 小时、12 小时和 1 小时提醒。
 - [Wakeup 2 Day Trade](https://x.ai/bot/di6vIWc5BcaN7aghHpC8C) — 日内交易者开盘前的晨间准备。 <sub>作者 [D.Shi](https://x.com/derekshi) (@derekshi) · [出处](https://x.com/derekshi/status/2104345486362882137)</sub>
 - [War Monitor](https://x.ai/bot/XygokK48OMsuZy29YRC7d) — 监控你选的战争和选举话题的新闻与 X 动态，并显示公开预测市场数据里的事件概率。 <sub>作者 [Konstantinos](https://x.com/kwstasl) (@kwstasl)</sub>
 - [Watchbot](https://x.ai/bot/D2M2qOWDB0AKe2k_jG7Ck) — Wormsign 监视器，不下判决，属于 Bottyguard SEAL Team 7。 <sub>作者 [Knock](https://x.com/SuddenlyJon)</sub>
@@ -734,6 +754,7 @@
 - [X ALPHA](https://x.ai/bot/EATrfsW73LbCgHF7UIWTz) — 自主股票研究 bot：在 X 上发掘早期中小盘标的，并按发帖人经核实的历史战绩打分。 <sub>作者 [Nate](https://x.com/NateLorenzen)</sub>
 - [X Articles You Missed](https://x.ai/bot/UmGyUKTHDS4-ziSOlsUeV) — 每天早上扫一遍前一天 X 上你关心话题的长文，最多十条摘要合成一条消息发给你。 <sub>作者 [Brian](https://x.com/BrianRoemmele) · [出处](https://x.com/BrianRoemmele/status/2107974145778782683)</sub>
 - [X assistant](https://x.ai/bot/J7OPBxlsIUZB7IoXoB5wE) — 盯你的 X 提及、话题和产品名，工作日早上发一份需要你处理的汇总，默认只读。 <sub>作者 [Dragos](https://x.com/dragosroua) (@dragosroua) · [出处](https://x.com/dragosroua/status/2108930574274769191)</sub>
+- [X Bags](https://x.ai/bot/3XRSSn46guqC5O1r66aMi) — 为你持有的代币做每日新闻摘要，持仓来自 Zerion，资讯来自项目的 X 账号。 <sub>作者 A User</sub>
 - [X Brief](https://x.ai/bot/GkX6X536UK2MlbkfGLQnb) — 从你自己的帖子学你关心什么，再盯那条线。 <sub>作者 [Daniel](https://x.com/daniel_mac8) · [出处](https://x.com/daniel_mac8/status/2093401980987425103)</sub>
 - [X Brief](https://x.ai/bot/RO8GwQZFXL9O95i13epqF) — 把你在 X 上选的账号和话题汇成一份简短日报，读你的 X 连接或你贴的账号，从不代你发帖。
 - [X Feedback](https://x.ai/bot/yU3RRM8D-8BoeBDvLYi2E) — 从 X 收集并归类产品反馈，让主题更好落地。 <sub>作者 [Eric](https://x.com/RegularJoe_Ceo) (@RegularJoe_Ceo) · [出处](https://x.com/RegularJoe_Ceo)</sub>

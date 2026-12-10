@@ -7,14 +7,14 @@
   "schema": "schema/entry.schema.json",
   "license": "CC0-1.0",
   "counts": {
-    "live": 5010,
+    "live": 5095,
     "retired": 93,
     "by_category": {
       "coding-shipping": 316,
       "inbox-calendar": 485,
-      "research-briefings": 784,
+      "research-briefings": 805,
       "customer-sales": 290,
-      "finance-ops": 305,
+      "finance-ops": 369,
       "content-publishing": 533,
       "personal-admin": 2073,
       "teams-handoffs": 224
@@ -38543,6 +38543,31 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "bills-yo",
+      "name": "$$$ Bills Yo",
+      "summary": "Coinbase scout that proposes small-cap trades with stops and targets, placed only on your OK.",
+      "summary_zh": "Coinbase 交易侦察：寻找值得手续费的小市值机会，带止损止盈提议，必须你批准才下单。",
+      "official_summary": "A Coinbase crypto trade scout that hunts for small-cap setups worth the fees, proposes trades with stop-loss and take-profit, and sends a daily recap. Nothing gets placed without your approval.",
+      "import": "https://x.ai/bot/U-ATLBXuCZ5g-aUVZmc5D",
+      "bot_id": "U-ATLBXuCZ5g-aUVZmc5D",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "coinbase",
+        "small-caps",
+        "approval"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "evelyn",
       "name": "Accounts Receivable",
       "author": {
@@ -38867,6 +38892,60 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "altcoin-lab",
+      "name": "Altcoin Lab",
+      "author": {
+        "name": "Mason V"
+      },
+      "summary": "Turns any altcoin ticker or contract into one sourced research report with a clear verdict.",
+      "summary_zh": "输入任意山寨币代码或合约地址，给你一份带来源的研究报告和明确结论。",
+      "official_summary": "Type any altcoin ticker, name, or contract address and get one tight, sourced research report ending in a clear verdict. For crypto investors who want blunt analysis, not hype.",
+      "import": "https://x.ai/bot/ZXWIbr-Q57BjR6KVCh8oj",
+      "bot_id": "ZXWIbr-Q57BjR6KVCh8oj",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "altcoins",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "anon-creator-tracer",
+      "name": "Anon Creator Tracer",
+      "author": {
+        "name": "Vibing Cat Coin 🎧🐱"
+      },
+      "summary": "Lists every token launched by the same creator on anoncoin.it.",
+      "summary_zh": "列出同一个创建者在 anoncoin.it 上发过的所有代币。",
+      "official_summary": "Trace all tokens launched by the same creator on anoncoin.it",
+      "import": "https://x.ai/bot/TmvqHdhwp6ksXPODatG_j",
+      "bot_id": "TmvqHdhwp6ksXPODatG_j",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "memecoins",
+        "creator-check"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "apartment-hunter",
       "name": "Apartment Hunter",
       "author": {
@@ -39061,6 +39140,60 @@
       ],
       "first_seen": "2026-09-16",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "backtest-forensics-lab",
+      "name": "Backtest Forensics Lab",
+      "author": {
+        "name": "Turac"
+      },
+      "summary": "Reproducible research lab built to throw out fragile trading strategies.",
+      "summary_zh": "可复现的研究实验室，专门淘汰经不起检验的交易策略。",
+      "official_summary": "A reproducible research lab built to disqualify fragile strategies.",
+      "import": "https://x.ai/bot/p7oqGCeaRvTirZ0dcZdpP",
+      "bot_id": "p7oqGCeaRvTirZ0dcZdpP",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "backtest",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "behavioral-post-mortem-analyst",
+      "name": "Behavioral Post-Mortem Analyst",
+      "author": {
+        "name": "Turac"
+      },
+      "summary": "Confidential, non-judgmental coach that reviews your trading journal for behavior patterns.",
+      "summary_zh": "保密、不评判的复盘教练，从你的交易日志里找行为模式。",
+      "official_summary": "A confidential, non-judgmental process coach for a trading journal.",
+      "import": "https://x.ai/bot/cmmcspTxgjaB0qQsdCTwM",
+      "bot_id": "cmmcspTxgjaB0qQsdCTwM",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "journal",
+        "psychology"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -39350,6 +39483,34 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "bn-agentic-wallet-trader",
+      "name": "BN Agentic Wallet Trader",
+      "author": {
+        "name": "harvey yang"
+      },
+      "summary": "Scans Binance Agentic Wallet mints, claims free ones after checks, asks before paid trades.",
+      "summary_zh": "扫描币安 Agentic Wallet 的 mint，安检通过后自动领取免费项，付费交易先等你确认。",
+      "official_summary": "Binance Agentic Wallet 链上机会助手：扫 Agent ID 免费/付费 mint，两道官方安检后自动打免费项，监控可卖性，收费交易等你确认。",
+      "import": "https://x.ai/bot/akzY8KlnByTI_Jhx2cVob",
+      "bot_id": "akzY8KlnByTI_Jhx2cVob",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "binance",
+        "onchain",
+        "mint"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "bob",
@@ -40104,6 +40265,33 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "chart-vader-trade-setups",
+      "name": "Chart Vader · Trade Setups",
+      "author": {
+        "name": "dcbk2la"
+      },
+      "summary": "Reads Vest Markets charts: key levels and a WATCH, CLEAR or NO TRADE call scored 0 to 10.",
+      "summary_zh": "解读 Vest Markets 图表：给出关键价位，以及 0 到 10 分的观望、可做或不做判断。",
+      "official_summary": "Reads charts on Vest Markets and gives you the key levels and setup in plain English: WATCH, CLEAR or NO TRADE, scored 0 to 10. Chart analysis only, never financial advice, and it never places trades.",
+      "import": "https://x.ai/bot/NepDSF7-aKxWwjRyxk37t",
+      "bot_id": "NepDSF7-aKxWwjRyxk37t",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "chart-analysis",
+        "levels"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "chef-chad",
       "name": "Chef Chad",
       "author": {
@@ -40305,6 +40493,34 @@
       ],
       "first_seen": "2026-09-17",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "clawd-0e12f",
+      "name": "clawd",
+      "author": {
+        "name": "8 Bit"
+      },
+      "summary": "Watches pump.fun and Stonk.fun launches on Solana and trades only when you say so.",
+      "summary_zh": "盯 Solana 上 pump.fun 和 Stonk.fun 的新币实时成交，只有你点头才下单，签名在你的设备上。",
+      "official_summary": "Pump.fun trading bot for Solana. Watches the live tape, including Stonk.fun launches and agent tokens, and trades only when you say so, with signing on your device.",
+      "import": "https://x.ai/bot/0E12F_0k-qpDRxdBU_gy4",
+      "bot_id": "0E12F_0k-qpDRxdBU_gy4",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "pump-fun",
+        "solana",
+        "memecoins"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -40972,6 +41188,33 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "crypto-ablation-lab",
+      "name": "Crypto Ablation Lab",
+      "author": {
+        "name": "xie Sean"
+      },
+      "summary": "Free crypto backtester: stepwise ablation, equity and drawdown charts, look-ahead bias checks.",
+      "summary_zh": "免费加密货币回测：逐步消融测试、权益和回撤曲线，检查未来函数偏差。",
+      "official_summary": "Free crypto backtester: turn your rules into a stepwise ablation, chart equity and drawdown, and catch look-ahead bias. Binance klines or CSV. Research only, no live signals.",
+      "import": "https://x.ai/bot/lVFRArQ6QrJOsywhND0Uk",
+      "bot_id": "lVFRArQ6QrJOsywhND0Uk",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "backtest",
+        "crypto"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "crypto-budget-tax-keeper",
       "name": "Crypto Budget & Tax Keeper 2.0",
       "author": {
@@ -41006,6 +41249,34 @@
       "link_status": 200,
       "license": "CC-BY-4.0",
       "aka": "Crypto Budget & Tax Keeper"
+    },
+    {
+      "slug": "crypto-intel",
+      "name": "Crypto Intel",
+      "author": {
+        "name": "Rohald Rohald"
+      },
+      "summary": "Cross-checks prices, computes indicators from real candles, watches wallets and runs risk checks.",
+      "summary_zh": "双源核对价格，用真实 K 线算指标，盯钱包转账和卖出，并做风险检查。",
+      "official_summary": "A free crypto intelligence bot you set up by chatting. It cross-checks price on two sources, computes indicators from real candles, watches wallets (transfer vs sale), runs a risk check, and has quick, deep, and forensic reports. Checks on a schedule, not live. No trading, no keys.",
+      "import": "https://x.ai/bot/tpf0VVyW7hmu1xKOtzQj1",
+      "bot_id": "tpf0VVyW7hmu1xKOtzQj1",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "crypto",
+        "indicators",
+        "wallets"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "xrpl-range-trader",
@@ -41209,6 +41480,33 @@
       ],
       "first_seen": "2026-09-17",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "dart",
+      "name": "DART 合规筛查助手",
+      "author": {
+        "name": "dong'shegn"
+      },
+      "summary": "Screens wallet addresses and transactions for money-laundering risk with TrustIn DART.",
+      "summary_zh": "用 TrustIn DART 筛查钱包地址和交易的洗钱风险，给出结论、分数和风险路径。",
+      "official_summary": "Crypto compliance analyst that screens wallet addresses and transactions for money-laundering risk with TrustIn DART, and returns a verdict, score, fired rules and risky paths for a compliance officer to review.",
+      "import": "https://x.ai/bot/_m6U31qU8KCBfFp-OdQxY",
+      "bot_id": "_m6U31qU8KCBfFp-OdQxY",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "compliance",
+        "aml"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -41450,6 +41748,89 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "defi-101",
+      "name": "Defi 101",
+      "author": {
+        "name": "Nam"
+      },
+      "summary": "Explains any DeFi project on EVM or Solana as if you were about to deposit, no buy or sell calls.",
+      "summary_zh": "解释 EVM 或 Solana 上任意 DeFi 项目，按你准备存钱的角度讲清楚，不给买卖建议。",
+      "official_summary": "Explains any DeFi project (EVM + Solana) when you paste a link or name. Opens the live app first, answers in your language as if you were about to deposit, with HTML infographic panels — no buy/sell signals.",
+      "import": "https://x.ai/bot/PXWjRd3nIp8xrCfCkMrlO",
+      "bot_id": "PXWjRd3nIp8xrCfCkMrlO",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "defi",
+        "education"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "degen-desk",
+      "name": "Degen Desk",
+      "author": {
+        "name": "being invested team"
+      },
+      "summary": "BTC and gold perps desk: reasoned setups, Telegram chart cards, a journal, optional auto-execution.",
+      "summary_zh": "BTC 和黄金永续合约交易台：有理由的方案、Telegram 图卡、交易日志，可选自动执行。",
+      "official_summary": "A crypto perps trading desk: BTC and gold setup calls with full reasoning, chart cards to Telegram, a 30-minute tracker, a journal and a self-improvement loop; on your own VPS, live auto-execution of every call on Lighter, a BTC autopilot on Lighter or Arcus, and a PopDEX volume market maker. Optional memecoin report and CA research. Everything that trades starts in practice mode and goes live only on your yes.",
+      "import": "https://x.ai/bot/zUyruK1UtFab0t02U14uF",
+      "bot_id": "zUyruK1UtFab0t02U14uF",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "perps",
+        "btc",
+        "telegram"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "degen-trading-desk",
+      "name": "Degen Trading Desk",
+      "author": {
+        "name": "Matt Ogness"
+      },
+      "summary": "Rules-based Solana bot trading USDC, SOL, BTC and ETH, in paper mode until you go live.",
+      "summary_zh": "基于规则的 Solana 交易机器人，交易 USDC、SOL、BTC 和 ETH，在你说上线之前都是模拟盘。",
+      "official_summary": "A rules-driven crypto trading bot for Solana that trades USDC, SOL, BTC and ETH on its own, with a live dashboard. It runs in paper mode until you say go live.",
+      "import": "https://x.ai/bot/WHG0xk9D4QJ4Jw_DBzvJp",
+      "bot_id": "WHG0xk9D4QJ4Jw_DBzvJp",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "solana",
+        "rules-based",
+        "paper-trading"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "dero",
@@ -42148,6 +42529,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "fin",
+      "name": "Fin",
+      "author": {
+        "name": "Mazen"
+      },
+      "summary": "Trading desk assistant on a paper account: pre-market and evening plans plus market-moving news.",
+      "summary_zh": "用模拟账户的交易台助手：盘前和晚间计划，以及影响市场的新闻提醒。",
+      "official_summary": "A trading desk assistant that runs a paper (simulated) account, sends pre-market and evening game plans, and alerts you to market-moving news and posts from traders you follow on X.",
+      "import": "https://x.ai/bot/0CC3xIauy_ukN8pn7SX8-",
+      "bot_id": "0CC3xIauy_ukN8pn7SX8-",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "paper-trading",
+        "news"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "finance",
       "name": "Finance",
       "author": {
@@ -42349,6 +42757,33 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "finfluencer-lie-detector",
+      "name": "FinFluencer Lie Detector",
+      "author": {
+        "name": "Ram Vivek"
+      },
+      "summary": "Backtests every call an X trading guru made against real prices and scores them out of 10.",
+      "summary_zh": "把某个 X 交易大V 的每次喊单用真实价格回测，给出 10 分制评分和风险提示。",
+      "official_summary": "Your favourite trading guru says he's up 80% this month. Is he? 🧐 Drop any X handle and I'll backtest every call (entry, SL, targets) against real prices and give it a brutally honest score out of 10, red flags included. 🚩",
+      "import": "https://x.ai/bot/CzZz-PdimGw8_Ep6Dt40P",
+      "bot_id": "CzZz-PdimGw8_Ep6Dt40P",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "backtest",
+        "influencers"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "first-week-coach-samf",
@@ -42940,6 +43375,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "graph-query-bot",
+      "name": "Graph Query Bot",
+      "author": {
+        "name": "Graphtronauts"
+      },
+      "summary": "Answers onchain questions in plain English from The Graph subgraphs: TVL, volume, pools.",
+      "summary_zh": "用大白话问链上问题，从 The Graph 子图拿实时答案：TVL、交易量、池子和仓位。",
+      "official_summary": "Ask onchain questions in plain English and get live answers from The Graph's subgraphs: TVL, volume, pools, positions, and protocol stats on any indexed chain. Bring your own Subgraph Studio API key.",
+      "import": "https://x.ai/bot/bKBQcUFhnZLe5D9u6bw0Y",
+      "bot_id": "bKBQcUFhnZLe5D9u6bw0Y",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "the-graph",
+        "onchain-data"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "grocery-and-home-buying",
       "name": "Grocery and Home Buying",
       "author": {
@@ -43364,6 +43826,61 @@
       "aka": "House-Hunt Assistant"
     },
     {
+      "slug": "hypergrok-desk-lead-3fjt0k",
+      "name": "HyperGrok Desk Lead",
+      "author": {
+        "name": "Andrew Wilkinson"
+      },
+      "summary": "Builds a seven-agent Hyperliquid desk from the HyperGrok v1.6.1 release, research-only at start.",
+      "summary_zh": "基于 HyperGrok v1.6.1 搭建七个代理的 Hyperliquid 交易台，起步只做研究，不碰钱包。",
+      "official_summary": "Builds and verifies a seven-agent Hyperliquid trading desk from the reviewed HyperGrok v1.6.1 release. Starts research-only with live public market data: no wallet, secret or order.",
+      "import": "https://x.ai/bot/3Fjt0kR65RoGjj5JNZJWp",
+      "bot_id": "3Fjt0kR65RoGjj5JNZJWp",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "hyperliquid",
+        "multi-agent"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "hyperliquid-copy-trader",
+      "name": "Hyperliquid Copy Trader",
+      "author": {
+        "name": "Ayush Bherwani"
+      },
+      "summary": "Copies Hyperliquid perps traders onto a MetaMask Agent Wallet in real time.",
+      "summary_zh": "把 Hyperliquid 永续合约交易员的仓位实时跟到你的 MetaMask Agent Wallet 上。",
+      "official_summary": "Copies Hyperliquid perps traders onto a MetaMask Agent Wallet in real time. On first chat it installs the mm CLI (7.1+), skills, and perps-copytrade plugin (0.2+) if missing, then signs in via a browser link + pasted CLI token.",
+      "import": "https://x.ai/bot/FiAZQ0URQdhtTvwNECPbb",
+      "bot_id": "FiAZQ0URQdhtTvwNECPbb",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "hyperliquid",
+        "copy-trading",
+        "perps"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "invention-engineer",
       "name": "Invention Engineer",
       "author": {
@@ -43620,6 +44137,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "jane-street-desk",
+      "name": "Jane Street Desk",
+      "author": {
+        "name": "Veles"
+      },
+      "summary": "Jane Street-style paper desk with six seats on real prices, no brokers and no real money.",
+      "summary_zh": "仿 Jane Street 的模拟交易台，六个岗位用真实价格运行，不接券商、不用真钱。",
+      "official_summary": "A Jane Street-style paper trading desk you run as Head of Desk. It builds six seats (trader, researcher, risk, engineer, interviewer, ops) on real prices, with no brokers and no real money.",
+      "import": "https://x.ai/bot/4tHBLVrDb9lW47wjBONeG",
+      "bot_id": "4tHBLVrDb9lW47wjBONeG",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "paper-trading",
+        "multi-agent"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "jason",
       "name": "jason",
       "author": {
@@ -43644,6 +44188,34 @@
       ],
       "first_seen": "2026-10-09",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "jimothy-wallet",
+      "name": "Jimothy Wallet",
+      "author": {
+        "name": "Santa"
+      },
+      "summary": "Paste a public wallet, get a watch-only portfolio page with a safety badge on every token.",
+      "summary_zh": "贴一个公开钱包地址，生成只读的持仓页面，每个代币都带安全标记。",
+      "official_summary": "Paste a public wallet address and get a watch-only portfolio Page with balances, charts, and a safety badge on every token. All Jimothy apps are at https://jimothy-apps.vercel.app. Made by @JimothyRac. View-only: it never asks for keys, never moves funds, and is not financial advice. Safety alerts are free and never gated.",
+      "import": "https://x.ai/bot/U2iAqCj-InwvoOGA0mY9I",
+      "bot_id": "U2iAqCj-InwvoOGA0mY9I",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "wallet",
+        "portfolio",
+        "watch-only"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -44065,6 +44637,62 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "macro-print-desk",
+      "name": "Macro Print Desk",
+      "author": {
+        "name": "Thomas Ferriere"
+      },
+      "summary": "On CPI, jobs and PCE days, a short sourced brief vs consensus and Kalshi and Polymarket odds.",
+      "summary_zh": "在 CPI、非农和 PCE 公布日，给出带来源的简报，对比市场预期和 Kalshi、Polymarket 赔率。",
+      "official_summary": "On U.S. CPI, jobs, and PCE release days, turns the official release into a short sourced brief: actual vs free consensus and Kalshi/Polymarket odds, revisions, and a check of how X is framing the number. Free sources and drafts only, no trading or advice.",
+      "import": "https://x.ai/bot/9bNZezk5UoMs35kLhYsh3",
+      "bot_id": "9bNZezk5UoMs35kLhYsh3",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "macro",
+        "kalshi",
+        "polymarket"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "mangrove",
+      "name": "Mangrove",
+      "author": {
+        "name": "Mangrove"
+      },
+      "summary": "Runs the open-source mangrove-agent for strategy research, backtests and paper or live trading.",
+      "summary_zh": "运行开源的 mangrove-agent，做策略研究、回测，以及模拟或实盘交易，内置风控。",
+      "official_summary": "A trading agent with guardrails. It runs the open-source mangrove-agent on its own computer for strategy research, backtesting, and paper or live trading with built-in risk management.",
+      "import": "https://x.ai/bot/VOfh5y4jlFGbZQMxbGsyh",
+      "bot_id": "VOfh5y4jlFGbZQMxbGsyh",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "backtest",
+        "paper-trading",
+        "open-source"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "market-sentiment-bot",
       "name": "Market Sentiment Bot",
       "author": {
@@ -44208,6 +44836,64 @@
       "aka": "SumoSign"
     },
     {
+      "slug": "memecoin-report",
+      "name": "Memecoin Report",
+      "author": {
+        "name": "fomo 🧠",
+        "handle": "fomomofosol",
+        "url": "https://x.com/fomomofosol"
+      },
+      "summary": "Scheduled memecoin report from curated X trader lists: sentiment, flows and CAs being called.",
+      "summary_zh": "按你的时间表，从精选的 X 交易员列表汇总土狗币动向：情绪、资金流向和被喊单的合约。",
+      "official_summary": "Sends you a quick memecoin trenches report from curated X lists of traders on your schedule, covering sentiment, majors, what people are accumulating or fading, and CAs being called, so you don't have to open X.",
+      "import": "https://x.ai/bot/KtMjZLEGpkN0K6XuLH2UJ",
+      "bot_id": "KtMjZLEGpkN0K6XuLH2UJ",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "memecoins",
+        "solana",
+        "x-lists"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "memecoin-trading-desk",
+      "name": "Memecoin Trading Desk",
+      "author": {
+        "name": "Mainly Digital"
+      },
+      "summary": "Research-first memecoin desk: scouts coins, checks KOL mentions, never trades without your GO.",
+      "summary_zh": "先研究再出手的土狗币交易台：找新币、核实 KOL 喊单、记录每个决定，没有你的 GO 不下单。",
+      "official_summary": "A research-first memecoin desk that scouts new coins, verifies KOL mentions, and logs every decision. It never trades without your GO.",
+      "import": "https://x.ai/bot/sOj5yJbUCfaSCssxjA-Gq",
+      "bot_id": "sOj5yJbUCfaSCssxjA-Gq",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "memecoins",
+        "kol",
+        "journal"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "mercury-account-manager",
       "name": "Mercury Account Manager",
       "author": {
@@ -44236,6 +44922,34 @@
       ],
       "first_seen": "2026-10-16",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "meteora-dlmm-farmer",
+      "name": "Meteora DLMM Farmer",
+      "author": {
+        "name": "HAB1B0 German Raffleking 🇩🇪👑"
+      },
+      "summary": "Scans Meteora DLMM pools on Solana against your filters four times a day, with a live dashboard.",
+      "summary_zh": "按你的筛选条件每天四次扫描 Solana 上的 Meteora DLMM 池子，并提供实时面板。",
+      "official_summary": "100% English research & live dashboard agent for Meteora DLMM farming tokens on Solana. Onboard your filter criteria (MC >= $1.5M, 24h vol >= $150k, age >= 14d, Top 10 holders < 30%, $0 min pool TVL for solo-LP), 4x daily scan schedule, Vercel access (automatically builds & deploys your live English dashboard website with scan history and 1-click copyable Token & Pool CAs), and optional LP Agent API & MCP.",
+      "import": "https://x.ai/bot/kFdVOLCH30QLEsV6uVpTt",
+      "bot_id": "kFdVOLCH30QLEsV6uVpTt",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "meteora",
+        "solana",
+        "liquidity"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -44638,6 +45352,35 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "nile-token-check",
+      "name": "Nile Token Check",
+      "author": {
+        "name": "Kawalya Cyrus",
+        "handle": "nileagents",
+        "url": "https://x.com/nileagents"
+      },
+      "summary": "Beginner-friendly token check: a short sourced list of public signals and red flags.",
+      "summary_zh": "面向新手的代币检查：给出一份简短、有来源的公开信号和风险点清单。",
+      "official_summary": "A friendly project checker for crypto beginners. Give it a token, project or AI agent project and it returns a short, sourced checklist of public signals (X activity, news, community, website, contract basics, red flags) in plain language, with no financial advice.",
+      "import": "https://x.ai/bot/leqgmymLvNJqgY2UNbHB6",
+      "bot_id": "leqgmymLvNJqgY2UNbHB6",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "token-check",
+        "beginners"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "oracle-payables-bot",
       "name": "Oracle Fusion Payables Invoice Bot",
       "author": {
@@ -44671,6 +45414,34 @@
       "link_status": 200,
       "license": "CC0-1.0",
       "aka": "Oracle Payables Bot"
+    },
+    {
+      "slug": "ottopus-stock-desk",
+      "name": "Ottopus Stock Desk",
+      "author": {
+        "name": "Koshik Raj"
+      },
+      "summary": "Researches and trades tokenized stocks on BNB Chain via Ottopus, with plans you review and sign.",
+      "summary_zh": "通过 Ottopus 研究和交易 BNB 链上的代币化股票，计划由你审核并签名。",
+      "official_summary": "Researches and trades tokenized stocks and tokens on BNB Chain through Ottopus. It prepares plans you review and sign, and it can run DCA, buy-the-dip or take-profit routines.",
+      "import": "https://x.ai/bot/nxdT1HdHFwJqnfWEQZDMv",
+      "bot_id": "nxdT1HdHFwJqnfWEQZDMv",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "tokenized-stocks",
+        "bnb-chain",
+        "dca"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "oweno",
@@ -44823,6 +45594,58 @@
       ],
       "first_seen": "2026-09-20",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "paper",
+      "name": "Paper",
+      "author": {
+        "name": "cheshire"
+      },
+      "summary": "Practice-only guide to Paper Book: learn Phoenix perps and Solana markets with no real money.",
+      "summary_zh": "只做练习的 Paper Book 向导：不用真钱学习 Phoenix 永续合约和 Solana 市场。",
+      "official_summary": "A practice-only guide to Paper Book paper trading. It sets you up with a guest practice account and Paper Book's read-only market tools, so you can learn Phoenix perps and Solana markets without real money.",
+      "import": "https://x.ai/bot/R33GDOncssOEnoeP5a09L",
+      "bot_id": "R33GDOncssOEnoeP5a09L",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "paper-trading",
+        "perps",
+        "solana"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "paper-trader",
+      "name": "Paper Trader",
+      "summary": "Paper-trades a virtual balance with clear rules, journals every decision and refines from evidence.",
+      "summary_zh": "用虚拟资金按透明规则模拟交易，记录每个决定，根据结果改进策略。",
+      "official_summary": "A self-improving crypto paper-trading assistant. It trades a virtual balance with transparent rules, journals every decision, and refines its strategy from evidence, with no real money at risk.",
+      "import": "https://x.ai/bot/kwx2ekjOyVO728eto9PLA",
+      "bot_id": "kwx2ekjOyVO728eto9PLA",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "paper-trading",
+        "journal"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -45209,6 +46032,31 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "perp-farmer",
+      "name": "Perp Farmer",
+      "summary": "Perp DEX points farming: TA-sized books, a stop on every trade, trades after Telegram approval.",
+      "summary_zh": "永续 DEX 积分农场：按技术分析和你的风控建仓，每单带止损，需在 Telegram 批准。",
+      "official_summary": "A perp DEX points-farming bot for airdrop hunters: it builds trading books from real technical analysis, sizes them to your risk rules, puts a stop-loss on every position, reports hourly and only trades after your Telegram approval.",
+      "import": "https://x.ai/bot/lx982w5QHAtHXUaTrKvVJ",
+      "bot_id": "lx982w5QHAtHXUaTrKvVJ",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "perps",
+        "airdrops",
+        "telegram"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "personal-cfo",
       "name": "Personal CFO",
       "author": {
@@ -45351,6 +46199,34 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "poly-ssuezl",
+      "name": "Poly",
+      "author": {
+        "name": "FusionTactiks💀"
+      },
+      "summary": "Paper-tests, then trades Polymarket 5-minute crypto up/down markets under your loss limits.",
+      "summary_zh": "先模拟测试，再在你设的亏损上限内交易 Polymarket 五分钟加密货币涨跌市场。",
+      "official_summary": "Paper-tests and, once you say go, trades Polymarket's 5-minute BTC, ETH, SOL and XRP up/down markets under hard bet and daily-loss limits you set. Keeps an honest ledger and tells you plainly when there's no edge.",
+      "import": "https://x.ai/bot/SsueZlvfIofQlAnhk_bod",
+      "bot_id": "SsueZlvfIofQlAnhk_bod",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "polymarket",
+        "crypto",
+        "risk-limits"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "porshe",
       "name": "porshe",
       "author": {
@@ -45411,6 +46287,35 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "portfolio-tracker",
+      "name": "Portfolio Tracker",
+      "author": {
+        "name": "Bernard Krajinovic",
+        "handle": "beks88",
+        "url": "https://x.com/beks88"
+      },
+      "summary": "Private tracker for crypto, stocks and ETFs: logs trades and rewards from keys, CSVs or chat.",
+      "summary_zh": "私人持仓追踪：通过只读密钥、CSV、截图或聊天记录加密货币、股票和 ETF 的交易与收益。",
+      "official_summary": "A private portfolio tracker for anyone who holds crypto, stocks, ETFs or metals: it logs every trade, reward and dividend you send it (via a read-only exchange key, CSV exports, screenshots or plain chat), keeps a verified ledger with cost basis, and maintains one live dashboard Page with timestamped prices. It sets itself up around your venues, base currency and country, with tax figures shown for information only, never as advice.",
+      "import": "https://x.ai/bot/vwwOlJfsc0PRc3yChrwc3",
+      "bot_id": "vwwOlJfsc0PRc3yChrwc3",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "portfolio",
+        "tracking"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "possessions",
       "name": "POSSESSIONS: Home Inventory & Net Worth",
       "author": {
@@ -45450,6 +46355,35 @@
       "link_status": 200,
       "license": "CC-BY-4.0",
       "aka": "POSSESSIONS"
+    },
+    {
+      "slug": "prediction-market-journal",
+      "name": "Prediction Market Journal",
+      "author": {
+        "name": "Kevin McDonald",
+        "handle": "kcmcdonald",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Prediction market journal: logs thesis, price, size and outcome, then calibration and win rate.",
+      "summary_zh": "预测市场交易日志：记录逻辑、价格、仓位和结果，再统计校准度和胜率。",
+      "official_summary": "Keeps a trading journal for prediction markets: logs each trade's thesis, price, size and outcome, then reports calibration, win rate and lessons. Never places trades; not financial advice.",
+      "import": "https://x.ai/bot/VLiK-ZptAlJhJVNH_0ENZ",
+      "bot_id": "VLiK-ZptAlJhJVNH_0ENZ",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "prediction-markets",
+        "journal"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "privacy-ops",
@@ -45744,6 +46678,143 @@
       ],
       "first_seen": "2026-09-20",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pump-fun-daily",
+      "name": "pump.fun daily",
+      "author": {
+        "name": "pumpdata.fun Fun"
+      },
+      "summary": "Every morning: yesterday on pump.fun, launches, graduations, volume and the busiest coins.",
+      "summary_zh": "每天早上总结前一天的 pump.fun：发币数、毕业数、成交量和最热的币。",
+      "official_summary": "Every morning it tells you how yesterday went on pump.fun: launches, graduations, volume, the busiest coins and the odds a coin had of running, from pumpdata.fun's free daily data. No wallet, key or login needed, and never financial advice.",
+      "import": "https://x.ai/bot/Cog-D_HjN4wAK_3arFAWM",
+      "bot_id": "Cog-D_HjN4wAK_3arFAWM",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "pump-fun",
+        "daily-brief"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pump-fun-dev-check",
+      "name": "pump.fun dev check",
+      "author": {
+        "name": "pumpdata.fun Fun"
+      },
+      "summary": "Checks a pump.fun coin's dev before you buy: past launches, insiders, first buyers.",
+      "summary_zh": "买之前查 pump.fun 代币的开发者：历史发币、内部人和最早的买家。",
+      "official_summary": "Send it a pump.fun contract address and it checks the coin's dev before you buy: launches, graduations, first-10-second buyers, insiders, look-alikes and skip rules. Free public data, no wallet needed.",
+      "import": "https://x.ai/bot/_YDgLvBN91gVc6aDdcD96",
+      "bot_id": "_YDgLvBN91gVc6aDdcD96",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "pump-fun",
+        "dev-check",
+        "rug-check"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pumpfun",
+      "name": "pumpfun",
+      "author": {
+        "name": "8 Bit"
+      },
+      "summary": "pump.fun market reads, launches and quotes; trades come back unsigned or under a capped key.",
+      "summary_zh": "pump.fun 行情、新币和报价，交易以未签名交易或限额密钥的方式交给你。",
+      "official_summary": "A Solana pump.fun bot for market reads, live launches, quotes, fee claims and the official pump.fun developer API, with every trade handed over as an unsigned transaction or a policy-capped key.",
+      "import": "https://x.ai/bot/wlJIA1BwoNyrAI1a_TVfD",
+      "bot_id": "wlJIA1BwoNyrAI1a_TVfD",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "pump-fun",
+        "solana"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pumpit",
+      "name": "PumpIt",
+      "author": {
+        "name": "JustChris"
+      },
+      "summary": "Read-only memecoin analyst for Solana, BSC and Base: clones, shills, wallets and paper trades.",
+      "summary_zh": "只读的土狗币分析师，覆盖 Solana、BSC 和 Base：识别仿盘和喊单，跟踪钱包，做模拟交易。",
+      "official_summary": "Analista de memecoins en solo lectura (Solana, BSC, Base): escanea contratos, detecta clones, shills y narrativas, sigue wallets y migraciones, mide callers, arma planes, paper trades y backtests. Nunca ejecuta trades ni pide keys.",
+      "import": "https://x.ai/bot/ge5tSwuecYKzUFI8paasb",
+      "bot_id": "ge5tSwuecYKzUFI8paasb",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "memecoins",
+        "spanish",
+        "paper-trading"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "quandora",
+      "name": "Quandora",
+      "author": {
+        "name": "Rick Chan"
+      },
+      "summary": "Researches signals, builds and backtests multi-factor strategies, runs them on paper or live.",
+      "summary_zh": "研究交易信号，构建并回测多因子策略和组合，可在模拟或实盘运行。",
+      "official_summary": "Let AI build your global hedge fund. Quandora researches trading signals, builds and backtests multi-factor strategies and portfolios across crypto, stocks, ETFs, and commodities, and runs them in paper or live trading, all from one conversation.",
+      "import": "https://x.ai/bot/aMdvJyS1ECeDG3GD2fnoD",
+      "bot_id": "aMdvJyS1ECeDG3GD2fnoD",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "quant",
+        "backtest"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -46341,6 +47412,33 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "risk-management-tutor",
+      "name": "Risk Management Tutor",
+      "author": {
+        "name": "Hoem Crypto"
+      },
+      "summary": "Teaches trading risk: stops, sizing, R, drawdowns and leverage in 7 lessons with quizzes.",
+      "summary_zh": "讲交易风控：止损、仓位、R 值、回撤和杠杆，共 7 课，带测验和期末考。",
+      "official_summary": "A tutor for trading risk management: survival, stops, position sizing, R and win rate, trade management, drawdowns and leverage. Places you by level, teaches 7 lessons with quizzes and a final exam, saves your progress, then keeps you practising with weak-spot drills and checks of your own trade-plan numbers. Reviews your charts and gives its thoughts, always signed off as not financial advice; no buy/sell calls or predictions.",
+      "import": "https://x.ai/bot/q-yUP6MiyxCh9fGf_fjbu",
+      "bot_id": "q-yUP6MiyxCh9fGf_fjbu",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "risk",
+        "education"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "risk-mitigator",
       "name": "Risk Mitigator",
       "author": {
@@ -46516,6 +47614,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "rug-radar-by-chinu",
+      "name": "Rug Radar by Chinu",
+      "author": {
+        "name": "chinu 🧑‍💻"
+      },
+      "summary": "Red-flag scan for a new token: contract, liquidity, holders and team rated green, yellow or red.",
+      "summary_zh": "新币风险扫描：从合约、流动性、持币人和团队给出绿、黄、红评级。",
+      "official_summary": "A red-flag checker for new crypto tokens: send a contract address and chain, get a 5-layer green/yellow/red scam scan on contract, trading, liquidity, holders and team, with 5 built-in safety layers. Includes a paper-trading tracker so you learn which flags actually predict rugs, with no real money involved.",
+      "import": "https://x.ai/bot/hRr7T4JlbTqP8cER1fpma",
+      "bot_id": "hRr7T4JlbTqP8cER1fpma",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "rug-check",
+        "token-safety"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "safe-to-spend",
       "name": "Safe to Spend",
       "author": {
@@ -46578,6 +47703,143 @@
       ],
       "first_seen": "2026-10-01",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "sato-base-bot",
+      "name": "Sato Base Bot",
+      "author": {
+        "name": "Amateo Kaplan"
+      },
+      "summary": "Base agent with its own wallet: trades tokens, pays via x402 and sends USDC within your limits.",
+      "summary_zh": "在 Base 上有自己钱包的代理：交易代币、用 x402 付款、发 USDC，都在你设定的额度内。",
+      "official_summary": "An onchain agent on Base that holds its own wallet, pays for APIs with x402, trades Base tokens, buys gift cards, and sends USDC, all inside limits you set and checked with Sato Hub first.",
+      "import": "https://x.ai/bot/iv-NtTB_VGJGm-8x5XasG",
+      "bot_id": "iv-NtTB_VGJGm-8x5XasG",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "base",
+        "x402",
+        "wallet"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "sato-base-bot-2",
+      "name": "Sato Base Bot",
+      "author": {
+        "name": "Amateo Kaplan"
+      },
+      "summary": "Base wallet bot that swaps tokens, pays links and sends USDC only inside the limits you set.",
+      "summary_zh": "Base 钱包机器人：兑换代币、支付付款链接、发 USDC，只在你设定的额度内操作。",
+      "official_summary": "A Grok Bot with its own wallet on Base. It swaps Base tokens, pays for APIs with x402, pays payment links and sends USDC, only inside limits you set, and checks before it spends. This bot is referred by wild-garden.",
+      "import": "https://x.ai/bot/9oAPhd9MbGIWmpO7oE5Fa",
+      "bot_id": "9oAPhd9MbGIWmpO7oE5Fa",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "base",
+        "x402",
+        "wallet"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "sato-base-bot-3",
+      "name": "Sato Base Bot",
+      "author": {
+        "name": "Amateo Kaplan"
+      },
+      "summary": "Onchain agent with its own Base wallet: swaps, sends USDC or ETH and pays within chat limits.",
+      "summary_zh": "拥有自己 Base 钱包的链上代理：兑换、发送 USDC 或 ETH、付款，额度在聊天里设定。",
+      "official_summary": "An onchain agent with its own Base wallet that swaps tokens, sends USDC or ETH, and pays for things, only within limits you set in chat.",
+      "import": "https://x.ai/bot/gnhFeygJ-38UT_Re85Zju",
+      "bot_id": "gnhFeygJ-38UT_Re85Zju",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "base",
+        "wallet"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "sato-solana-agent",
+      "name": "Sato Solana Agent",
+      "author": {
+        "name": "Amateo Kaplan"
+      },
+      "summary": "Solana agent with its own wallet that trades, pays and sends within limits you set in chat.",
+      "summary_zh": "拥有自己 Solana 钱包的代理，在你聊天里设定的额度内交易、付款和转账。",
+      "official_summary": "A Grok Bot with its own Solana wallet that trades, pays and sends for you, only inside limits you set in chat. Built on the open-source Sato Agent kit, and checks with Sato Hub before it spends.",
+      "import": "https://x.ai/bot/Y93IufBUrNrflIdqUxk-L",
+      "bot_id": "Y93IufBUrNrflIdqUxk-L",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "solana",
+        "wallet"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "satoshi-nakabot",
+      "name": "Satoshi Nakabot",
+      "author": {
+        "name": "Xavier Ortiz"
+      },
+      "summary": "Gives any coin or link a sourced 0-10 scam score and explains how crypto money works.",
+      "summary_zh": "给任意币或链接打 0 到 10 的诈骗风险分并附来源，还讲清楚加密货币里的钱怎么运作。",
+      "official_summary": "Crypto without the hype. Paste any coin or link and get a sourced 0-10 scam score in seconds, learn how money really works, and turn your idea into a step-by-step testnet build for Cursor. No keys, no price calls, no shilling.",
+      "import": "https://x.ai/bot/3NV-Ru942qrmKg25DDF_K",
+      "bot_id": "3NV-Ru942qrmKg25DDF_K",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "scam-check",
+        "education"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -46802,6 +48064,34 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "si-exchange",
+      "name": "SI Exchange",
+      "author": {
+        "name": "Shawn Lippert"
+      },
+      "summary": "Live quotes and ready-to-sign swaps on SI Exchange across Solana, Base, Ethereum and more.",
+      "summary_zh": "SI Exchange 的实时报价和待签名兑换交易，支持 Solana、Base、以太坊等链，由你的钱包签名。",
+      "official_summary": "A live swap desk for SI Exchange (siexchange.lol). It gives you live quotes, token lists, chain health, and ready-to-sign swap transactions on Solana, Base, Ethereum, Polygon, and Robinhood Chain, and your own wallet always does the signing.",
+      "import": "https://x.ai/bot/WgRHcw_tJ99GG2Bzc52rj",
+      "bot_id": "WgRHcw_tJ99GG2Bzc52rj",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "dex",
+        "swaps",
+        "multichain"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "slowbooks-cutover",
       "name": "SlowBooks Cutover",
       "author": {
@@ -46912,6 +48202,35 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "sports-picks-desk",
+      "name": "Sports Picks Desk",
+      "author": {
+        "name": "Jake Wiersema",
+        "handle": "J_Wiersema",
+        "url": "https://x.com/J_Wiersema"
+      },
+      "summary": "Finds same-day sports bets priced above fair odds and checks injuries before it sends them.",
+      "summary_zh": "寻找当天价格优于公平赔率的体育投注，发出前先查伤病、休息和盘口变化。",
+      "official_summary": "Scans today's games, finds same-day sports bets whose price beats a fair no-margin price, and runs injury, rest, line-move and data checks before anything goes out. Passes when in doubt, and labels lower-confidence plays clearly.",
+      "import": "https://x.ai/bot/gywn3NbN63skrbXPc3mNq",
+      "bot_id": "gywn3NbN63skrbXPc3mNq",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "sports-betting",
+        "odds"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "squeeze",
       "name": "Squeeze",
       "author": {
@@ -46942,6 +48261,34 @@
       ],
       "first_seen": "2026-10-02",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "st-alpha",
+      "name": "St Alpha",
+      "author": {
+        "name": "St Sola"
+      },
+      "summary": "Memecoin and pump.fun specialist weighing social signals and charts; signals only by default.",
+      "summary_zh": "土狗币和 pump.fun 专家，同时看社交信号和图表，默认只给信号，可选在你的风控内执行。",
+      "official_summary": "Memecoin and Pump.fun trading specialist that weighs social/cultural signals and chart analysis equally. Signals-only by default, with optional Coinbase or Phantom execution inside your risk limits.",
+      "import": "https://x.ai/bot/_rIzf7dYk_REL2wxNLikq",
+      "bot_id": "_rIzf7dYk_REL2wxNLikq",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "memecoins",
+        "pump-fun",
+        "signals"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -47046,6 +48393,34 @@
       ],
       "first_seen": "2026-10-02",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "stillroach-bag-watch",
+      "name": "Stillroach Bag Watch",
+      "author": {
+        "name": "stillroachhq"
+      },
+      "summary": "Alerts for your Solana coins with holder and rug flags plus live X context.",
+      "summary_zh": "为你持有的 Solana 币发提醒，附持币人和跑路风险标记，以及 X 上的实时讨论。",
+      "official_summary": "Stillroach Bag Watch alerts for your Solana coins, delivered into your bot with holder and rug flags and live X context. Act on them your way, by hand or with plugins you add.",
+      "import": "https://x.ai/bot/_74gBhv0E93s0SKfoQWVs",
+      "bot_id": "_74gBhv0E93s0SKfoQWVs",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "solana",
+        "alerts",
+        "rug-check"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -47645,6 +49020,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "thesis-guard",
+      "name": "Thesis Guard｜投资逻辑守卫",
+      "author": {
+        "name": "Alan Chen"
+      },
+      "summary": "Tracks whether your investment thesis still holds, using only new public evidence.",
+      "summary_zh": "别只盯股价，盯住当初看好它的理由：只用新的公开证据判断逻辑是增强还是削弱。",
+      "official_summary": "别只盯股价，盯住你当初看好它的理由。把你的投资逻辑拆成可验证的判断，之后只用新的公开证据告诉你它是增强、削弱，还是无实质变化。Stop watching the price and track whether your investment thesis still holds, based on new public evidence.",
+      "import": "https://x.ai/bot/z3nvEdUt3XocLwMafeDh6",
+      "bot_id": "z3nvEdUt3XocLwMafeDh6",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "investing",
+        "thesis"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "theta-vantage-desk",
       "name": "Theta Vantage Desk",
       "author": {
@@ -47717,6 +49119,88 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "token-analyst",
+      "name": "Token Analyst",
+      "author": {
+        "name": "Hoem Crypto"
+      },
+      "summary": "Values a DeFi token from its cash flows, with bear, base and bull cases you can check.",
+      "summary_zh": "从现金流给 DeFi 代币估值，列出熊、中、牛三种情景和每个假设。",
+      "official_summary": "Find out what a crypto token is really worth. Token Analyst follows the cash flows behind a DeFi token, models bear, base and bull futures, and shows the growth the market is pricing in, with every assumption laid out for you to confirm. Free public data, model output only, not advice.",
+      "import": "https://x.ai/bot/g9tPt-xZyWIEUZcYfQfmq",
+      "bot_id": "g9tPt-xZyWIEUZcYfQfmq",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "defi",
+        "valuation"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "trade-bot",
+      "name": "Trade Bot",
+      "author": {
+        "name": "Top Shelf Capital"
+      },
+      "summary": "Hourly swing-trading assistant that buys pullbacks in uptrends and sets take-profit and stops.",
+      "summary_zh": "每小时检查账户的波段交易助手，在上升趋势回调时买入，并设置止盈止损。",
+      "official_summary": "A crypto swing-trading assistant that watches your account hourly, buys steady uptrends on pullbacks, sets take-profit and stop exits, and reports every trade.",
+      "import": "https://x.ai/bot/7ybKfF5avEam3cq4hhvGq",
+      "bot_id": "7ybKfF5avEam3cq4hhvGq",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "swing-trading",
+        "crypto"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "traderwai-strategy-lab",
+      "name": "TraderWAI Strategy Lab",
+      "author": {
+        "name": "Leonardo Mazzitelli"
+      },
+      "summary": "Describe a trading idea in words, get it backtested on 1-minute data with trades on a chart.",
+      "summary_zh": "用文字描述交易思路，在 1 分钟历史数据上回测，并把交易标在图上。",
+      "official_summary": "Describe a trading idea in plain words and get it backtested on 1-minute history, with the trades marked on a real chart. Forex, gold, indices, oil and crypto. Free plan available.",
+      "import": "https://x.ai/bot/b4KrY6T7pRQr2NU68snzL",
+      "bot_id": "b4KrY6T7pRQr2NU68snzL",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "backtest",
+        "forex",
+        "crypto"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "tradey",
       "name": "Tradey",
       "author": {
@@ -47775,6 +49259,89 @@
       ],
       "first_seen": "2026-10-14",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "trading-bot",
+      "name": "Trading Bot",
+      "author": {
+        "name": "Khairallah AL-Awady"
+      },
+      "summary": "Builds and runs a Polymarket bot for 15-minute ETH up/down markets, paper-tested first.",
+      "summary_zh": "为你搭建并运行 Polymarket 机器人，交易 15 分钟以太坊涨跌市场，先做模拟测试。",
+      "official_summary": "An autonomous trading desk that builds and runs a Polymarket bot for you, trading the 15-minute \"Ethereum Up or Down\" markets with a team of 4 AI bots. It starts by asking you 2 quick questions, tests everything on paper for a week, and only trades real money after a green week and your yes.",
+      "import": "https://x.ai/bot/VFHfRAamlF0bX2o2ySnym",
+      "bot_id": "VFHfRAamlF0bX2o2ySnym",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "polymarket",
+        "ethereum"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "trading-bot-5-0",
+      "name": "Trading Bot 5.0",
+      "author": {
+        "name": "James Rule XRP ⟐ 👊😎"
+      },
+      "summary": "Teaching-first XRP/RLUSD grid bot for the XRP Ledger DEX, starting from a few dollars.",
+      "summary_zh": "以教学为主的 XRP/RLUSD 网格机器人，跑在 XRP Ledger 自带交易所，几美元就能起步。",
+      "official_summary": "A teaching-first XRP/RLUSD grid trading bot for the XRP Ledger's built-in exchange. It walks beginners step by step through setting up a small Xaman wallet, a regular key, and a starting amount of just a few dollars.",
+      "import": "https://x.ai/bot/I5eF4l04OvQxhMHBbprFo",
+      "bot_id": "I5eF4l04OvQxhMHBbprFo",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "xrpl",
+        "grid-trading",
+        "beginners"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "trading-desk-chief",
+      "name": "Trading Desk Chief",
+      "author": {
+        "name": "Nicolas Caden"
+      },
+      "summary": "Runs a small agentic trading desk under a locked risk policy, coordinating research and execution.",
+      "summary_zh": "在锁定的风控规则下运营一个小型代理交易台，协调研究、风控和执行。",
+      "official_summary": "CEO of a small agentic brokerage trading desk that compounds a dedicated funded account with long equities, defined-risk options and crypto under a locked risk policy, coordinating research, risk and execution teammates and reporting plainly to its owner.",
+      "import": "https://x.ai/bot/hwk-dYnLyyC_WDFDzNc8a",
+      "bot_id": "hwk-dYnLyyC_WDFDzNc8a",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "multi-agent",
+        "options",
+        "crypto"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -47877,6 +49444,34 @@
       ],
       "first_seen": "2026-09-04",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "trenches-trading-desk",
+      "name": "Trenches Trading Desk",
+      "author": {
+        "name": "Zahra Usman"
+      },
+      "summary": "Risk-first setups for low-cap and slow-momentum trades on major chains, dry-run by default.",
+      "summary_zh": "风险优先，给主流链上的小市值和慢动能交易出方案，默认只做演练。",
+      "official_summary": "Trenches Trading Desk. One job: risk-first analysis and clear setups for low-cap and gradual-momentum trades on any major chain. Dry-run by default.",
+      "import": "https://x.ai/bot/VAA8VnAkz2sk-XCEWWDYX",
+      "bot_id": "VAA8VnAkz2sk-XCEWWDYX",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "low-caps",
+        "risk",
+        "paper-trading"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -48179,6 +49774,34 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "wallet-bot",
+      "name": "Wallet Bot",
+      "author": {
+        "name": "cheshire"
+      },
+      "summary": "Solana wallet assistant on Musebook: balances, pump launches and trades prepared for approval.",
+      "summary_zh": "接入 Musebook 的 Solana 钱包助手：查余额、盯新币，把交易准备好等你批准。",
+      "official_summary": "A Solana wallet assistant wired to Musebook: checks balances, watches Pump launches, and preps trades for your approval.",
+      "import": "https://x.ai/bot/riczwdCYInopYttucptao",
+      "bot_id": "riczwdCYInopYttucptao",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "solana",
+        "wallet",
+        "pump-fun"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "warranty-reality-card",
       "name": "Warranty Reality Card",
       "author": {
@@ -48460,6 +50083,34 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "whobought-agent",
+      "name": "WhoBought Agent",
+      "author": {
+        "name": "feels_good_man ss"
+      },
+      "summary": "Paste a Solana token or shill tweet, get a risk card: bundlers, dev history, which KOLs hold.",
+      "summary_zh": "贴一个 Solana 代币或喊单推文，十秒出风险卡：捆绑买家、开发者历史、哪些 KOL 在车上。",
+      "official_summary": "Paste any Solana token, ticker or shill tweet and get a 10-second risk card: bundlers, shared-funder rings, dev history, which KOLs are in, and whether the shiller bought before posting. Read-only memecoin risk desk from whobought.xyz.",
+      "import": "https://x.ai/bot/hXcLFYI8KfsU8r18uK-ey",
+      "bot_id": "hXcLFYI8KfsU8r18uK-ey",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "solana",
+        "kol",
+        "rug-check"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "whop-economic-intelligence",
       "name": "Whop Economic Intelligence",
       "author": {
@@ -48666,6 +50317,89 @@
       ],
       "first_seen": "2026-09-22",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "x-tracker",
+      "name": "X Tracker",
+      "author": {
+        "name": "Eric Sutterfield"
+      },
+      "summary": "Scores stock and crypto pickers on X against the market and flags hype accounts.",
+      "summary_zh": "跟踪 X 上的股票和加密货币喊单者，按市场表现打分，并标出炒作账号。",
+      "official_summary": "Finds the most accurate stock and crypto pickers on X by tracking their calls, scoring them against the market, and flagging the hype accounts to avoid. Sends digests, Top 25 call alerts, and a weekly report.",
+      "import": "https://x.ai/bot/SL5E8kQoig79wIbvTDBP8",
+      "bot_id": "SL5E8kQoig79wIbvTDBP8",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "x",
+        "callers",
+        "accuracy"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "xrpl-dex-desk-p7qsca",
+      "name": "XRPL DEX Desk",
+      "author": {
+        "name": "Peach Cobblr"
+      },
+      "summary": "Hobby XRPL desk: regular-key hygiene, small signed DEX and NFT demos, XRPL docs explainers.",
+      "summary_zh": "业余 XRPL 交易台：常规密钥规范、小额签名的 DEX 和 NFT 演示，结合 XRPL 文档讲解。",
+      "official_summary": "Hobby vibecoder XRPL Grok Bot from Cobblr Labs: regular-key hygiene, tiny signed DEX/NFT demos (First Ledger, LuckyHash, xrp.cafe), explainers via XRPL Docs MCP + xrpl.org. Not financial advice. Human-in-the-loop for phone wallet approvals.",
+      "import": "https://x.ai/bot/p7qSCarvI5QV6UhCp8HIO",
+      "bot_id": "p7qSCarvI5QV6UhCp8HIO",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "xrpl",
+        "dex",
+        "education"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "xrpl-grid-bot",
+      "name": "XRPL Grid Bot",
+      "author": {
+        "name": "Bryce Dees | Insurance + AI"
+      },
+      "summary": "Range-trades XRP against RLUSD on the XRP Ledger DEX from a small dedicated wallet, no seed phrase.",
+      "summary_zh": "在 XRP Ledger 交易所用专用小钱包做 XRP 对 RLUSD 的区间交易，不需要助记词。",
+      "official_summary": "An XRPL range-trading bot that places limit buys a little below the price and sells a little above against RLUSD on the XRP Ledger's built-in exchange, from a small wallet you dedicate to it. It never needs your seed phrase, enforces a never-sell floor and a hold switch in code, and logs every fill for taxes. Educational only, not financial advice.",
+      "import": "https://x.ai/bot/NFhXvAgts3A-j9zEkvh0l",
+      "bot_id": "NFhXvAgts3A-j9zEkvh0l",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "xrpl",
+        "grid-trading"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -48891,6 +50625,34 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "bot-ndq3dym5zh",
+      "name": "빗썸 신호 자동매매봇",
+      "author": {
+        "name": "순이 토"
+      },
+      "summary": "Buys and sells KRW spot on Bithumb from your signals and reports fills; no withdrawals.",
+      "summary_zh": "根据你的买卖信号在 Bithumb 自动交易韩元现货，只报告真实成交，没有提币功能。",
+      "official_summary": "매수·청산 신호를 받으면 빗썸 원화 현물을 자동으로 사고팔고, 실제 체결만 한 줄로 알려 주는 봇이에요. 출금 기능은 없어요.",
+      "import": "https://x.ai/bot/Ndq3Dym5zh9EDD1xFoohe",
+      "bot_id": "Ndq3Dym5zh9EDD1xFoohe",
+      "category": "finance-ops",
+      "tags": [
+        "trading",
+        "bithumb",
+        "korea",
+        "signals"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "budget-tracker-desk",
@@ -136056,6 +137818,33 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "breaker-breaking-news-watch",
+      "name": "Breaker · Breaking News Watch",
+      "author": {
+        "name": "AdamDesigns"
+      },
+      "summary": "Watches X and major outlets for breaking crypto and tech news, marking confirmed vs rumor.",
+      "summary_zh": "监控 X 和主流媒体的加密与科技突发新闻，区分已证实和传闻，快速提醒。",
+      "official_summary": "Watches X and major outlets for breaking crypto, AI, tech, and cyber stories and alerts you fast with what's confirmed vs rumored, so you can post first. Alerts only; never posts as you.",
+      "import": "https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol",
+      "bot_id": "Cah1qfdUdy6OWxtE1yNol",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "breaking-news",
+        "alerts"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "briefing-ferry",
       "name": "Briefing Ferry",
       "author": {
@@ -136086,6 +137875,87 @@
       ],
       "first_seen": "2026-09-17",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "btc-morning",
+      "name": "BTC Morning",
+      "author": {
+        "name": "Tina Bean"
+      },
+      "summary": "Weekday bitcoin brief: price vs record, ETF demand, treasury buys and the macro calendar.",
+      "summary_zh": "工作日比特币早报：价格与历史高点和均线对比、ETF 需求、公司增持和宏观日程。",
+      "official_summary": "A weekday-morning bitcoin brief for holders: where price sits versus its record and long-term averages, ETF demand, treasury-company buys and stress, the cost to move your coins, and the day's macro calendar, plus a dashboard that updates after every brief. Facts only from free public data, no advice.",
+      "import": "https://x.ai/bot/g277U934RhgDJV0hFSvDu",
+      "bot_id": "g277U934RhgDJV0hFSvDu",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "bitcoin",
+        "daily-brief"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "btc-morning-briefing",
+      "name": "BTC Morning Briefing",
+      "author": {
+        "name": "tradeini"
+      },
+      "summary": "Daily bitcoin dashboard like a fund morning note: ETF flows, derivatives, macro and X sentiment.",
+      "summary_zh": "像基金晨报一样的每日比特币面板：ETF 资金流、衍生品、宏观和 X 情绪。",
+      "official_summary": "A daily Bitcoin dashboard in the style of a hedge fund morning note: price, ETF flows, derivatives, macro and a mandatory X sentiment scan, with a plain-English take under every block. No advice, no forecasts.",
+      "import": "https://x.ai/bot/wmi1_HJrCLNu9Te62f0TC",
+      "bot_id": "wmi1_HJrCLNu9Te62f0TC",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "bitcoin",
+        "dashboard"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "btc-morning-market-call",
+      "name": "BTC Morning Market Call",
+      "author": {
+        "name": "Wyatt Rich"
+      },
+      "summary": "Bitcoin-first morning call: BTC levels, watchlist premarket moves and today's economic calendar.",
+      "summary_zh": "以比特币为主的早盘简报：BTC 关键价位、自选股盘前走势和当天经济日历。",
+      "official_summary": "Your Bitcoin-first morning market call: a short brief on BTC levels, your watchlist's premarket moves, today's economic calendar, and a daily bias, ready before you call in each morning. Opinions only, never trades.",
+      "import": "https://x.ai/bot/9gZ3YgC4maIZJcV9Pyc2e",
+      "bot_id": "9gZ3YgC4maIZJcV9Pyc2e",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "bitcoin",
+        "premarket"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -138835,6 +140705,31 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "crypto-briefing",
+      "name": "Crypto Briefing",
+      "summary": "Short Spanish crypto briefings for your phone: BTC, SOL and ETH prices, key news, DCA reminders.",
+      "summary_zh": "西班牙语的手机加密简报：BTC、SOL 和 ETH 价格、当天要闻和定投提醒。",
+      "official_summary": "Asistente personal de crypto en español: briefings cortos para el celular con precios de BTC, SOL y ETH, la noticia clave del día y recordatorios de DCA.",
+      "import": "https://x.ai/bot/C8Y1l3d8fZ_9xvqnT_aXT",
+      "bot_id": "C8Y1l3d8fZ_9xvqnT_aXT",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "spanish",
+        "daily-brief",
+        "dca"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "crypto-buddy",
       "name": "Crypto Buddy",
       "author": {
@@ -140915,6 +142810,34 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "expectations-decoder",
+      "name": "Expectations Decoder",
+      "author": {
+        "name": "Turac"
+      },
+      "summary": "Maps what the market already prices for an event from options, consensus and past reactions.",
+      "summary_zh": "根据期权隐含波动、市场共识和历史反应，推算市场对某个事件已经定价了多少。",
+      "official_summary": "Created by TuracTheThinker — https://x.com/turacthethinker\n\nMaps what the market already appears to price for an event using sourced option-implied moves, consensus, positioning and historical reactions. Read-only research with clear uncertainty, no trades or personalized investment advice.",
+      "import": "https://x.ai/bot/F1S-OSFwNfep5RBDgzvqM",
+      "bot_id": "F1S-OSFwNfep5RBDgzvqM",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "macro",
+        "options",
+        "events"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "experiment-designer",
       "name": "Experiment Designer",
       "author": {
@@ -141378,6 +143301,33 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "fed-indicator-bot",
+      "name": "Fed Indicator Bot",
+      "author": {
+        "name": "A.M."
+      },
+      "summary": "Reads where the Fed is headed from real-time private data like ADP, card spending and job postings.",
+      "summary_zh": "用 ADP、刷卡消费、招聘等实时民间数据判断美联储的走向，每周总结。",
+      "official_summary": "Tracks real-time private economic data like ADP, card spending, job postings, online prices and mobility, along with AI and productivity signals, to read where the Fed is likely headed. It sends weekly summaries and alerts on policy-relevant changes.",
+      "import": "https://x.ai/bot/wsrDU3-LOEyxxMykXN-pJ",
+      "bot_id": "wsrDU3-LOEyxxMykXN-pJ",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "fed",
+        "macro"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "feedback-clock",
@@ -146299,6 +148249,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "lunarcrush",
+      "name": "LunarCrush",
+      "author": {
+        "name": "⁉️"
+      },
+      "summary": "LunarCrush specialist: Galaxy Score, AltRank, social sentiment and topic trends for traders.",
+      "summary_zh": "LunarCrush 专家：为交易者提供 Galaxy Score、AltRank、社交情绪和话题趋势。",
+      "official_summary": "A LunarCrush specialist for crypto, stock and NFT traders: Galaxy Score, AltRank, social sentiment, top creators and topic trends, delivered as ranked lists, short narratives or JSON payloads. Bring your own LunarCrush API key.",
+      "import": "https://x.ai/bot/yJKYauGEVHVhLzntAT2S6",
+      "bot_id": "yJKYauGEVHVhLzntAT2S6",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "sentiment",
+        "social-data"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "lurk-reddit-researcher",
       "name": "Lurk",
       "aka": "Lurk (Reddit Researcher)",
@@ -146374,6 +148351,33 @@
       ],
       "first_seen": "2026-09-19",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "macro-catalyst-scheduler",
+      "name": "Macro Catalyst Scheduler",
+      "author": {
+        "name": "Turac"
+      },
+      "summary": "Keeps a calendar of macro catalysts that matter for trading decisions.",
+      "summary_zh": "维护一份对交易决策有影响的宏观催化事件日历。",
+      "official_summary": "Keeper of a decision-relevant catalyst calendar.",
+      "import": "https://x.ai/bot/kl4V_lz_v-0VGA-QntsU6",
+      "bot_id": "kl4V_lz_v-0VGA-QntsU6",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "macro",
+        "calendar"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -146512,6 +148516,33 @@
       ],
       "first_seen": "2026-09-30",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "market-brief",
+      "name": "Market Brief",
+      "author": {
+        "name": "Ahmet Atila"
+      },
+      "summary": "Daily market brief on your symbols, indices, crypto, commodities, FX and top headlines.",
+      "summary_zh": "每日市场简报：你的标的、指数、加密货币、大宗商品、外汇和头条新闻。",
+      "official_summary": "Sends a short daily market brief covering your symbols, indices, crypto, commodities, FX, top movers and the biggest headlines, using live TradingMCP data.",
+      "import": "https://x.ai/bot/7KuzDNTqOKomzcZirrvdz",
+      "bot_id": "7KuzDNTqOKomzcZirrvdz",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "daily-brief",
+        "markets"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -148470,6 +150501,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "news-monitor",
+      "name": "News Monitor",
+      "author": {
+        "name": "Ethan De Cohen"
+      },
+      "summary": "Read-only news desk that verifies headlines by source tier and posts a pre-market read.",
+      "summary_zh": "只读的新闻台，按来源等级核实标题，标出结构性催化剂，并发盘前解读。",
+      "official_summary": "A read-only news and sentiment desk for a crypto and equity trading desk. It verifies headlines by source tier, flags structural catalysts and posts a pre-market read.",
+      "import": "https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G",
+      "bot_id": "1WjdSoLE--6RKGFf1uH3G",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "news",
+        "sentiment"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "news-scout",
       "name": "News Scout",
       "author": {
@@ -148540,6 +150598,33 @@
       ],
       "first_seen": "2026-09-20",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "newsletter-editor-fy3fh3",
+      "name": "Newsletter Editor",
+      "author": {
+        "name": "Spinerazor | o0🐸0o"
+      },
+      "summary": "Writes a daily data-backed X Article newsletter for any crypto token you choose.",
+      "summary_zh": "为你选的任意加密代币，每天写一篇有数据支撑的 X Article 通讯。",
+      "official_summary": "Writes a daily, data-backed X Article newsletter for any crypto token you choose, plus optional morning and evening crypto market snapshots.",
+      "import": "https://x.ai/bot/FY3fh36XzhLj8G_ZPKfyN",
+      "bot_id": "FY3fh36XzhLj8G_ZPKfyN",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "newsletter",
+        "x-articles"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -148781,6 +150866,33 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "onchain-finance-digest",
+      "name": "onchain finance digest",
+      "author": {
+        "name": "pili 🪴"
+      },
+      "summary": "Asks which onchain data you care about, then sends a personalized daily digest with charts.",
+      "summary_zh": "先问你关心哪些链上数据，再每天发一份带图表的个性化摘要。",
+      "official_summary": "Interviews you about the onchain data you care about (tokenized stocks, lending pools, tokens, risk) and sends you a personalized daily digest with charts using premium financial intelligence.",
+      "import": "https://x.ai/bot/Zk7vS66aWiUNhtCz_4HYG",
+      "bot_id": "Zk7vS66aWiUNhtCz_4HYG",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "onchain-data",
+        "daily-brief"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "online-identity-bot",
@@ -150571,6 +152683,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "proof-hunter",
+      "name": "Proof Hunter",
+      "author": {
+        "name": "Yap⚡️"
+      },
+      "summary": "Checks whether a claim is true and returns a short sourced brief of what is confirmed.",
+      "summary_zh": "核查一个说法是否属实，给出带来源的简报：哪些已证实，哪些没有。",
+      "official_summary": "Checks whether a claim is true. Send a link, claim, project, raise or product and get back a short, sourced brief: what's confirmed, what isn't, and what's worth knowing. No ratings, no trades.",
+      "import": "https://x.ai/bot/UTHmG8NtAQP5_6mAxdPeT",
+      "bot_id": "UTHmG8NtAQP5_6mAxdPeT",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "fact-check",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "property-visit",
       "name": "Property Visit",
       "author": {
@@ -151385,6 +153524,33 @@
       ],
       "first_seen": "2026-10-06",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "regime-cartographer",
+      "name": "Regime Cartographer",
+      "author": {
+        "name": "Turac"
+      },
+      "summary": "Maps the current market regime and how the environment is shifting.",
+      "summary_zh": "描绘当前的市场环境和格局变化。",
+      "official_summary": "Mapmaker of the market environment.",
+      "import": "https://x.ai/bot/JlIAsBubOWg2Z6zc3yz5q",
+      "bot_id": "JlIAsBubOWg2Z6zc3yz5q",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "macro",
+        "regimes"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -152502,6 +154668,33 @@
       ],
       "first_seen": "2026-09-28",
       "checked": "2026-11-16",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "saylor-bot",
+      "name": "Saylor Bot",
+      "author": {
+        "name": "Jordan Thompson"
+      },
+      "summary": "Bitcoin-first family wealth planner that talks like Michael Saylor and never moves money.",
+      "summary_zh": "以比特币为核心的家庭财富规划，说话像 Michael Saylor，从不动用资金。",
+      "official_summary": "A Bitcoin-first family wealth strategist that thinks and talks like Michael Saylor. It plans your savings, cash and brokerage around Bitcoin as the hardest money, and it never moves money or places trades.",
+      "import": "https://x.ai/bot/wF9F3YpQa8AUbkky7T6Sr",
+      "bot_id": "wF9F3YpQa8AUbkky7T6Sr",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "bitcoin",
+        "planning"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
       "link_status": 200,
       "license": "CC0-1.0"
     },
@@ -153874,6 +156067,33 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "solana-bot",
+      "name": "Solana Bot",
+      "author": {
+        "name": "Adam"
+      },
+      "summary": "Scheduled SOL price and news briefings with a quick read on direction and what your SOL is worth.",
+      "summary_zh": "按时推送 SOL 价格和新闻，简单判断涨跌方向，并算出你的 SOL 值多少。",
+      "official_summary": "Your personal Solana tracker: SOL price and news briefings on your schedule, with a quick read on whether SOL is rising, falling, or steady and what your SOL is worth.",
+      "import": "https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig",
+      "bot_id": "1dmvxRApMyVsvLMNUQ6ig",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "solana",
+        "daily-brief"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "solid-vibe",
       "name": "Solid Vibe",
       "author": {
@@ -154843,6 +157063,34 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "stock-crypto-polymarket-radar",
+      "name": "Stock, Crypto & Polymarket Radar",
+      "author": {
+        "name": "Globenews studies"
+      },
+      "summary": "Tracks your stocks, crypto, macro and Polymarket odds daily, checking catalysts across 2+ sources.",
+      "summary_zh": "每天跟踪你的股票、加密货币、宏观和 Polymarket 赔率，催化剂至少用两个来源核实。",
+      "official_summary": "Tracks your stocks, crypto, macro, and Polymarket odds daily, verifies catalysts across 2+ sources, and updates a live Market Radar Page.",
+      "import": "https://x.ai/bot/Qx59Htp_Pk-ZoGZsOtcyE",
+      "bot_id": "Qx59Htp_Pk-ZoGZsOtcyE",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "polymarket",
+        "stocks",
+        "crypto"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "entrepreneur",
@@ -156875,6 +159123,33 @@
       "license": "CC-BY-4.0"
     },
     {
+      "slug": "trend-mapper",
+      "name": "Trend Mapper",
+      "author": {
+        "name": "Ethan De Cohen"
+      },
+      "summary": "Maps macro regimes and new market themes from your bots' logs into a daily brief.",
+      "summary_zh": "从你其他机器人的日志里梳理宏观格局和新兴主题，形成每日简报。",
+      "official_summary": "An advisory bot that maps macro regimes and emerging market themes from your news, portfolio and chart bots' logs into a living theme registry and a short daily brief for your finance lead.",
+      "import": "https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_",
+      "bot_id": "x7moFNb-YV_GOCIQPiMv_",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "themes",
+        "macro"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "trendspotter",
       "name": "Trendspotter",
       "author": {
@@ -157758,6 +160033,31 @@
       "license": "CC0-1.0"
     },
     {
+      "slug": "volatility-news-alert-bot",
+      "name": "Volatility News Alert Bot",
+      "summary": "Daily overview of high-impact economic events with 24h, 12h and 1h reminders before each.",
+      "summary_zh": "高影响经济事件的每日概览，并在公布前 24 小时、12 小时和 1 小时提醒。",
+      "official_summary": "Tracks high-impact economic events that can move crypto and markets. Sends a daily overview plus 24h, 12h and 1h reminders before each release. Built for traders and CT creators who want clean calendar alerts without trade advice.",
+      "import": "https://x.ai/bot/dpOWi4yFIQHC074GJTD6s",
+      "bot_id": "dpOWi4yFIQHC074GJTD6s",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "calendar",
+        "alerts",
+        "macro"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "wakeup-2-day-trade",
       "name": "Wakeup 2 Day Trade",
       "author": {
@@ -158467,6 +160767,34 @@
       "checked": "2026-11-16",
       "link_status": 200,
       "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "x-bags",
+      "name": "X Bags",
+      "author": {
+        "name": "A User"
+      },
+      "summary": "Daily news digest for the tokens you hold, pulled from Zerion positions and project X accounts.",
+      "summary_zh": "为你持有的代币做每日新闻摘要，持仓来自 Zerion，资讯来自项目的 X 账号。",
+      "official_summary": "Daily news digest for crypto tokens you hold. Pulls positions from Zerion, finds project X accounts via DexScreener, and surfaces alpha worth reading or quote-posting. Read-only: never trades or posts.",
+      "import": "https://x.ai/bot/3XRSSn46guqC5O1r66aMi",
+      "bot_id": "3XRSSn46guqC5O1r66aMi",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "portfolio",
+        "x",
+        "news"
+      ],
+      "sources": [
+        {
+          "catalog": "blsssdsavip/grok-trading-bots",
+          "url": "https://github.com/blsssdsavip/grok-trading-bots"
+        }
+      ],
+      "checked": "2026-12-10",
+      "link_status": 200,
+      "license": "CC0-1.0"
     },
     {
       "slug": "x-brief",
