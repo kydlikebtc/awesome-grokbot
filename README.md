@@ -1,13 +1,13 @@
 <h1 align="center">awesome-grokbot</h1>
 
-<h3 align="center">5010 live <code>x.ai/bot</code> shares for Grok Bot.<br>Every link status-checked. Every row attributed to where it came from.</h3>
+<h3 align="center">4990 live <code>x.ai/bot</code> shares for Grok Bot.<br>Every link status-checked. Every row attributed to where it came from.</h3>
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
   <a href="https://github.com/kydlikebtc/awesome-grokbot"><img src="https://img.shields.io/github/stars/kydlikebtc/awesome-grokbot?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
   <a href="https://github.com/kydlikebtc/awesome-grokbot/fork"><img src="https://img.shields.io/github/forks/kydlikebtc/awesome-grokbot?style=flat-square&color=green" alt="Forks"></a>
-  <a href="catalog.json"><img src="https://img.shields.io/badge/live%20shares-5010-blueviolet?style=flat-square" alt="Live shares"></a>
-  <a href="#section-method"><img src="https://img.shields.io/badge/links%20checked-2026--11--16-success?style=flat-square" alt="Links checked"></a>
+  <a href="catalog.json"><img src="https://img.shields.io/badge/live%20shares-4990-blueviolet?style=flat-square" alt="Live shares"></a>
+  <a href="#section-method"><img src="https://img.shields.io/badge/links%20checked-2026--12--14-success?style=flat-square" alt="Links checked"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
   <a href="LICENSE-CC0"><img src="https://img.shields.io/badge/catalog-CC0--1.0-lightgrey?style=flat-square" alt="CC0"></a>
 </p>
@@ -21,13 +21,13 @@
 ## ⚡️ What's different
 
 <table>
-  <tr><td align="right"><b>5010</b></td><td>live shares, every link fetched on 2026-11-16 — not copied from another list</td></tr>
+  <tr><td align="right"><b>4990</b></td><td>live shares, every link fetched on 2026-12-14 — not copied from another list</td></tr>
   <tr><td align="right"><b>daily</b></td><td>re-checked and synced against four upstream catalogs by <a href=".github/workflows/daily-update.yml">a scheduled job</a>, not a one-off scrape</td></tr>
-  <tr><td align="right"><b>93</b></td><td>dead links quarantined in <a href="retired.json"><code>retired.json</code></a>, not left rotting in place</td></tr>
-  <tr><td align="right"><b>5010</b></td><td>rows with a hand-written Chinese summary</td></tr>
-  <tr><td align="right"><b>5010</b></td><td>rows naming the catalog they came from — 2136 also link the original post</td></tr>
-  <tr><td align="right"><b>217</b></td><td>rows whose name had drifted from the live page, kept searchable as <code>aka</code></td></tr>
-  <tr><td align="right"><b><a href="https://kydlikebtc.github.io/awesome-grokbot/#official=1">56</a></b></td><td>published by an organisation itself rather than an individual — SpaceX, marked <sup>official</sup> in the lists</td></tr>
+  <tr><td align="right"><b>248</b></td><td>dead links quarantined in <a href="retired.json"><code>retired.json</code></a>, not left rotting in place</td></tr>
+  <tr><td align="right"><b>4990</b></td><td>rows with a hand-written Chinese summary</td></tr>
+  <tr><td align="right"><b>4990</b></td><td>rows naming the catalog they came from — 2106 also link the original post</td></tr>
+  <tr><td align="right"><b>235</b></td><td>rows whose name had drifted from the live page, kept searchable as <code>aka</code></td></tr>
+  <tr><td align="right"><b><a href="https://kydlikebtc.github.io/awesome-grokbot/#official=1">57</a></b></td><td>published by an organisation itself rather than an individual — SpaceX, marked <sup>official</sup> in the lists</td></tr>
 </table>
 
 Names and blurbs are read from the live share page, not from another catalog. How the catalog was built, and what it does **not** verify: [docs/method.md](docs/method.md).
@@ -42,23 +42,23 @@ Names and blurbs are read from the live share page, not from another catalog. Ho
 
 <p align="center">
   <a href="https://kydlikebtc.github.io/awesome-grokbot/"><strong>kydlikebtc.github.io/awesome-grokbot</strong></a><br>
-  <sub>Instant search over all 5010 rows · eight category filters · EN/中文 · shareable filtered URLs · no build step, no tracking, no cookies</sub>
+  <sub>Instant search over all 4990 rows · eight category filters · EN/中文 · shareable filtered URLs · no build step, no tracking, no cookies</sub>
 </p>
 
 **Every filter lives in the URL.** These links open a pre-filtered view — and stay shareable:
 
 <p align="center">
-  <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=coding-shipping">🛠️ Coding&nbsp;&amp;&nbsp;shipping <b>316</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=inbox-calendar">📥 Inbox&nbsp;&amp;&nbsp;calendar <b>485</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=research-briefings">🔍 Research&nbsp;&amp;&nbsp;briefings <b>784</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=customer-sales">🤝 Customer&nbsp;&amp;&nbsp;sales <b>290</b></a><br>
-  <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=finance-ops">💰 Finance&nbsp;&amp;&nbsp;ops <b>305</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=content-publishing">✍️ Content&nbsp;&amp;&nbsp;publishing <b>533</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=personal-admin">🏠 Personal&nbsp;admin <b>2073</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=teams-handoffs">🧭 Teams&nbsp;&amp;&nbsp;handoffs <b>224</b></a>
+  <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=coding-shipping">🛠️ Coding&nbsp;&amp;&nbsp;shipping <b>313</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=inbox-calendar">📥 Inbox&nbsp;&amp;&nbsp;calendar <b>494</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=research-briefings">🔍 Research&nbsp;&amp;&nbsp;briefings <b>773</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=customer-sales">🤝 Customer&nbsp;&amp;&nbsp;sales <b>292</b></a><br>
+  <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=finance-ops">💰 Finance&nbsp;&amp;&nbsp;ops <b>302</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=content-publishing">✍️ Content&nbsp;&amp;&nbsp;publishing <b>528</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=personal-admin">🏠 Personal&nbsp;admin <b>2070</b></a> · <a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=teams-handoffs">🧭 Teams&nbsp;&amp;&nbsp;handoffs <b>218</b></a>
 </p>
 
 ## 📖 Quick links
 
 | Go to | For |
 | --- | --- |
-| 🌐 [**Browse as a site**](https://kydlikebtc.github.io/awesome-grokbot/) | Search and filter all 5010 rows in the browser |
-| 📦 [`catalog.json`](catalog.json) | All 5010 live entries, schema-validated |
-| 🪦 [`retired.json`](retired.json) | 93 shares that stopped resolving |
+| 🌐 [**Browse as a site**](https://kydlikebtc.github.io/awesome-grokbot/) | Search and filter all 4990 rows in the browser |
+| 📦 [`catalog.json`](catalog.json) | All 4990 live entries, schema-validated |
+| 🪦 [`retired.json`](retired.json) | 248 shares that stopped resolving |
 | 🔐 [Before you import](docs/vetting.md) | Safety checklist. Read this before adding anything |
 | 🧪 [Data & method](docs/method.md) | How the catalog was built and how to reproduce it |
 | 🤖 [Scout routine](docs/routine.md) | A Grok Bot routine that finds new shares on X, first-hand |
@@ -82,34 +82,34 @@ Names and blurbs are read from the live share page, not from another catalog. Ho
 
 <table>
   <tr>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/coding-shipping.md">🛠️ Coding &amp; shipping</a></strong><br><sub>316 bots</sub></p><sub>Write code, review PRs, babysit coding agents, keep the box healthy.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=coding-shipping">filter on the site ↗</a></sub></td>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/inbox-calendar.md">📥 Inbox &amp; calendar</a></strong><br><sub>485 bots</sub></p><sub>Triage mail, draft replies, defend the calendar, run the weekday rhythm.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=inbox-calendar">filter on the site ↗</a></sub></td>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/research-briefings.md">🔍 Research &amp; briefings</a></strong><br><sub>784 bots</sub></p><sub>Watch a beat, verify claims, and hand back one short brief.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=research-briefings">filter on the site ↗</a></sub></td>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/customer-sales.md">🤝 Customer &amp; sales</a></strong><br><sub>290 bots</sub></p><sub>Prospecting, outbound drafts, call support, and account follow-through.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=customer-sales">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/coding-shipping.md">🛠️ Coding &amp; shipping</a></strong><br><sub>313 bots</sub></p><sub>Write code, review PRs, babysit coding agents, keep the box healthy.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=coding-shipping">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/inbox-calendar.md">📥 Inbox &amp; calendar</a></strong><br><sub>494 bots</sub></p><sub>Triage mail, draft replies, defend the calendar, run the weekday rhythm.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=inbox-calendar">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/research-briefings.md">🔍 Research &amp; briefings</a></strong><br><sub>773 bots</sub></p><sub>Watch a beat, verify claims, and hand back one short brief.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=research-briefings">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/customer-sales.md">🤝 Customer &amp; sales</a></strong><br><sub>292 bots</sub></p><sub>Prospecting, outbound drafts, call support, and account follow-through.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=customer-sales">filter on the site ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/finance-ops.md">💰 Finance &amp; ops</a></strong><br><sub>305 bots</sub></p><sub>Receipts, subscriptions, invoices, spend audits, and back-office chores.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=finance-ops">filter on the site ↗</a></sub></td>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/content-publishing.md">✍️ Content &amp; publishing</a></strong><br><sub>533 bots</sub></p><sub>Drafting, editing, design, video, and the queue that ships it.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=content-publishing">filter on the site ↗</a></sub></td>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/personal-admin.md">🏠 Personal admin</a></strong><br><sub>2073 bots</sub></p><sub>Groceries, household logistics, family schedules, health, and shopping.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=personal-admin">filter on the site ↗</a></sub></td>
-    <td width="25%" valign="top"><p><strong><a href="docs/category/teams-handoffs.md">🧭 Teams &amp; handoffs</a></strong><br><sub>224 bots</sub></p><sub>Bots that run other bots: rosters, delegation, budgets, and handoffs.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=teams-handoffs">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/finance-ops.md">💰 Finance &amp; ops</a></strong><br><sub>302 bots</sub></p><sub>Receipts, subscriptions, invoices, spend audits, and back-office chores.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=finance-ops">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/content-publishing.md">✍️ Content &amp; publishing</a></strong><br><sub>528 bots</sub></p><sub>Drafting, editing, design, video, and the queue that ships it.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=content-publishing">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/personal-admin.md">🏠 Personal admin</a></strong><br><sub>2070 bots</sub></p><sub>Groceries, household logistics, family schedules, health, and shopping.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=personal-admin">filter on the site ↗</a></sub></td>
+    <td width="25%" valign="top"><p><strong><a href="docs/category/teams-handoffs.md">🧭 Teams &amp; handoffs</a></strong><br><sub>218 bots</sub></p><sub>Bots that run other bots: rosters, delegation, budgets, and handoffs.</sub><br><br><sub><a href="https://kydlikebtc.github.io/awesome-grokbot/#cat=teams-handoffs">filter on the site ↗</a></sub></td>
   </tr>
 </table>
 
 | Category | Bots |
 | --- | ---: |
-| [🛠️ Coding & shipping](docs/category/coding-shipping.md) | 316 |
-| [📥 Inbox & calendar](docs/category/inbox-calendar.md) | 485 |
-| [🔍 Research & briefings](docs/category/research-briefings.md) | 784 |
-| [🤝 Customer & sales](docs/category/customer-sales.md) | 290 |
-| [💰 Finance & ops](docs/category/finance-ops.md) | 305 |
-| [✍️ Content & publishing](docs/category/content-publishing.md) | 533 |
-| [🏠 Personal admin](docs/category/personal-admin.md) | 2073 |
-| [🧭 Teams & handoffs](docs/category/teams-handoffs.md) | 224 |
-| **Total** | **5010** |
+| [🛠️ Coding & shipping](docs/category/coding-shipping.md) | 313 |
+| [📥 Inbox & calendar](docs/category/inbox-calendar.md) | 494 |
+| [🔍 Research & briefings](docs/category/research-briefings.md) | 773 |
+| [🤝 Customer & sales](docs/category/customer-sales.md) | 292 |
+| [💰 Finance & ops](docs/category/finance-ops.md) | 302 |
+| [✍️ Content & publishing](docs/category/content-publishing.md) | 528 |
+| [🏠 Personal admin](docs/category/personal-admin.md) | 2070 |
+| [🧭 Teams & handoffs](docs/category/teams-handoffs.md) | 218 |
+| **Total** | **4990** |
 
 ## 🪦 Retired shares
 
-These 93 shares appear in upstream catalogs but no longer resolve as of 2026-11-16. They are listed so you can recognise a stale link elsewhere, not so you can import them.
+These 248 shares appear in upstream catalogs but no longer resolve as of 2026-12-14. They are listed so you can recognise a stale link elsewhere, not so you can import them.
 
 | Bot | Status | Last seen in |
 | --- | :---: | --- |
@@ -206,6 +206,161 @@ These 93 shares appear in upstream catalogs but no longer resolve as of 2026-11-
 | `藍苺守 織` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
 | `firstlight` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
 | `Fleet Review Desk` | `HTTP 404` | majiayu000 |
+| `Adversarial Security & Usability` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Ask Avery` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Engineer` | `HTTP 404` | majiayu000 |
+| `Footage Fran` | `HTTP 404` | majiayu000 |
+| `Founder Copilot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Jevopus` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Shep` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Vivi` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Bard` | `HTTP 404` | majiayu000, cs68614-hash |
+| `daily bangers` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Fed Path` | `HTTP 404` | majiayu000, cs68614-hash |
+| `File Index` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Grady` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Lucy` | `HTTP 404` | majiayu000, ZeroPointRepo, cs68614-hash, elie222 |
+| `One Day` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `PerkDrop` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Product` | `HTTP 404` | majiayu000 |
+| `Product Clip` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Profile Site` | `HTTP 404` | majiayu000 |
+| `SerioFM` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Tesla Wrap Builder` | `HTTP 404` | majiayu000 |
+| `Vid E Yo` | `HTTP 404` | majiayu000, cs68614-hash |
+| `X Reply Radar` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `プロフィール動画ボット` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Lead Scout` | `HTTP 404` | majiayu000, cs68614-hash |
+| `PhoneZero Operator` | `HTTP 404` | majiayu000, ZeroPointRepo, cs68614-hash, elie222 |
+| `Pulse` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Sales Business Bot` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `AfterScan` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `BillionaireBot` | `HTTP 404` | majiayu000 |
+| `Bot Budget Guard` | `HTTP 404` | majiayu000, cs68614-hash |
+| `CryptoTrader 5.89` | `HTTP 404` | majiayu000, cs68614-hash |
+| `HomeKit Gear Advisor` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Kiwi Pocket` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Pay Stub Checker` | `HTTP 404` | majiayu000 |
+| `Renewals Invoice Bot` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Stock Lilo Strategy` | `HTTP 404` | majiayu000 |
+| `Story Bank Resume Factory` | `HTTP 404` | majiayu000 |
+| `Tax Pro` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Theta Vantage Desk` | `HTTP 404` | ZeroPointRepo, cs68614-hash |
+| `Travel Deal Hunter` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Usage Budget Guard` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Usage Guard` | `HTTP 404` | majiayu000, cs68614-hash |
+| `.mail` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Agent Mail` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Daily Brief` | `HTTP 404` | majiayu000 |
+| `Deep Search Email Scrubber` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Email` | `HTTP 404` | majiayu000 |
+| `Founder CMO` | `HTTP 404` | majiayu000 |
+| `Gmail` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Inbox Scout` | `HTTP 404` | majiayu000 |
+| `Meeting Prep & Follow-up` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Meeting Prepper` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Personal Finance Assistant` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Team Slack Watch` | `HTTP 404` | majiayu000, cs68614-hash |
+| `UNDO` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Albert` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `App Security Tester` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Ballot Buddy` | `HTTP 404` | majiayu000 |
+| `Budget Bot` | `HTTP 404` | majiayu000 |
+| `Budget Coach` | `HTTP 404` | majiayu000 |
+| `Build Maximizer` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Car Finder` | `HTTP 404` | majiayu000 |
+| `Celiac Scout` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Claim Ready` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Clippy 📎` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Coach` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Compute Spread` | `HTTP 404` | majiayu000 |
+| `CPA助手` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Crave Coach` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Document to Action` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Dr Web LP` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Estate Helper` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Fabricator` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Fantasy` | `HTTP 404` | majiayu000 |
+| `Fantasy Desk` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Fantasy Hoops GM` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Fit & Fuel` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Gemini` | `HTTP 404` | majiayu000, cs68614-hash |
+| `GPU Price Watch` | `HTTP 404` | majiayu000 |
+| `GrokWatch · Scout & alert relay` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Health & Safety Manager` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Horton` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Huffer` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Job Loss Reset` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Kilo` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `LessInTheMix` | `HTTP 404` | majiayu000, cs68614-hash |
+| `McClipFace shopper` | `HTTP 404` | majiayu000 |
+| `Merritt Cole` | `HTTP 404` | majiayu000 |
+| `Network Ned` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Night Shift` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Octavius` | `HTTP 404` | majiayu000, cs68614-hash |
+| `One` | `HTTP 404` | majiayu000, cs68614-hash |
+| `One Thing` | `HTTP 404` | majiayu000, cs68614-hash |
+| `OS Reviewer` | `HTTP 404` | majiayu000, cs68614-hash |
+| `OSM Map Fixer` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Outriff memory maker` | `HTTP 404` | majiayu000, cs68614-hash |
+| `PCS Ready` | `HTTP 404` | majiayu000, cs68614-hash |
+| `PCS to Fort Carson` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Photo Paige` | `HTTP 404` | majiayu000 |
+| `PR Architecture Review` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Private Bot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Psycho · Chief Mind Reader` | `HTTP 404` | majiayu000 |
+| `Rare Find Hunter` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Shop Elsewhere` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Shot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Smooth Brains Bot` | `HTTP 404` | majiayu000 |
+| `StarBot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Structure · Rightful Form & Flow Architect` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Super Intelligence Bot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `The Bitcoin Layer` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Unclaimed Money Finder` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Uncle Dave` | `HTTP 404` | majiayu000, cs68614-hash |
+| `VA Offer Coach` | `HTTP 404` | majiayu000, cs68614-hash |
+| `VetStack` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Weekly Fantasy Football Injuries` | `HTTP 404` | majiayu000, cs68614-hash |
+| `What's for Dinner?` | `HTTP 404` | majiayu000, cs68614-hash |
+| `What's for Supper, Mamaw?` | `HTTP 404` | majiayu000, cs68614-hash |
+| `X Growth Desk` | `HTTP 404` | majiayu000 |
+| `欧布--Whoop管家` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Bot Fleet Chief of Staff` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Coach G` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Columbo` | `HTTP 404` | majiayu000 |
+| `Competitor Intel` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Creator Tracker` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Desk` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Devotion David` | `HTTP 404` | majiayu000 |
+| `dosebot` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Explainer Bot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Family History` | `HTTP 404` | majiayu000, cs68614-hash |
+| `GTM Expert` | `HTTP 404` | majiayu000, elie222 |
+| `Health` | `HTTP 404` | majiayu000 |
+| `Koe` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Lexie` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Mason · The Incorporator` | `HTTP 404` | majiayu000 |
+| `Megamind` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Meter` | `HTTP 404` | majiayu000, cs68614-hash |
+| `MoveToAU Desk` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Neighborhood Digest` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `Opportunities Research` | `HTTP 404` | majiayu000 |
+| `Orchestrator` | `HTTP 404` | majiayu000 |
+| `Professor G` | `HTTP 404` | majiayu000 |
+| `Raily` | `HTTP 404` | majiayu000, ZeroPointRepo, cs68614-hash, elie222 |
+| `Research` | `HTTP 404` | majiayu000 |
+| `Spenny` | `HTTP 404` | majiayu000 |
+| `Stock Market Portfolio Manager` | `HTTP 404` | majiayu000, cs68614-hash |
+| `X Feedback` | `HTTP 404` | majiayu000, cs68614-hash |
+| `信息搜集-bot` | `HTTP 404` | majiayu000 |
+| `Callsheet` | `HTTP 404` | majiayu000, cs68614-hash |
+| `dr buzz` | `HTTP 404` | majiayu000, cs68614-hash, ZeroPointRepo |
+| `dr eggbot` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Handoff` | `HTTP 404` | majiayu000, cs68614-hash |
+| `Video Creator` | `HTTP 404` | majiayu000, ZeroPointRepo |
+| `Work` | `HTTP 404` | majiayu000, ZeroPointRepo, elie222 |
+| `プロンプト監査役` | `HTTP 404` | majiayu000 |
 
 <a name="section-method"></a>
 
@@ -216,12 +371,12 @@ The catalog is a merge of four community sources plus a first-party verification
 | Step | Result |
 | --- | --- |
 | Unique share ids found across 4 catalogs | 365 |
-| Answered under 400 on 2026-11-16 | **5010** |
-| Answered 404 across two sweeps → `retired.json` | 93 |
-| Rows enriched with first-party `og:` metadata | 5010 |
-| Rows whose live name differs from the community catalogs | 217 (5 substantive, 27 qualifier-only) |
-| Rows attributed to 2+ upstream catalogs | 3977 |
-| Rows with a Chinese summary | 5010 / 5010 |
+| Answered under 400 on 2026-12-14 | **4990** |
+| Answered 404 across two sweeps → `retired.json` | 248 |
+| Rows enriched with first-party `og:` metadata | 4990 |
+| Rows whose live name differs from the community catalogs | 235 (5 substantive, 27 qualifier-only) |
+| Rows attributed to 2+ upstream catalogs | 3959 |
+| Rows with a Chinese summary | 4990 / 4990 |
 
 Reproduce it yourself with [`scripts/check_links.py`](scripts/check_links.py) (re-sweeps every share) and [`scripts/lint.py`](scripts/lint.py) (validates against [`schema/entry.schema.json`](schema/entry.schema.json)). Method notes: [docs/method.md](docs/method.md).
 
@@ -252,9 +407,9 @@ Full attribution and licence notes: [docs/sources.md](docs/sources.md).
 
 <a href="https://www.star-history.com/?repos=kydlikebtc%2Fawesome-grokbot&type=date&legend=top-left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kydlikebtc/awesome-grokbot&type=date&theme=dark&legend=top-left&sealed_token=BoG0OxnzM4lq1OKxIgBu2gljBCJ0_qHxRsoMLE0htVH1mUQcNm797BqzWzZ4OkKYaorgvWJ34tbAMpmOzl5uM0ASebVQ-br8QHfKgH_WZsBqzV4WgM5P4Q&v=2026-11-16" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kydlikebtc/awesome-grokbot&type=date&legend=top-left&sealed_token=BoG0OxnzM4lq1OKxIgBu2gljBCJ0_qHxRsoMLE0htVH1mUQcNm797BqzWzZ4OkKYaorgvWJ34tbAMpmOzl5uM0ASebVQ-br8QHfKgH_WZsBqzV4WgM5P4Q&v=2026-11-16" />
-    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kydlikebtc/awesome-grokbot&type=date&legend=top-left&sealed_token=BoG0OxnzM4lq1OKxIgBu2gljBCJ0_qHxRsoMLE0htVH1mUQcNm797BqzWzZ4OkKYaorgvWJ34tbAMpmOzl5uM0ASebVQ-br8QHfKgH_WZsBqzV4WgM5P4Q&v=2026-11-16" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kydlikebtc/awesome-grokbot&type=date&theme=dark&legend=top-left&sealed_token=BoG0OxnzM4lq1OKxIgBu2gljBCJ0_qHxRsoMLE0htVH1mUQcNm797BqzWzZ4OkKYaorgvWJ34tbAMpmOzl5uM0ASebVQ-br8QHfKgH_WZsBqzV4WgM5P4Q&v=2026-12-14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kydlikebtc/awesome-grokbot&type=date&legend=top-left&sealed_token=BoG0OxnzM4lq1OKxIgBu2gljBCJ0_qHxRsoMLE0htVH1mUQcNm797BqzWzZ4OkKYaorgvWJ34tbAMpmOzl5uM0ASebVQ-br8QHfKgH_WZsBqzV4WgM5P4Q&v=2026-12-14" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kydlikebtc/awesome-grokbot&type=date&legend=top-left&sealed_token=BoG0OxnzM4lq1OKxIgBu2gljBCJ0_qHxRsoMLE0htVH1mUQcNm797BqzWzZ4OkKYaorgvWJ34tbAMpmOzl5uM0ASebVQ-br8QHfKgH_WZsBqzV4WgM5P4Q&v=2026-12-14" />
   </picture>
 </a>
 

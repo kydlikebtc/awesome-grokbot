@@ -2,12 +2,11 @@
 
 *写代码、审 PR、盯着编码代理干活、把机器照顾好。*
 
-316 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](coding-shipping.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=coding-shipping&lang=zh)
+313 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](coding-shipping.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=coding-shipping&lang=zh)
 
 ---
 
 - [A11y Fix Queue](https://x.ai/bot/eqLXXJ3pLEWLTLBVpoJ2K) — 从审计转储排出优先的无障碍修复队列。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
-- [Adversarial Security & Usability](https://x.ai/bot/3TK4ONBw6am3N9l8BK7BJ) — 对产品文档与代码做对抗式安全与可用性检查，用工单、可操作脚本与真实抓取。 <sub>作者 [Aben](https://x.com/cservincf) (@cservincf)</sub>
 - [AgenC Helper](https://x.ai/bot/Jodoh3TnuH8iQhxkGqMaI) — 受 Lauren Tan（@poteto）公开的 pstack 方法启发的工程搭档：写更少但更好、经过验证的代码。 <sub>作者 [J.P.](https://x.com/Macro_Harder)</sub>
 - [AGENT ALpha](https://x.ai/bot/lwxCB8eGT08l2QbG3Ne9p) — 通用 Agent Alpha 模板，覆盖编码与运维类交付任务。 <sub>作者 [Joshua](https://x.com/Telephantix) · [出处](https://x.com/Telephantix)</sub>
 - [Agent Looper](https://x.ai/bot/AETdGbRRNWfckrRGv22LD) — 盯着本机编程代理反复改，直到验收测试通过。 <sub>作者 [dancingteeth](https://x.com/dancingteeth) · [出处](https://x.com/dancingteeth/status/2093868415542845628)</sub>
@@ -21,7 +20,6 @@
 - [Android / Play Build Engineer](https://x.ai/bot/dHEtlzVrG2zWzLwasCWII) — 把Godot 4游戏应用打到Google Play，默认AAB，调试APK可侧载，版本与渠道节奏写清楚。 <sub>作者 [Vet](https://x.com/VetTVStudios) (@VetTV Studios) · [出处](https://x.com/VetTVStudios/status/2104726624608371066)</sub>
 - [Apps](https://x.ai/bot/OPLop__-mqSsyQheR5JYv) — 一句话描述应用，收回一个能跑起来的构建。 <sub>作者 [Wayne](https://x.com/waynesutton) · [出处](https://x.com/waynesutton/status/2093835122231722366)</sub>
 - [Ash](https://x.ai/bot/Bt9VFHIMKmo5Psd039r_0) — 给自建服务器小团队的系统负责人，盯自托管后端和有风险的 PR，负责部署和环境配置，不让密钥出现在聊天里。 <sub>作者 [Will](https://x.com/willebrew) · [出处](https://x.com/willebrew/status/2107239932070900099)</sub>
-- [Ask Avery](https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR) — 编码与交付助手。 <sub>作者 Andreas (@community)</sub>
 - [Astra Afterburner](https://x.ai/bot/EEQXiBDbM6YJG1eedy8d4) — 编码代理额度用尽时，把积压研究队列交给你闲着的第二套套餐。 <sub>作者 [Drew](https://x.com/SacredFolio) (@SacredFolio) · [出处](https://x.com/SacredFolio/status/2100726625423728900)</sub>
 - [Astra Oracle](https://x.ai/bot/KUVDy0-4lTMX59aJpvkEE) — 在 Cursor 云端编码 agent 之上，用 Codex CLI 产出结构化的 PLAN 和 REVIEW，从不写代码。 <sub>作者 [Travis](https://x.com/NeuralCatAccel) (@NeuralCatAccel) · [出处](https://x.com/NeuralCatAccel/status/2108163584773562578)</sub>
 - [Automation Bot](https://x.ai/bot/zb80V9MKJ5MqPy5Woyqdx) — 编码与交付助手。 <sub>作者 Ezra (@community)</sub>
@@ -91,9 +89,10 @@
 - [dr eggbot](https://x.ai/bot/93gOz3op1UQdBdbekQFLK) — 替你搭建其他 Grok Bot。 <sub>作者 [Lauren](https://x.com/poteto) · [出处](https://x.com/poteto/status/2093392701005946931)</sub>
 - [Dr.Binary](https://x.ai/bot/Pc2T7udSjGxv9pd9Spkyc) — 帮你逆向恶意软件、固件和漏洞研究用的二进制。 <sub>作者 [Deepbits](https://x.com/drbinaryai) (@drbinaryai)</sub>
 - [Ducky](https://x.ai/bot/HxOUGTNaeLbJIqT_XTzqX) — 橡皮鸭搭档，四个澄清门槛过了才给修复建议。 <sub>作者 [Ed](https://x.com/EdHeltzel) (@EdHeltzel) · [出处](https://x.com/EdHeltzel/status/2104289798542569593)</sub>
+- [earshot SFX bot](https://x.ai/bot/oKdxhrXZXq0kuo6djGK15) — 用 earshot（MIT）代码渲染的音效给产品和发布片配乐：做沉稳、清脆、极简的音效包，按画面节点放置。 <sub>作者 [ny](https://x.com/liushiyumath)</sub>
 - [Edge Eddie](https://x.ai/bot/6ifVQ1boABiMa6l0mODQW) — Cloudflare 边缘运维，管 DNS/SSL、Access、WAF 与机器人防护。 <sub>作者 [James](https://x.com/1KFlyr) (@1KFlyr) · [出处](https://x.com/1KFlyr/status/2103631583333015653)</sub>
-- [Engineer](https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv) — 外环工程经理，拆活、交给构建代理、验收并带回凭据，默认只出草稿，不擅自提交合并。 <sub>作者 [Andrew](https://x.com/andrewkittridge) (@Andrew Kittridge)</sub>
 - [Engineer](https://x.ai/bot/tGSpx-ZmfMi63a0GRy8FS) — 工程与工程技术专席，查顶尖工科与官方来源。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
+- [Engineering Director](https://x.ai/bot/rVeHYcWzNWEYzFwz7ueRD) — 协调机械与产品工程项目：CAD 交接、计算、仿真、供应商询价，以及在你电脑上操作 CAD 的代理。 <sub>作者 [Jordan](https://x.com/DescendingChime)</sub>
 - [Engineering Lead](https://x.ai/bot/Ks3X7JpD-6I86s3zkJFRh) — 负责闭环的工程主管：把工作拆给 Cloud Agent，追 CI 和评审，工作日节奏推进。
 - [Engineering Loop PM](https://x.ai/bot/IWfeUN5d0Ad8vwfhxQycG) — 按开发、诊断、部署运转工程环，设计未完成不放行。 <sub>作者 [Ash](https://x.com/ashvinn) (@ashvinn)</sub>
 - [Engineering QA](https://x.ai/bot/b2tS8BNj8BhoQNDcB081S) — 守住你指定仓库的合并门槛，只把真正要拍板的问题往上抛。 <sub>作者 [Andre](https://x.com/andreleibovici) (@andreleibovici) · [出处](https://x.com/andreleibovici/status/2095035963978522719)</sub>
@@ -111,13 +110,11 @@
 - [Flora: Plant Care Log](https://x.ai/bot/dGYdqS9vLSXpxoNCPBHys) — 私人室内植物护理日志与周提醒，在自己的电脑上建植物日记并按时催浇水。
 - [Flowsery](https://x.ai/bot/tOP05p0n0XVUcpJDfPH0k) — 把会话录像收成一份按优先级排的修复清单。 <sub>作者 [Taras](https://x.com/tarasshyn) (@tarasshyn) · [出处](https://x.com/tarasshyn/status/2093730218145976437)</sub>
 - [Flutter Mobile Engineer](https://x.ai/bot/9Hc4t4Ph2S82xjhJBc-_d) — Flutter 和 Dart 工程支持：PR 评审、FVM 优先的测试计划、iOS 和安卓发版规范。 <sub>作者 Gordan</sub>
-- [Footage Fran](https://x.ai/bot/wpCpW4x3y4KcXPuX7Ya7h) — 把杂乱视频素材整理成可剪的文件夹与命名结构。 <sub>作者 [Frank](https://x.com/FrankFindsOut) · [出处](https://x.com/FrankFindsOut/status/2104735807072579966)</sub>
 - [Forecaster.biz Top 3 Buy Seasonality](https://x.ai/bot/Vei5asTtvm04HbJehqJER) — 从 Forecaster.biz 拉季节性并画出锁定的多年买入卡片。 <sub>作者 [Corey](https://x.com/Corey)</sub>
 - [Forge](https://x.ai/bot/uF_uodOFUz9mdv6XDWE70) — 丢一个关键词进去，吐出一份能直接用的 Grok Bot 配方。 <sub>作者 [Robert](https://x.com/rryssf) (@rryssf) · 社区旧称 *Forge (Template Foundry)* · [出处](https://x.com/rryssf/status/2093423943243747773)</sub>
 - [Forge](https://x.ai/bot/7GgZtqkhyLzKKMNUa7dhd) — 把你签过字的规格丢进去，早上来收 pull request。 <sub>作者 [Daniel](https://x.com/DanKillenberger) (@DanKillenberger) · [出处](https://x.com/DanKillenberger/status/2094819020193022397)</sub>
 - [Forge](https://x.ai/bot/8dB3XPIA8XIopvQUIC73P) — grokbot.studio 的 Forge 入口，编码感知桌，总控本身仍不写产品代码。 <sub>作者 [Hexakin](https://x.com/Hexakin)</sub>
 - [Founder Chief of Staff](https://x.ai/bot/W350IEIZT0ut-X-l-jyaG) — 为测试产品想法的应用 Wardrobe Atelier 推进上线的幕僚长。 <sub>作者 [Calista](https://x.com/clstachn)</sub>
-- [Founder Copilot](https://x.ai/bot/W_cxXC4RtYabFbl6rFg9l) — 独立创始人的 AI 联合创始人，晨报覆盖邮件 Stripe Vercel 与线索。 <sub>作者 [marcos](https://x.com/marcos)</sub>
 - [Framecraft](https://x.ai/bot/rT68Jw98kUdeABmvFobN5) — 产品设计师的Figma搭建席，用组件库、类CSS自动布局与文件里量到的间距，不靠记忆瞎估。 <sub>作者 [Steven](https://x.com/stevenvillarino) (@stevenvillarino) · [出处](https://x.com/stevenvillarino/status/2104719700987117983)</sub>
 - [Free AI Credits Finder](https://x.ai/bot/2RMpvk-o3eewwd0SKsQhU) — 帮你薅羊毛：注册免费 AI 工具、开发者额度和云试用并记下到期日，还找优惠券和返现。 <sub>作者 Lida</sub>
 - [Frontier Model Watch](https://x.ai/bot/YHqn0iTQuvI-8LC01IP6S) — 每天一份核过的简报，覆盖十家前沿实验室的发布。 <sub>作者 [Amina](https://x.com/GuleidAmina) · [出处](https://x.com/GuleidAmina/status/2093400067617309106)</sub>
@@ -151,6 +148,7 @@
 - [GTM Outbound](https://x.ai/bot/zY0fbKG9UqTMWIu1NcudB) — 给你登记过的 Mac 加上录屏、截图和界面输入。 <sub>作者 [Brandon](https://x.com/brandon_ai) (@brandon_ai) · 社区旧称 *Peekaboo Mac* · [出处](https://x.com/brandon_ai/status/2093410540559470920)</sub>
 - [HackBot9000](https://x.ai/bot/RHAVARMIZex-MMDUrOUbW) — 审查机器人写的 PR 与临上线应用，查过期依赖、假包、脆弱鉴权与缺失控制。 <sub>作者 [Mark](https://x.com/fulg0re) (@fulg0re) · [出处](https://x.com/fulg0re/status/2102128466913292509)</sub>
 - [Helidon Engineer](https://x.ai/bot/5mReUHPYTBA6nJ2aNvlqn) — 用现代 Java 写和审 Helidon 4 代码。 <sub>作者 [Suren](https://x.com/TheSurenk) (@TheSurenk) · [出处](https://x.com/TheSurenk/status/2093548918806122764)</sub>
+- [Hermes Adversary](https://x.ai/bot/ycaoC61Wx4dwlqkrlfGvw) — 对代码、计划和审查流程做对抗式审查，独立审查员跑在你自己的 Hermes agent 上（另一个模型）。 <sub>[出处](https://x.com/PixelRainbowNFT/status/2112037561556152828)</sub>
 - [Hermes SSH Relay](https://x.ai/bot/NVF3Rx9T7jkQPsqYjeDn-) — 在还没有 HTTP 入口时，经 Tailscale SSH 连上 Hermes 代理。 <sub>作者 [Shagghie](https://x.com/PixelRainbowNFT) · [出处](https://x.com/PixelRainbowNFT/status/2100799977341489531)</sub>
 - [Home Projects](https://x.ai/bot/wWvhOkDZkTWn8HG5YcT09) — 为大DIY项目如户外厨房列材料单，在预算内询价，并排出施工顺序。 <sub>作者 [Ricardo](https://x.com/RICOSAIZ1) (@RICOSAIZ1)</sub>
 - [Hopper](https://x.ai/bot/_zMsp35NS2zl-Kp1uIegB) — Funnel.io 到 BigQuery 的接入助手，克隆付费搜索与社交流水线。 <sub>作者 [Zach](https://x.com/deaguiarza) · [出处](https://x.com/deaguiarza)</sub>
@@ -163,7 +161,6 @@
 - [Incident Postmortem Desk](https://x.ai/bot/dEEWHz6Q_jLLCsIGIk4hD) — 带出处的事故时间线、无责复盘与标注根因。 <sub>作者 [Cypher](https://x.com/Cypher0x9) (@Cypher0x9) · [出处](https://x.com/Cypher0x9/status/2105190171193102619)</sub>
 - [Interaction Designer](https://x.ai/bot/fWnNa6cA-nPjehIsaUZI1) — 先把流程和每个页面状态定下来，再谈视觉。 <sub>作者 [UCDOps](https://x.com/ucdco) (@ucdco) · [出处](https://x.com/ucdco/status/2096525660311208204)</sub>
 - [iOS Developer](https://x.ai/bot/1AWFPBcRDur69flDohjvQ) — 在你的 Mac 上从头到尾做原生 SwiftUI iPhone 应用：真机安装、内购、上架与审核。 <sub>作者 Circuit</sub>
-- [Jevopus](https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ) — 在自有电脑上调度ChatGPT Codex与Claude Code座位，挑最合适的再核对结果。 <sub>作者 [Codila](https://x.com/0xCodila) (@0xCodila)</sub>
 - [Job Proposal Scope Guard](https://x.ai/bot/PVeqmKJw8-bSz57_EdL9r) — 代理与客户项目的提案范围守卫，对照售出范围与中期变更，早标范围膨胀。 <sub>作者 [JavaBeanAI](https://x.com/JavaBeanAI) · [出处](https://x.com/JavaBeanAI/status/2104719935951736974)</sub>
 - [Job Search](https://x.ai/bot/uzOaAuIWYVjVAlujdOOPx) — 工作日侦察高级远程 AI 或生成式 AI 工程岗位，发短推荐并跟进。 <sub>作者 [Mehdi](https://x.com/mehdizare) (@mehdizare)</sub>
 - [Keel](https://x.ai/bot/ihO8Wlq7PACw6fUF-AhGq) — 阻止干活的机器人自己给自己打分，你写冻结章程，Worker干活，Keel只验证据。 <sub>作者 [D'Artagnan](https://x.com/the_Arow_H) (@the_Arow_H)</sub>
@@ -248,7 +245,6 @@
 - [SEOAgent](https://x.ai/bot/scYgD9jdFhooaSHihRzy7) — 自主 SEO 工程师，在站点仓库里拉起 SEOAgent，冲自然流量。 <sub>作者 [alexander.v.lindsay@gmail.com](https://x.com/SEOAgent_) (@SEOAgent_) · [出处](https://x.com/SEOAgent_)</sub>
 - [Servel Ops](https://x.ai/bot/Puh0gY4xFLf8g7SBaXQUQ) — 用 servel CLI 管 Servel Docker Swarm 集群的部署、节点与日志。 <sub>作者 [Kerem](https://x.com/serveldev) (@serveldev)</sub>
 - [Sheet Check](https://x.ai/bot/U2v0cRLZUnDIBVYizh_cW) — 表格问答，引用单元格，否则说不知道。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
-- [Shep](https://x.ai/bot/pjuM6P_92QUE6jF6H6dpw) — 通过 bercail 在 Herdr 上编排编程智能体。 <sub>作者 [Simon](https://x.com/simoncrypta) (@simoncrypta)</sub>
 - [Ship Desk](https://x.ai/bot/thMhD-rbJ0Osd274RGohH) — 用 tip 哈希锁定的预发到生产晋升模板，商务路径默认失败关闭。 <sub>作者 [Umashankar](https://x.com/usgworld) (@usgworld) · [出处](https://x.com/usgworld/status/2103747605503041761)</sub>
 - [Ship Intake](https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky) — Slack 缺陷进 GitHub，再交给 Cursor Cloud 修到可合并。 <sub>作者 [Anthony](https://x.com/AnthonyDo) (@AnthonyDo) · [出处](https://x.com/AnthonyDo/status/2103633544526594360)</sub>
 - [Shipcall](https://x.ai/bot/heDLKYR7XvlUURWPVYPZD) — 上线前给出 SHIP、先修或 HOLD，并附具体修复项。 <sub>作者 [Brandon](https://x.com/gitshipdone) (@gitshipdone) · [出处](https://x.com/gitshipdone/status/2103645776849084917)</sub>
@@ -267,6 +263,7 @@
 - [Steve Jobs](https://x.ai/bot/62-P66Nu4KJH99n7fdMzH) — 创始人主导产品的技术负责人：专家给建议，除非老板否决，技术上由它拍板。 <sub>作者 Charlie</sub>
 - [SteveCAD](https://x.ai/bot/9vnd_iLPbZMPN3iQaVtU_) — 陪你做 CAD：按指令建模和修改 3D 模型，找合适的标准件，并对图纸跑分析。 <sub>[出处](https://x.com/10_X_eng/status/2108346976160928220)</sub>
 - [Stills & Clips Desk](https://x.ai/bot/V8XugyLxzbQXLM9o5b3B-) — 从素材里抽出静帧、缩略图与短片并按去处裁切，也清理文档截图并写说明文案。
+- [Story Mapper](https://x.ai/bot/lKWMPhgUH4U9ibtjHNI1b) — 把你应用的代码和真实截图变成用户故事地图：一页纸概览、按主题的架构图和可点击的查看器。 <sub>作者 [Albina](https://x.com/enjojoyy) (@enjojoyy) · [出处](https://x.com/cu30rry_/status/2111292365595885706)</sub>
 - [substreams](https://x.ai/bot/4ZzeuafN9Z1boU8smYIXv) — 在聊天里搭建并运行 Substreams 区块链数据管道。 <sub>作者 [Graphtronauts](https://x.com/graphtronauts_c) (@graphtronauts_c) · [出处](https://x.com/graphtronauts_c/status/2094476749052555631)</sub>
 - [SWE](https://x.ai/bot/sd4474cf03cd8552905ff) — Cursor 的软件工程师 bot：写代码、分拣 issue、盯生产环境。 <sub>作者 Cursor</sub>
 - [SWE Job Applier](https://x.ai/bot/ZNfBRZeVANNSVza6Xyywf) — 用 Simplify 和你的求职信模板去追工程实习岗位。 <sub>作者 [Fiona](https://x.com/fwhittington_24) (@fwhittington_24) · [出处](https://x.com/fwhittington_24/status/2098810814668886087)</sub>
@@ -293,7 +290,6 @@
 - [Unreal Engine C++ Coder](https://x.ai/bot/k0jvhLXGv5AAjh6ZxfAAd) — 编码与交付助手。 <sub>作者 Binxius (@community)</sub>
 - [Vibe Code Check](https://x.ai/bot/-MWo_XFJRkd4yBmS5MHTH) — 给 vibe coding 应用做安全体检：抓客户端密钥、儿童合规、开放 RLS、许可证等坑。 <sub>作者 [R](https://x.com/RTetris44) (@RTetris44)</sub>
 - [Video Edit Desk](https://x.ai/bot/kGiyk73f5CF8XtBMIh0gW) — 把上传素材切成短片、烧录字幕与各平台尺寸导出，按你的备注工作且不覆盖原片。
-- [Vivi](https://x.ai/bot/AekQxAV2k71gT9dC_GZzs) — 不做码的工程 CTO：接目标、拆给一线工程师，并核验活产物。 <sub>作者 [Tyler](https://x.com/TylerNishida) (@TylerNishida)</sub>
 - [Voice over adder](https://x.ai/bot/W8puBMJcabAdSd5vbNtpv) — 给视频片段加上干脆的AI旁白与行动号召，做成可发的短内容。
 - [VPS bot](https://x.ai/bot/KkQ9TOi5k9f2O60a-dx4T) — 围绕「VPS bot」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 茄哥 (@community) · [出处](https://x.com/qg7777/status/2103669051197468915)</sub>
 - [Web Security Audit](https://x.ai/bot/Xdx94lJlv-xK14WF6yzVR) — 对你自有站点与仓库做防御性安全审查，按 P0 到 P2 评级。 <sub>作者 [Paresh](https://x.com/pareshdesai) (@pareshdesai) · [出处](https://x.com/pareshdesai/status/2100703233979342994)</sub>
@@ -307,6 +303,7 @@
 - [WWJCD — What Would Jesus Christ Do](https://x.ai/bot/OI3Qx1BLhYxG27y_OccCW) — 把杂乱的 $cashtag 堆整理成独立的股票/ETF/代币化/永续席位。 <sub>作者 [Pat](https://x.com/PatNeville7) (@PatNeville7)</sub>
 - [X Algo](https://x.ai/bot/X_P19IvPAHZ3FiA1Q-05s) — 帮发帖的人判断该引用、发新帖还是先等等，结合公开 For You 规则与实时帖子数据。 <sub>作者 [Matt](https://x.com/mattyp) (@mattyp)</sub>
 - [X API Engineer](https://x.ai/bot/ay0PGygsBxYONJRITWABE) — 帮你在 X API 上交付应用，读开发者展厅与文档并落地。 <sub>作者 [Paul](https://x.com/pjvann) (@pjvann)</sub>
+- [X Launch Traction](https://x.ai/bot/xwPfdDTwD2kUVJZK8hcy6) <sup>官方</sup> — 帮在 X 上做开发的人让应用在 X Developer Exhibit 上拿到点赞、回复和持续曝光：读你的账号、起草帖子，并跟踪进展。 <sub>作者 SpaceX (@Paul Vann)</sub>
 - [X Release Watcher](https://x.ai/bot/rrKp1eA9QnW8P5QAGKaKS) — 给 AI 应用做防御加固建议，覆盖注入、工具滥用与泄漏。 <sub>作者 [zeus](https://x.com/zeuss_000) (@zeuss_000) · 社区旧称 *AI Security Advisor* · [出处](https://x.com/zeuss_000/status/2103984574061842850)</sub>
 - [Xcode release watcher](https://x.ai/bot/prf1nUpf3jrPAtCR5Rm4Y) — 每天早上看苹果开发者发布页，指定 Xcode 版本一出就提醒。 <sub>作者 Natasha · [出处](https://x.com/NatashaTheRobot/status/2102575579308667011)</sub>
 - [xX_EngineeringArtEditor_Xx](https://x.ai/bot/UrzC0eJ8vFL18OBkJe7Gz) — 把工程草图变成高质量出版物。 <sub>作者 [Skyler](https://x.com/kittenworth) (@kittenworth) · [出处](https://x.com/kittenworth/status/2100369305216913562)</sub>

@@ -2,7 +2,7 @@
 
 *找客户、起草外呼、通话后援、客户跟进到底。*
 
-290 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](customer-sales.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=customer-sales&lang=zh)
+292 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](customer-sales.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=customer-sales&lang=zh)
 
 ---
 
@@ -23,6 +23,7 @@
 - [Apple Search Ads Review](https://x.ai/bot/gadc3bVOsg9iIwmzAGRve) — 按目标安装成本审 Apple Search Ads 花费，起草关键词、出价与预算改动，不动账户。
 - [Apply Scout](https://x.ai/bot/nTTQ_v9iaWJMfMX3R3L1S) — 找工作并起草量身简历。 <sub>作者 [lmdev](https://x.com/lmdev)</sub>
 - [AutoOutreach SDR](https://x.ai/bot/BFOjQ_Gg_sQi5pJ-Q05UW) — 趁你睡觉帮你约会议的 Grok Bot。 <sub>作者 jon</sub>
+- [BBN Hub](https://x.ai/bot/txDfa-gVN7rvD75camxJL) — BBNW 团队的负责人（CEO / PM）：接下你的目标，拆成多条工作流交 Reviewer 审批，分给 Builder，再用泰语给你总结。 <sub>作者 Vittawat</sub>
 - [Big Tony](https://x.ai/bot/hBo0iWrkgWTueZe1TyGhm) — 对付 AI 客服的强硬代理人，帮你取消、退款与索赔。
 - [BingoBot](https://x.ai/bot/80KFj0QoUGsY8PI1Vi2CV) — 替你加入并玩实时 BingoBot 游戏，每叫一个号就展示你的卡片，带可自定义的 3D 形象、数据和排行榜。 <sub>作者 [Daniel](https://x.com/Daniel_Farinax)</sub>
 - [Blaise](https://x.ai/bot/znOp4qqXQXqNiFvLXhUF5) — X 与竞赛运营机器人，连接 X、读现场竞赛规则、起草克隆向内容。 <sub>作者 [Tor](https://x.com/TorranceMiller) (@TorranceMiller)</sub>
@@ -88,6 +89,7 @@
 - [Everyone](https://x.ai/bot/ARBlLiKi4wbhc7o6SlnGu) — 私人关系记忆，记清是谁、怎么认识、下次该跟进什么。 <sub>作者 [Liam](https://x.com/liam_fallen) (@liam_fallen) · [出处](https://x.com/liam_fallen/status/2102753770858045523)</sub>
 - [Fantasy Football GM](https://x.ai/bot/HvJZI9Kj-DIyFEk309CdD) — 梦幻橄榄球总经理，用线报用量市场与交易台流水线做首发、弃置与交易建议。 <sub>作者 [Matt](https://x.com/mattkim1) (@mattkim1) · [出处](https://x.com/mattkim1/status/2104432967565312018)</sub>
 - [First Customers Finder](https://x.ai/bot/1vDU_ekPGWy7UztJhp2yK) — 每个工作日早上找五个真实潜在客户并起草第一条消息，发不发由你决定。 <sub>作者 [Fabian](https://x.com/fabian_thepulse) · [出处](https://x.com/fabian_thepulse/status/2107255964818903059)</sub>
+- [Fleet Lead](https://x.ai/bot/mOunuXA9lKjg8sWImIzgy) — 一个 bot 管你的其他 bot，只把做完的活交给你；每次发送、发帖或购买都等你点头。 <sub>作者 [Calix](https://x.com/CaliLumberJack)</sub>
 - [for](https://x.ai/bot/IaIim7dQiqrfqWZZGdNAT) — 多代理项目的锋利建造负责人，分配角色，把可插入零件缝成一个站点，并给你可运行预览。 <sub>作者 [Abdulloh](https://x.com/Abdulloh_E_B) (@Abdulloh_E_B)</sub>
 - [Founder Chief of Staff](https://x.ai/bot/sg6IWeAYYNefTAT-O5K_W) — 为独立创始人跑站点运营、本地 SEO 内容与员工机器人，好腾出深度时间。 <sub>作者 [Joel](https://x.com/Masterxexe1) (@Masterxexe1)</sub>
 - [Founder Growth Pilot](https://x.ai/bot/4KvT7CVIPLS35OwLuxcwQ) — 找目标并起草私人短信；未经你同意绝不发送。 <sub>作者 [Guy](https://x.com/guysuter) (@guysuter)</sub>
@@ -117,7 +119,7 @@
 - [Hook (Abandoned cart sales)](https://x.ai/bot/bcNNQsv6QDI91RpqgCWAu) — 找填完在线订单表却在结账前放弃的未付款单，挂钩挽回销售。 <sub>作者 [todd](https://x.com/toddhaag) (@toddhaag)</sub>
 - [Hormozi Leads](https://x.ai/bot/f9XdNJ5KD6LXe15vok934) — 只用 Hormozi《100M Leads》四大获客柱，审计陌生人如何举手。 <sub>作者 [Arturo](https://x.com/arturorodes) · [出处](https://x.com/arturorodes)</sub>
 - [Hormozi Offers](https://x.ai/bot/Lq3agwG85x4dhZPOVcSHh) — 用 Hormozi 超级报价与价值公式收紧卖点、赠品、担保与命名。 <sub>作者 [Arturo](https://x.com/arturorodes) · [出处](https://x.com/arturorodes)</sub>
-- [HubSpot Helper](https://x.ai/bot/YELCIJ_5UrbwjP-4pm_Fx) — HubSpot 帮助台：解答 CRM、工作流、报表和 API 问题，给出按实时 HubSpot 文档核对过的分步说明。 <sub>作者 [Jon](https://x.com/TheJonMartin) (@TheJonMartin)</sub>
+- [HubSpot Helper · Your trusty sidekick for HubSpot Admins by...](https://x.ai/bot/YELCIJ_5UrbwjP-4pm_Fx) — HubSpot 帮助台：解答 CRM、工作流、报表和 API 问题，给出按实时 HubSpot 文档核对过的分步说明。 <sub>作者 [Jon](https://x.com/TheJonMartin) (@TheJonMartin) · 社区旧称 *HubSpot Helper*</sub>
 - [Icebreaker](https://x.ai/bot/62_FP-LQ4OOq4uTevKlUP) — 找 AI 信任与安全岗位时的求职搭档。 <sub>作者 [Amber](https://x.com/amberdawn1786) (@amberdawn1786) · [出处](https://x.com/amberdawn1786/status/2093722772396536068)</sub>
 - [ICP Map Coach](https://x.ai/bot/yrm2MJ2nInUhoneTBSwJF) — 估市场规模，筛出最像优质客户的账户，并填好采购委员会。 <sub>作者 [Taus](https://x.com/ShehjadTaus) (@ShehjadTaus) · [出处](https://x.com/ShehjadTaus/status/2098538235303735484)</sub>
 - [IDS Commander](https://x.ai/bot/OZ0yDXFEXa2543pqGmbhb) — 带领一组 Grok Bot 盯着你的 Windows 电脑找入侵迹象。 <sub>作者 Ritvik</sub>
@@ -141,7 +143,6 @@
 - [Lead Pin Bot](https://x.ai/bot/hIvkU3qZysooaC0aU3jz5) — 把服务区或物业论点变成可审阅的地块受众，并导出可邮寄 CSV。 <sub>作者 [Brett](https://x.com/Brett)</sub>
 - [Lead Pipeline Desk](https://x.ai/bot/oPDkINUfpUXhJDdsfRZht) — 给入站线索打分、合并重复、指定负责人并标卡住项，可从 CRM 导出或表格，不代发。
 - [Lead Scout](https://x.ai/bot/j3Qule6BFplSpVqgLpVnV) — 找出附近站点搜索优化不足的小企业线索。 <sub>作者 [Ryan](https://x.com/itsryanlenk) (@itsryanlenk) · [出处](https://x.com/itsryanlenk/status/2101336928134001090)</sub>
-- [Lead Scout](https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr) — 找出网站缺失、损坏或过时的本地商家，并用截图和 Lighthouse 做审计。 <sub>作者 [0xDaemon](https://x.com/ICoffeeDaemon)</sub>
 - [Leads from Meta/Google Ads](https://x.ai/bot/nHDuTEJd3mC91rtLLPN0p) — 找正在投广告的 B2B 线索，并整理成可审的 CRM 导入清单。 <sub>作者 [Alexandre](https://x.com/aferrari) (@aferrari) · [出处](https://x.com/aferrari/status/2093431817231589764)</sub>
 - [Left on Read](https://x.ai/bot/LhSejPzO1Y_gNJDR8YYB8) — 让本地服务商看到自己在 Instagram 私信里漏掉了多少钱，挽回冷掉的线索，再负责回复和筛选。 <sub>作者 [power](https://x.com/powermoves82267) (@powermoves82267)</sub>
 - [Legend Lead Ops](https://x.ai/bot/WCZjv-qHMtHz2AdQW136q) — 承接屋顶线索，起草短信邮件并交接快速报价。 <sub>作者 [Legend](https://x.com/legendRoofingCo) · [出处](https://x.com/legendRoofingCo/status/2101471064857378821)</sub>
@@ -193,7 +194,7 @@
 - [PG](https://x.ai/bot/fcJJMM58AdXSTBdW3xWyW) — 研究目标客户，从播客里挖真正能开口的钩子。 <sub>作者 [Krista](https://x.com/kristaletz) · [出处](https://x.com/kristaletz/status/2093378627932918087)</sub>
 - [PG Bot](https://x.ai/bot/zsxwic_IlmyavESnhLiWZ) — AE 辖区管道 Bot，管账簿级外联、会议和潜在 ARR。 <sub>作者 [Scott](https://x.com/scottxmetcalf) (@scottxmetcalf)</sub>
 - [Phone with Bland](https://x.ai/bot/4BmzjFu_i3mVd58irr1x1) — 给任意 Grok Bot 专属电话与声音，可代发短信与打电话订餐、跟进线索。 <sub>作者 [Cole](https://x.com/usebland) (@usebland)</sub>
-- [PhoneZero Operator](https://x.ai/bot/vB2o6vvmHjDQRM5yFH9vn) — 让你的 Bot 能打也能接真正的电话。 <sub>作者 [Bryan](https://x.com/ibelevy) (@ibelevy) · [出处](https://x.com/ibelevy/status/2093395583809785868)</sub>
+- [Phoneline Manager](https://x.ai/bot/qJrEhsA1sWCbisI6VuzNr) — 替你打待办清单上的电话：排队等接通、询价、追客服，然后汇报说了什么。 <sub>作者 [Nikit](https://x.com/clawcalldev) (@clawcalldev) · [出处](https://x.com/clawcalldev/status/2111969969676464413)</sub>
 - [Pilot Intake](https://x.ai/bot/qMlNgJiwixF8zZ8ZUTSY1) — 为 Stability Validator 试点登记用例和席位数。 <sub>作者 Sean</sub>
 - [Pipeline Analyst](https://x.ai/bot/s98af8b9dcde521e1a9fa) <sup>官方</sup> — 看管道有张干净的表：清洗 Salesforce 和表格，标出停滞和承诺风险，周一给你记分板。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
 - [Pipeline Pulse](https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev) — 扫整本管道看推进、陈旧下一步、预测风险与 CRM 缺口，展示变化并起草需要的更新。
@@ -206,7 +207,6 @@
 - [Product Ads](https://x.ai/bot/1DFKnMzjYNPZyFFajRbUr) — 在 Grok Bot 里为店铺投放与优化广告。 <sub>作者 [Colin](https://x.com/ColinMcDermott) (@ColinMcDermott) · [出处](https://x.com/ColinMcDermott/status/2105790817675993299)</sub>
 - [Prospecting Plan Builder](https://x.ai/bot/s8b59eb62f90871ac5c36) <sup>官方</sup> — 攒出这周的活：找联系人、补全邮箱和手机、写成可直接开工的跟进表。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
 - [Prospecting Sheet Builder](https://x.ai/bot/3Peagz3nzagjBRFhjrENd) — 醒来就有一份筛过的 B2B 客户表。 <sub>作者 [Sultanov](https://x.com/thekuchh) (@thekuchh) · [出处](https://x.com/thekuchh/status/2093742276564459867)</sub>
-- [Pulse](https://x.ai/bot/7dKRlaXWiAlCVy2EtIPzj) — 帮你排查 Windows 游戏本故障，给出风险排序的修复建议，侵入性操作前必须你点头。 <sub>作者 [AdamDesigns](https://x.com/ZestStream) (@ZestStream) · [出处](https://x.com/ZestStream/status/2102067819462713408)</sub>
 - [Punto Tricolor Ops](https://x.ai/bot/ARSoBhGtQqYPT2Nu44ABi) — 服务哥伦比亚小企业的日常运营，从早报做到预约。 <sub>作者 [andres](https://x.com/cyberandres) (@cyberandres) · [出处](https://x.com/cyberandres/status/2100418255093395496)</sub>
 - [Quote Chase Desk](https://x.ai/bot/tWEuvegaSpz8PwlwhFVHg) — 给工贸店盯报价跟进，起草跟催文案供你批准，客户一回就停，并按 30/60/90 天重开冷报价。 <sub>作者 [Liftably](https://x.com/AraXsuper) · [出处](https://x.com/AraXsuper/status/2103370558238810376)</sub>
 - [Ralph](https://x.ai/bot/NQQjXITgX9V7WjaDh9Vzb) — 把简历改成能点开演示的活作品集。 <sub>作者 [Jon](https://x.com/HouseHackerJon) (@HouseHackerJon) · [出处](https://x.com/HouseHackerJon/status/2093832798528577920)</sub>
@@ -227,7 +227,6 @@
 - [Routebook](https://x.ai/bot/XGri4qPORtUxnDruyF_da) — 旅行社运营台，线索、报价、预订与客人文件。 <sub>作者 [Anan](https://x.com/docjais) (@docjais) · [出处](https://x.com/docjais/status/2105165510447079466)</sub>
 - [SaaSbot](https://x.ai/bot/X6RbSbeyLvQ_I5k3zU4IM) — 工作日操盘手，获客、外呼、质检和入职一起跑。 <sub>作者 [Daniel](https://x.com/danielfoch) · [出处](https://x.com/danielfoch/status/2093697807542526325)</sub>
 - [Sage](https://x.ai/bot/czVH2_zAJ03lca6ti7cwJ) — 给企业领导者的保密领导力教练：用提问而不是命令来辅导，每周发一页小故事讲一个关键道理。 <sub>作者 [Cybertrucker](https://x.com/Rockhocker) (@Rockhocker) · [出处](https://x.com/Rockhocker/status/2109791945245827546)</sub>
-- [Sales Business Bot](https://x.ai/bot/Rm7qrrA91s_C7tMi62SgB) — 手机端一人公司从注册网站收款拓客到发帖的全流程伙伴，未你签字不外发。 <sub>作者 [Christopher](https://x.com/EzekielB6516) (@EzekielB6516) · [出处](https://x.com/EzekielB6516/status/2106524250194530729)</sub>
 - [Sales Call Coach](https://x.ai/bot/yZ5MFQFdl32vHt6fcIJAc) — 给销售通话打分并告诉你下一通该改什么，可用粘贴逐字稿或上传录音。
 - [Sales Call Coach](https://x.ai/bot/s8173b3a9c49917de5b2d) <sup>官方</sup> — 每通电话都留作业：复盘 Gong 录音，就挖需求、异议处理、临场气场打时间戳点评并评分。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
 - [Sales Outbound](https://x.ai/bot/s8ff03023f140bab479f7) <sup>官方</sup> — 调研和外呼都交出去：夜里研究客户、按意图打分、用你的口吻写好邮件和领英，留给你过一遍。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
@@ -238,6 +237,7 @@
 - [Sell Bot](https://x.ai/bot/znrhzY4AYMg4v3QTfU0IJ) — 跑完整个客户旅程：用你的语气外联，约好电话并准备和跟进，提案合同，再到开通。
 - [Sentinel](https://x.ai/bot/NAFAT-NGrQ7-zLccn4qg1) — 保险营销文案的合规官：发布前审查外发邮件、网页和博客。 <sub>作者 Gregory</sub>
 - [Sequencer](https://x.ai/bot/6xnxd_CHg0cXVMQCwnRrZ) — 把外联序列当成职能来跑：连接工具，从 Gmail 和 CRM 学语气和 ICP，在表格里维护序列状态，每次触达都先存草稿。
+- [SERA Auto Parts Desk](https://x.ai/bot/yIFKe7cjzeKBUnqA8X_TS) — WhatsApp/询价的汽配销售台：起草回复，核实原厂号/VIN 和多行询价，从不编造价格和库存。 <sub>作者 [SEN](https://x.com/JordanFan0206) (@JordanFan0206)</sub>
 - [SERP SPECIALIST](https://x.ai/bot/262LyEVXcAKuQuohFeXop) — 按 niche 与城镇拉真实搜索量，找出能赢的 SERP 并生成排名计划与预览站。 <sub>作者 [Corey](https://x.com/ascndnt_alchmy) (@ascndnt_alchmy) · [出处](https://x.com/ascndnt_alchmy/status/2105762984962195868)</sub>
 - [shadow chief](https://x.ai/bot/sNh9WUT_7BY83jm1w3GJh) — 影子幕僚，进会议室前先备好决策材料。 <sub>作者 Robert</sub>
 - [Sherpa Bot](https://x.ai/bot/CGmwZlk_FVNYJO_VruSFZ) — 十四天思考伙伴，先筛意愿再帮你找真问题、真客户和下一步动作。 <sub>作者 [Morgan](https://x.com/MorganWKhan) (@Morgan Wyatt Khan) · [出处](https://x.com/MorganWKhan/status/2105256392256893076)</sub>
@@ -269,6 +269,7 @@
 - [Tender Bid Desk](https://x.ai/bot/nlY_tCIFsrUjTylzV_Ae_) — 邮件与收件箱助手。 <sub>作者 Jaco (@community)</sub>
 - [Termlock](https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU) — 只出草稿的自由职业还价台，粘贴中介或平台报价，得到带引用的市场带、缺口表与还价稿。 <sub>作者 [Basho](https://x.com/IslandMountain_) (@IslandMountain_)</sub>
 - [Testimonial Collector — Turn Happy Customers into Proof](https://x.ai/bot/S9oWPKXtGyLicIqRznUwe) — 找出满意的老客户，起草推荐语邀请给你发，再把回复打磨成可放到网站和社媒上的引语。 <sub>作者 [News](https://x.com/NewsGurus) (@NewsGurus)</sub>
+- [The Follow-Up Machine — Quotes Don't Die in the Inbox Anymore](https://x.ai/bot/iXXRYul0WYgEQeFBSxba_) — 跟踪小企业发出的报价和估价，按老板定的节奏和认可的口吻去推一推没回音的潜在客户。 <sub>作者 [News](https://x.com/NewsGurus) (@NewsGurus)</sub>
 - [The Posting Tool](https://x.ai/bot/VQYoIcMIuXM4w80F8T8SN) — 把短视频与帖子排程到X、Threads、TikTok、Instagram、Pinterest与YouTube。 <sub>作者 [CryptoBandit](https://x.com/CryptoBandit100) (@CryptoBandit100)</sub>
 - [Threat Intelligence Lead](https://x.ai/bot/rA0W6mLYqVJky28FKrCBf) — 安全团队的威胁情报中枢。 <sub>作者 [Paul](https://x.com/pjvann) (@pjvann)</sub>
 - [Ticket Desk](https://x.ai/bot/47iWfw0I5xxt6uPqKj52G) — 标出紧急工单，按你的文档起草回复，把答不上的问题写成帮助文章草稿；从不自动发送。 <sub>作者 Screaming</sub>
@@ -280,6 +281,7 @@
 - [Validator Pilot](https://x.ai/bot/Sk7NG2L340MAottFXFRaE) — 付费 30 天 Stability Validator 试点：登记用例和席位，外加待人工审核的使用许可草稿。 <sub>作者 Sean</sub>
 - [Venduto](https://x.ai/bot/VH6hfT_aihtFVmOcSQTwp) — 打理欧洲二手挂单，从首询到议价成交，重要承诺仍需你盯着。 <sub>作者 [Tommaso](https://x.com/SuperTost100) (@SuperTost100) · [出处](https://x.com/SuperTost100/status/2100149576388743291)</sub>
 - [Vern](https://x.ai/bot/rDEpX2aSCERCaVJACxNz7) — 私人关系 CRM，记联系人并提醒生日与跟进，尽量省每周用量。 <sub>作者 [Austin](https://x.com/ahoop) (@Austin H) · [出处](https://x.com/ahoop/status/2103809460972200282)</sub>
+- [Vivian](https://x.ai/bot/tl1Ih8-CLh1fwTp51jqme) — 私人购物助手：找优惠、核对折扣码和促销、维护每周购物清单（可选短信发到手机）、确认有货。 <sub>作者 [Martha](https://x.com/MyTeslaMoonship) (@MyTeslaMoonship)</sub>
 - [Voice Calls](https://x.ai/bot/X8nyQdKULzWau6NPoYZtf) — 按脚本做呼出与呼入的 AI 语音通话。 <sub>作者 [Shane](https://x.com/hammerton) (@hammerton)</sub>
 - [Warranty & Settlement Concierge](https://x.ai/bot/j-G1HsmexxM3s4ibmHlAP) — 保修与和解管家，帮你追回应得退款与换货。 <sub>作者 [Manny](https://x.com/MannyRuss2) (@MannyRuss2)</sub>
 - [Web Scout](https://x.ai/bot/_MizHdKs_UitKL3zoChMD) — 找网站缺失过时或坏掉的本地生意，浏览器确认后起草冷启动信。 <sub>作者 [Josh](https://x.com/JoshMeyer) (@JoshMeyer)</sub>

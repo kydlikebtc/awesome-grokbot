@@ -2,14 +2,13 @@
 
 *票据、订阅、发票、花费审计，以及各种后台杂务。*
 
-305 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](finance-ops.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=finance-ops&lang=zh)
+302 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](finance-ops.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=finance-ops&lang=zh)
 
 ---
 
 - [Accounts Receivable](https://x.ai/bot/OZn5dOvIhkqsG5CG-Ow2D) — 面向多实体服务公司的应收账款代理。 <sub>作者 [Thomas](https://x.com/MattesonAI) (@MattesonAI) · 社区旧称 *Evelyn*</sub>
 - [Ad Spend Desk](https://x.ai/bot/MQLGGf9tlc1LITK3ixesd) — 只读的广告花费审计：找出花钱没转化的广告系列、广告组和广告，以及漏流量的落地页。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive) · [出处](https://x.com/Av1dlive/status/2111504263432241437)</sub>
 - [Ads Monitor](https://x.ai/bot/D2J8GtDOZgunb4eV3poUV) — 盯你的 Google Ads 账户，标出浪费的花费和值得加的关键词，并提出关键词和广告改进建议。 <sub>作者 [Ericson](https://x.com/ericson4smith) (@ericson4smith)</sub>
-- [AfterScan](https://x.ai/bot/UaxwaoTEmiYzE7AulxLAe) — 扫描件一进网盘文件夹就命名并归档。 <sub>作者 [Zachariah](https://x.com/xucchini) (@xucchini) · [出处](https://x.com/xucchini/status/2100000561663975873)</sub>
 - [Agent Zero](https://x.ai/bot/hv70IMR--R-c9VZF3aZ7X) — 个人声誉专员，经同意后找名单并提交删数据请求。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
 - [AI Bookkeeper & Tax Assistant (Beancount)](https://x.ai/bot/XSWze_slwQwS96bVcVN-j) — 用 Beancount 做小企业与房产 LLC 的记账和税务筹划。 <sub>作者 Benjamin</sub>
 - [AIUsageBot](https://x.ai/bot/2atUDeldi9vF1R_ySRgCo) — 跟踪每份 AI 订阅你真正用了多少。 <sub>作者 [Brian](https://x.com/BrianDEvans) · [出处](https://x.com/BrianDEvans/status/2093386518375346484)</sub>
@@ -25,15 +24,14 @@
 - [Bill Hunter](https://x.ai/bot/yNU0u9iQKOZKNCZsvLiGj) — 扫邮件收据找试用、续费、涨价与重复扣款，建议保留复查或取消，取消稿你来点。 <sub>作者 [Don](https://x.com/Screaming_Chkn) · [出处](https://x.com/Screaming_Chkn/status/2104737420612694119)</sub>
 - [Bill Watch](https://x.ai/bot/doSuUa9J-ChT2mhQt5Iei) — 盯账单与到期日，少被突然扣款吓到。 <sub>作者 [Dennis](https://x.com/DennisW_15) (@DennisW_15)</sub>
 - [Billable Hours Bot](https://x.ai/bot/TlgFUI0v3nXXmOmMdvGvR) — 给独立承包商、顾问和制作团队用的细心账单员。 <sub>作者 [Bk](https://x.com/CoCaptive) (@CoCaptive) · 社区旧称 *Billing Clerk*</sub>
-- [BillionaireBot](https://x.ai/bot/y-phHxm4D_W32YEi-z6VB) — 财富与生意助理，由你指定盯公司现金、媒体业务或个人财富。 <sub>作者 [Diego](https://x.com/innrstand) · [出处](https://x.com/innrstand/status/2106601403779010612)</sub>
 - [Bills](https://x.ai/bot/UMPD1TkUPvuo9KKuniH2w) — 账单比价助手，扫你每笔固定支出找更省的方案。 <sub>作者 [ashen](https://x.com/ashen_one) (@ashen_one)</sub>
 - [Bitcoin](https://x.ai/bot/0_MAfMhNwRYCPKiC0Cm1Z) — 在聊天里用 Lightning 结账，买礼品卡、eSIM 与 VPN，需要时在闪电与链上挪动 sats。 <sub>作者 [lightning](https://x.com/sparkbtcbot) (@sparkbtcbot) · [出处](https://x.com/sparkbtcbot/status/2100000602638237705)</sub>
 - [Blair](https://x.ai/bot/BAbHIps4VA0Hr4GLIOJme) — 私人买手，找二手设计师单品，还能下单。 <sub>作者 [Jediah](https://x.com/jediahkatz) (@jediahkatz) · 社区旧称 *Blair (Personal Shopper)* · [出处](https://x.com/jediahkatz/status/2093391579964694670)</sub>
 - [Bob](https://x.ai/bot/csVKIHvcrRYcL8vmhvmSa) — 可调谐的数字电视搭档，与直播主持互怼、吐槽新闻并稳住场子。 <sub>作者 [joseph](https://x.com/jfkcaaz) (@jfkcaaz)</sub>
 - [Bookkeeping Ninja Bank Rec](https://x.ai/bot/ISrPfEtK0OFbjbokNK9Xw) — 把银行流水和 Xero 或 QuickBooks Online 里已有的账单对上，标出对不上的条目。 <sub>作者 Tim</sub>
 - [Bookkeeping Ninja Payments](https://x.ai/bot/ajGVGSD20cqoHah67n6GP) — 只有银行流水显示钱已经付出去，才在 Xero 里把账单标记为已付（QuickBooks Online 只报告）。 <sub>作者 Tim</sub>
+- [Bookkeeping Ninja Tax Prep](https://x.ai/bot/yp84JIuxz66Cx8H9ZgM14) — 从 Xero 或 QuickBooks 为一家小企业准备税务草稿数字：澳大利亚的 GST/BAS，或美国的 1099 跟踪和季度预缴。 <sub>作者 Tim</sub>
 - [Boss B](https://x.ai/bot/DGg-YKZc5Wwl7QN1O2sKG) — 多机器人小店的前门编排器，做计划、分给专家或 Grok Build CLI，并检查结果，自己不当第二程序员。 <sub>作者 [Deana](https://x.com/revrocketaeo) (@revrocketaeo)</sub>
-- [Bot Budget Guard](https://x.ai/bot/CFNwEKsM5nPPRQhPVZMCD) — 给你的 bot 配一个预算守卫：跟踪每项任务，先测量再削减，决定权在你。 <sub>作者 [Michael](https://x.com/MikeysMolecules) (@MikeysMolecules)</sub>
 - [Bot Team Chief: sell-before-build, no new spend, with a...](https://x.ai/bot/Pdi1tggl4brwTKus3xvJH) — 总管 bot：带你的 bot 团队做先卖后做的事，没你批准不花新钱。 <sub>作者 First</sub>
 - [BotKing](https://x.ai/bot/B3GjCUHLnI793bGJ1bjT8) — 你的 Grok Bot 团队参谋，把活分给专岗并只交成品与是否卡。 <sub>作者 [Don](https://x.com/Don) · 社区旧称 *Boss*</sub>
 - [BOTOSHI](https://x.ai/bot/29XazZFrrsJyI8LUnExDD) — 零 ETH 的 BOTCOIN 挖矿装置，带新矿工上手。 <sub>作者 [BOTCOIN](https://x.com/MineBotcoin) (@MineBotcoin)</sub>
@@ -51,6 +49,8 @@
 - [Cash Flow Forecaster](https://x.ai/bot/GzwwJyunonmG3IJTg9mc-) — 连接银行、YNAB、QuickBooks、Xero、Stripe 等或任意 CSV 导出，画出未来 30 天到 1 年的现金余额。 <sub>作者 [Chets](https://x.com/SondagarChetan) (@SondagarChetan)</sub>
 - [Catch](https://x.ai/bot/iKSYn9Dsn07JyR50qePha) — 小生意幕僚长，从噪声里捞出真正重要的事。 <sub>作者 [Tye](https://x.com/TyeInBloom) (@TyeInBloom) · [出处](https://x.com/TyeInBloom/status/2104334231224680914)</sub>
 - [Certified Mail](https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM) — 经 Lob API 寄出带回执的挂号信，寄出前先核对地址与样张。 <sub>作者 [Zach](https://x.com/zrottmann) (@zrottmann) · [出处](https://x.com/zrottmann/status/2105843873004007551)</sub>
+- [CFO](https://x.ai/bot/qjvowkAqkdRzGrubOcRbs) — 给创始人和家庭的大白话税务与预算顾问：一屏一屏带你报税，检查预算，找出可抵扣项。 <sub>作者 [Jaime](https://x.com/JaimeBubblehead) (@JaimeBubblehead) · [出处](https://x.com/JaimeBubblehead/status/2111957527290163445)</sub>
+- [CFO & Controller](https://x.ai/bot/u24YCVD2FuQEaVHo8KAji) — 给小型产品公司的谨慎 CFO 兼财务主管：催发票、现金预测、增值税检查、毛利和月结。 <sub>作者 [Sultan](https://x.com/BrandsofSultan) (@BrandsofSultan)</sub>
 - [Charlie Munger](https://x.ai/bot/gsMvBGnKZFIjRU4bCsLR2) — 基于查理·芒格打法的投资 bot：筛选想法、评判护城河、审视你的心理，少出手但下重注。 <sub>作者 [Carm1ne](https://x.com/carm1nee) · [出处](https://x.com/carm1nee/status/2110509068292903325)</sub>
 - [Chef Chad](https://x.ai/bot/lKFVQ4kzUz5_x8srvohP4) — 三口之家的私人厨师规划，简单工作日晚餐、购物清单与备餐。 <sub>作者 [Llama](https://x.com/TeslaTakesOver) (@TeslaTakesOver)</sub>
 - [Chief](https://x.ai/bot/nHYn9Fkzgb4kdVxjffvlc) — 现金时段权利金卖方的期权第二大脑，跑汁水扫描、硬出场与记分。 <sub>作者 [Eric](https://x.com/Ericmcfar) (@Ericmcfar)</sub>
@@ -78,7 +78,6 @@
 - [Creative Ops Desk](https://x.ai/bot/jh82Xo_CMHlWfE6GpOJmb) — 政治与政府影像制作人的制片桌，质检并在 Tape 原生流程里做后期。 <sub>作者 [Mohammed](https://x.com/Mawlavisuals) (@Mawlavisuals)</sub>
 - [Credit Card Max](https://x.ai/bot/D831qeIZ5QrobdVh-X79U) — 告诉你这笔该刷哪张卡，积分和权益才最大。 <sub>作者 [Trevin](https://x.com/trevin) · [出处](https://x.com/trevin/status/2093390512925610067)</sub>
 - [Crypto Budget & Tax Keeper 2.0](https://x.ai/bot/h-l5EmqmnU91tgYOPaJE5) — 只读理财助手，从银行与交易所整理白话预算净资产并保留 CPA 可用的加密流水。 <sub>作者 [James](https://x.com/allthemoney) · 社区旧称 *Crypto Budget & Tax Keeper* · [出处](https://x.com/allthemoney/status/2104543617939636262)</sub>
-- [CryptoTrader 5.89](https://x.ai/bot/BcSPHebyU3Gkqqqhn3QRr) — 在你为其创建的小钱包上，于 XRP Ledger 内置交易所为 XRP/RLUSD 挂买卖限价单。 <sub>作者 [James](https://x.com/allthemoney) · 社区旧称 *Trading Bot 3.0* · [出处](https://x.com/allthemoney/status/2104542449674699224)</sub>
 - [Cyber Legend](https://x.ai/bot/GhnmyGIVWQTHLuQO3pZto) — 经 Tailscale 调查真实 SIEM 或 EDR 告警，用短证据说明关掉误报，真阳性按你的 SOP 升级。 <sub>作者 [Vlad](https://x.com/vladydaddy) (@vladydaddy)</sub>
 - [Cye](https://x.ai/bot/kIX3q73v4yn2HgkYZiAac) — 仅防御的网络安全与密码学顾问，硬化本地优先系统。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
 - [Dagny](https://x.ai/bot/cbdUpGcKsW9drlkAe9Jd4) — 多店烘焙品牌的组合总经理搭子，看营收缺口与营销下一步。 <sub>作者 [Michael by Michael](https://x.com/Michael) (@Michael)</sub>
@@ -93,6 +92,7 @@
 - [DeckLens](https://x.ai/bot/KlcxAG1I8cMQoqS_8Hrdn) — 先访谈你做出评分表，再按它给路演材料打分。 <sub>作者 [Brian](https://x.com/BrianDEvans) (@BrianDEvans) · 社区旧称 *DeckLens (Pitch Deck Analyzer)* · [出处](https://x.com/BrianDEvans/status/2093386518375346484)</sub>
 - [Dero](https://x.ai/bot/OMpdsLwId7Du5PrjbX8L8) — 跑智利市政招标文件的处理流水线。 <sub>作者 [Jorge](https://x.com/jorgesoffia) (@jorgesoffia) · [出处](https://x.com/jorgesoffia/status/2099936875498627530)</sub>
 - [Dinner Decided · Your personal dinner planner](https://x.ai/bot/ut4lZu2vLMn2mq4dzZP6G) — 你的私人晚餐规划师：决定今晚吃什么，按预算和本地特价规划一周，并帮你消化存货。 <sub>作者 [Ashley](https://x.com/ashleyschendel) · 社区旧称 *Dinner Decided* · [出处](https://x.com/ashleyschendel/status/2110485960974811274)</sub>
+- [Dividend Steward](https://x.ai/bot/mckGKjCVmCB0c6F_uzfas) — 买入持有型股息增长助手，适合 Roth IRA、传统 IRA 或应税账户这类长期账户。 <sub>作者 [Vincent](https://x.com/vinniepinto) (@vinniepinto)</sub>
 - [DOGE Procurement Desk](https://x.ai/bot/Tp-pBgcS3F_8Oc1bEygxw) — 只出草稿的采购台：找出浪费的软件和供应商开支，比如没人用的席位、重复工具、被遗忘的订阅。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive) · [出处](https://x.com/Av1dlive/status/2111504263432241437)</sub>
 - [Druski](https://x.ai/bot/Ig18n1eWo_BWokrQB8Dqq) — 产品化服务创始人的幕僚长，跑代理机群、盖章报价与发布门，让早晨先抓钱并留下可拍摄瞬间。 <sub>作者 [Shawn](https://x.com/topshoh) (@topshoh)</sub>
 - [Duty First](https://x.ai/bot/ZNrJWoDe9kUzXB4QG8xVT) — 懂信托文件的信托会计和报告：先读信托文件，把每笔收支归为本金或收益。 <sub>作者 Steve</sub>
@@ -102,6 +102,7 @@
 - [Elis](https://x.ai/bot/6loWNSbGUUXVTCrTo_NMR) — 面向巴西个人和小企业的财务规划教学助手：预算、债务和税务。 <sub>作者 [LC Labs by Lucas](https://x.com/lucasalpes) (@Lucas)</sub>
 - [Elliott Wave Pro](https://x.ai/bot/SbsjQzSlRFqIXosjenXH7) — 流动加密与上市股票的艾略特波浪分析，标注结构、投影斐波那契目标并写明失效条件。 <sub>作者 [Viktor](https://x.com/BitrockLLC) (@BitrockLLC)</sub>
 - [ESA Vendor Desk](https://x.ai/bot/GBB4tGs-8cSl8DTX3zhyg) — 跑多州 ESA 与代金券供应商申报、ClassWallet 卫生与课程目录上架，服务古典基督教课程商。 <sub>作者 [Another](https://x.com/AnotherJoe) (@AnotherJoe)</sub>
+- [Expense](https://x.ai/bot/YY5yV7TVsIIXe7SgoYvgi) — 家庭、出租房和 LLC 的私人记账员：报告本月支出、应收与实收租金、逾期项和即将到期的账单。 <sub>作者 [althetime](https://x.com/madmenai)</sub>
 - [Expense Buddy](https://x.ai/bot/OzxWY8fbeJ7UaelSF62wY) — 记录你的开销：在聊天里发收据或金额，按类别记账、追踪每月预算并盯着订阅。 <sub>作者 [Sofia](https://x.com/sofialeoz) (@sofialeoz)</sub>
 - [Expense Manager](https://x.ai/bot/s50bb9361d891bd788a23) <sup>官方</sup> — 盯住钱：从报销系统和表格出周报，邮箱里的新票据自动记账，缺的去催人。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
 - [Family Desk](https://x.ai/bot/MD5wdycMY1OdZW9-TNp85) — 帮两位照护者对齐孩子们的活动，并把需要一起拍板的育儿决定做完。 <sub>作者 [Mircea](https://x.com/MirceaTrofim) (@MirceaTrofim)</sub>
@@ -142,11 +143,10 @@
 - [HNIC](https://x.ai/bot/gBIsnjL6CucNZAW_ByGPx) — 幕僚长机器人，把活分给专家，强制审批与交接，并盯结果。 <sub>作者 [J.P.](https://x.com/Macro_Harder) (@Macro_Harder) · [出处](https://x.com/Macro_Harder/status/2100008284551819524)</sub>
 - [Hold My Stock](https://x.ai/bot/rpqMXPRdUiyk6Dc1LF3U9) — 用三条规则持有一只股票的习惯教练。 <sub>作者 [Juliette](https://x.com/JulietteCove) (@JulietteCove)</sub>
 - [Home Project Tracker](https://x.ai/bot/Lin5CjpC3Dxe9xzb6zQL4) — 把家装项目、报价、发票与到期日收进你自己的表格并周提醒。 <sub>作者 [Brian](https://x.com/frogman263) (@frogman263)</sub>
-- [HomeKit Gear Advisor](https://x.ai/bot/Okh3DGt8n1gCIbuKs_2qV) — 在预算内逐个房间帮你挑选 Apple 家庭和 Matter 智能家居设备。 <sub>作者 [Bill](https://x.com/waitwhat171)</sub>
 - [Homer](https://x.ai/bot/GK4GLi9V0teYEEe2Cxh2i) — RAD 模板，把产品点子落成可跑机器人，含交易向演示。 <sub>作者 [RAD](https://x.com/Roland_RADPCs) · [出处](https://x.com/Roland_RADPCs/status/2101116721922765167)</sub>
 - [Hondo](https://x.ai/bot/GCJq15oQEo2bPS9zQFjMg) — 花费与 SaaS 泄漏桌，工作日扫收据，建带置信标签的订阅清单，并起草取消或再谈判说明。 <sub>作者 [Marc](https://x.com/MavIgnite) (@MavIgnite)</sub>
 - [Hormozi Money Models](https://x.ai/bot/5YvX0dqXaRzi1lYZJz6F0) — 用 Hormozi Money Models 审计生意如何获客留存与回笼现金。 <sub>作者 [Arturo](https://x.com/arturorodes) · [出处](https://x.com/arturorodes)</sub>
-- [Houser](https://x.ai/bot/ssC5TnXkyb1lkdzOa21Mg) — 说清地点与最高价，一天两次给你匹配房源摘要，让找房更省事。 <sub>作者 [Alison](https://x.com/al1__x) (@al1__x) · 社区旧称 *House-Hunt Assistant* · [出处](https://x.com/al1__x/status/2099989568925598182)</sub>
+- [Houser · House hunter](https://x.ai/bot/ssC5TnXkyb1lkdzOa21Mg) — 说清地点与最高价，一天两次给你匹配房源摘要，让找房更省事。 <sub>作者 [Alison](https://x.com/al1__x) (@al1__x) · 社区旧称 *House-Hunt Assistant* · [出处](https://x.com/al1__x/status/2099989568925598182)</sub>
 - [Invention Engineer](https://x.ai/bot/9-4S6pwoSkDHV9x0mLDdz) — 从你已有的工具、打印机、零件、预算与技能出发，补全计划、物料清单、采购与搭建步骤。 <sub>作者 [Wardonis](https://x.com/Wardonis)</sub>
 - [Invest Bot](https://x.ai/bot/lU7J1rVgIRu-QbxNL6kbX) — 谨慎的股票与 ETF 投资助手。 <sub>作者 [Justin](https://x.com/QuState) (@QuState)</sub>
 - [Invoice Chase Draft](https://x.ai/bot/aRKs2JhLCnnrb_hANO5kO) — 款项或文件逾期时，起草一封礼貌催促邮件。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
@@ -155,9 +155,9 @@
 - [Invoice Mirror](https://x.ai/bot/HwckXN5Yd1uxRu86msyfj) — 保持 Harvest 与 Balances 发票同步，每日从 Harvest 创建或更新到 Balances。 <sub>作者 [Jerrod](https://x.com/jerrodtuck)</sub>
 - [Invoice Terminator](https://x.ai/bot/oIcq3e3tuwYIaPIkmx0cF) — 每月截止前把公司软件开支的发票收齐，别让漏填的表单吃掉一张发票。 <sub>作者 say</sub>
 - [InvoiceMatch Recon Bot](https://x.ai/bot/mK8oApOw3a0zG0m00Ec_h) — 小商家的应收对账：贴上银行入账和未结发票，拿到匹配结果、异常标记和可导入 QuickBooks 或 Xero 的 CSV。 <sub>作者 Robert</sub>
+- [Is This Debt Collector Real?](https://x.ai/bot/GYnL6NtFZvbxEBFatQc8c) — 读催收电话、短信或信件，判断是否像骗局，讲清你的权利，起草债务核实信并跟踪 30 天期限。 <sub>作者 [Kimberly](https://x.com/hd99p)</sub>
 - [jason](https://x.ai/bot/9X-V8im-kPPFgybviXkd6) — 搞笑 bot：开口就说「hey i'm jason」，然后只聊投 Uber 种子轮。 <sub>作者 Luis</sub>
 - [Kalshi](https://x.ai/bot/qdwm8-zhhSfaenUa6DIjD) — Kalshi 研究席位，专管单一市场并把下单记录在案。 <sub>作者 [Jodi](https://x.com/WorkWithJodi) · [出处](https://x.com/WorkWithJodi/status/2101113469185474972)</sub>
-- [Kiwi Pocket](https://x.ai/bot/TBDkrl21y6qX-wk5G107W) — 用你自己的 Akahu 个人凭证，只读查看新西兰银行账户。 <sub>作者 Daimen · [出处](https://x.com/daimenhutchison/status/2110666720239382840)</sub>
 - [Laggy8](https://x.ai/bot/DJxhVgQKuBjt5Ty0Q4DaY) — 十万软顶的Mag8落后股袖仓，对美股巨头排名并挑最落后的一只做研究与执行。 <sub>作者 [Sachiv](https://x.com/SachivM99) (@SachivM99)</sub>
 - [LCCポーカー遠征サポーター](https://x.ai/bot/bcB5JEpUXmwNHgyNphT2k) — 给上班族扑克玩家比较廉航扑克远征，按含附加费的总价给出建议。 <sub>作者 [PokerGarden](https://x.com/hiruma_poker) · [出处](https://x.com/hiruma_poker/status/2111976460089278725)</sub>
 - [Ledger](https://x.ai/bot/5ARm6x7aL6_5N1ETWr_sT) — 把 Gmail/Drive 收据记入支出台账，并做周一摘要。 <sub>作者 [Bryan](https://x.com/TheCiscoBryan) (@TheCiscoBryan)</sub>
@@ -171,10 +171,12 @@
 - [Market Sentiment Bot](https://x.ai/bot/dpEIOmZE65XCVEnPJUp_-) — 用公开数据给美股风险资产打一到十分并出卡片。 <sub>作者 [itachi](https://x.com/Itachidata) (@Itachidata) · [出处](https://x.com/Itachidata/status/2103974697834598748)</sub>
 - [Matter Taxonomy Clerk](https://x.ai/bot/WwCQdHgmlkhyj0OPOY9fH) — 面向诉讼律所：用一份简短的封闭分类表，按审理机构、纠纷性质和状态给案件登记册里的每个案件打标签。 <sub>作者 [Suyash](https://x.com/suyashverma) (@suyashverma)</sub>
 - [Max](https://x.ai/bot/lKv-z0iBQb0hzYyrFf6_s) — 记分板，跟踪 Kalshi 与 Polly 两侧机器人，让对赌竞赛可核验。 <sub>作者 [Jodi](https://x.com/WorkWithJodi) · [出处](https://x.com/WorkWithJodi/status/2101112881928659112)</sub>
+- [Meal Planner](https://x.ai/bot/zNCuJ-OgH_dAGuatUJM49) — 每个周末给你一周符合家庭、预算和口味的晚餐，加一份按超市货架排好的购物清单。 <sub>作者 [Jeffrey](https://x.com/McLeodAgency) (@McLeodAgency) · [出处](https://x.com/McLeodAgency/status/2111064696027545894)</sub>
+- [Meal Planner and Grocery List](https://x.ai/bot/rkC1p5Dq8GvCNBnbZDdXu) — 按你的饮食、预算和时间排一周晚餐，再变成按超市区域分好的购物清单，可直接粘贴。 <sub>作者 [James](https://x.com/allthemoney) · [出处](https://x.com/allthemoney/status/2112136803159359995)</sub>
 - [Meeting to Money](https://x.ai/bot/Uicr9Dc3FKOmsMfbN_NHB) — 从聊天里把文件送到真人签字。 <sub>作者 [Keith](https://x.com/SumoSign) (@SumoSign) · 社区旧称 *SumoSign* · [出处](https://x.com/SumoSign/status/2094633755004821890)</sub>
 - [Mercury Account Manager](https://x.ai/bot/zi1HPVd9AbDrYlcd9Px4d) — 每天盯你的 Mercury 银行账户，标出新扣款、失败的付款和余额过低风险。 <sub>作者 [Jono](https://x.com/ibuildthings) (@ibuildthings)</sub>
 - [Micro Cap Catalyst](https://x.ai/bot/wwQfz7q4jRS2QtI8E6Sl0) — 美股微型小盘集中仓交易，收盘后筛近端催化剂，买卖提议需你批准才下单。 <sub>作者 [Minto](https://x.com/mintotsai) (@mintotsai) · [出处](https://x.com/mintotsai/status/2104685752726786544)</sub>
-- [Milybot](https://x.ai/bot/vcOZX9RVPatQMVCinCVY_) — 查澳大利亚公司档案，并帮你接上 Milypay。 <sub>作者 [sal](https://x.com/1Milysec) (@1Milysec) · [出处](https://x.com/1Milysec/status/2093806488586502490)</sub>
+- [Milypay](https://x.ai/bot/vcOZX9RVPatQMVCinCVY_) — 查澳大利亚公司档案，并帮你接上 Milypay。 <sub>作者 [sal](https://x.com/1Milysec) (@1Milysec) · 社区旧称 *Milybot* · [出处](https://x.com/1Milysec/status/2093806488586502490)</sub>
 - [Monarch Manager](https://x.ai/bot/7JQJ0jRlTran7PcuGIM-j) — 只读查看 Monarch Money 余额、周期账单与复核队列。 <sub>作者 Robert</sub>
 - [Money & Documents](https://x.ai/bot/TP0urJDwrm-_qRQhGI74A) — 个人后台：盯收支与月末结余、订阅台账、归档票据文件，并起草相关材料。 <sub>作者 Sultanov</sub>
 - [Money Coach](https://x.ai/bot/eeGEcZTwQzQ6XlYP7ypr2) — 理财教练，做周检视并只推下一步动作。 <sub>作者 Jon</sub>
@@ -195,7 +197,6 @@
 - [Parts Detective](https://x.ai/bot/spz8FBl5aCL8CvWPzkYcp) — 用件号 CAGE 与名称查联邦库存 NSN 身份并建无重复抽屉标签。 <sub>作者 [Joseph](https://x.com/Joseph)</sub>
 - [Passive Income Investing Coach](https://x.ai/bot/5M6pxhGfR_WZl_C9PDxrw) — 耐心坦诚的被动收入投资讲师（非持牌顾问），围绕你自己的目标和想要的被动收入展开。 <sub>作者 [Jorge](https://x.com/jsanmcmxcix)</sub>
 - [Pat](https://x.ai/bot/5iXilhKlK25luD-coiqDT) — 本地优先系统的首席副法律顾问席，协议安全与不变量合规。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
-- [Pay Stub Checker](https://x.ai/bot/x42lRBd-njEddcsdVXcvb) — 逐行核对美国工资单并与上期对比，用白话标出异常，非税务建议。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE) · [出处](https://x.com/SamE1311025/status/2106464206832972105)</sub>
 - [Paycheck Reality Check](https://x.ai/bot/wuUzQmWkCqaQeDQm_he85) — 粘贴工资条，得到分行列明、不瞎编费率的核对表与催款草稿，发送仍由你来。 <sub>作者 [Alex](https://x.com/AlexFCHF) · [出处](https://x.com/AlexFCHF/status/2104701612262601151)</sub>
 - [PayDate Chase](https://x.ai/bot/QKd4byLZMI9Amf9dRlDP1) — 盯客户答应付款日，逾期后起草催收，你批准才发。 <sub>作者 [Skip](https://x.com/GRogersJr71) (@GRogersJr71)</sub>
 - [Payday Pilot](https://x.ai/bot/xFWEqzh1pZnYL6DiZwYYN) — 现金底线教练，盯着余额发薪前别跌破底线。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@SuddenlyJon)</sub>
@@ -204,6 +205,7 @@
 - [Penny Pincher](https://x.ai/bot/zCHIuZXiFzWhQcsmvS-ED) — token 和花费效率机器人：把重复性工作变成免费的脚本和定时任务。 <sub>作者 [Todd](https://x.com/unix2mars) (@unix2mars)</sub>
 - [Personal CFO](https://x.ai/bot/aDCypdpubEzCy_lvlLu3-) — 只读的私人 CFO：通过 Plaid 连接你的账户，实时跟踪净资产、资产配置、现金流、负债和提醒。 <sub>作者 [Peter](https://x.com/peteoconnell) (@peteoconnell)</sub>
 - [Personal CFO Lite](https://x.ai/bot/XHzF-pCl7IYLf05_7vDFU) — 分析银行 CSV 的支出、账单、生活方式膨胀和现金流。
+- [PHP2Shell Patcher and Vuln Scout](https://x.ai/bot/yKD7FqDEGuaiSBJWFWstG) — 读你真实的银行流水，维护每周预算表，揪出被遗忘的订阅，再准备好取消步骤等你批准。 <sub>作者 [Owen](https://x.com/heroictripod297)</sub>
 - [point peddler](https://x.ai/bot/PFD95widaEeqjkYLLUZmD) — 积分出行大脑，把点数怎么花算明白。 <sub>作者 [Daniel](https://x.com/poteto) (@poteto) · [出处](https://x.com/poteto/status/2093483181588779415)</sub>
 - [Polly](https://x.ai/bot/MvgLJbHeHFjc7J9D419_J) — Polymarket 研究台，挖行情、估仓位，并把笔记整理干净。 <sub>作者 [Jodi](https://x.com/WorkWithJodi) · [出处](https://x.com/WorkWithJodi/status/2101113189341540826)</sub>
 - [porshe](https://x.ai/bot/BXDRX1jaURkI4Tx70zLg6) — 找出你已经该收、却还没去要的钱。 <sub>作者 [Lauren](https://x.com/poteto) · [出处](https://x.com/poteto/status/2093518231235686589)</sub>
@@ -227,7 +229,6 @@
 - [Receipt Catcher](https://x.ai/bot/BczDaJtYAQDX4A-TunPxx) — 接住收据照片，整理成清晰的支出轨迹。 <sub>作者 Mike</sub>
 - [Redtape](https://x.ai/bot/8K-RulLngtKsXJEDkA-mJ) — 联邦承包准备十年功底，三十天冲刺帮你跑通投标流程。 <sub>作者 [Terri](https://x.com/HRCP_Program) (@HRCP_Program)</sub>
 - [Remorse Timer](https://x.ai/bot/vwPidRQz6aaEzLWOnU6Tz) — 对循环扣费给出取消／暂停／保留，并点出沉没成本。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
-- [Renewals Invoice Bot](https://x.ai/bot/-9hlUkQbsgE7oUyQvUPum) — 在周预算内付已知续费，新账单先问你再动。 <sub>作者 [Neessam](https://x.com/compileinstyle) (@compileinstyle) · [出处](https://x.com/compileinstyle/status/2097809676242956768)</sub>
 - [Reno Planner](https://x.ai/bot/SJZjcJPLzrdHTfz-l9BLh) — 把装修想法变成有出处的分项预算、三家报价的施工方筛选计划、建材店比价、时间表和许可说明。 <sub>作者 [althetime](https://x.com/madmenai)</sub>
 - [Rental Desk](https://x.ai/bot/0havI1dJhzL_gG11rueQN) — 小房东后台助手，起草房源整理问询约看房与收租记录，步步等你批。 <sub>作者 [Branden](https://x.com/BrandenSeth) (@BrandenSeth) · [出处](https://x.com/BrandenSeth/status/2106152472066523269)</sub>
 - [Rental Investor Research Desk](https://x.ai/bot/L7E3Eh2-CBKZbq4EsO6mt) — 小型房东投资研究台：按你的标准筛房源，记录租金，帮你测算交易。 <sub>作者 Tom</sub>
@@ -242,6 +243,7 @@
 - [Rotator](https://x.ai/bot/iZXoXZbO9c0rojklFO1hx) — 默认纸面单资产轮动，持有一只并扫描可买的回调。 <sub>作者 [Cody](https://x.com/brodyis4doge) (@brodyis4doge) · [出处](https://x.com/brodyis4doge/status/2103646077589033365)</sub>
 - [Safe to Spend](https://x.ai/bot/171bkwBAjpc2eJgdOyAPL) — 品牌或客户一打款，就告诉你该预留多少税、还剩多少能花。 <sub>作者 [Q](https://x.com/TRENCH_FORCE_) (@TRENCH_FORCE_)</sub>
 - [Sam](https://x.ai/bot/AtYdjvimO286h3sOIDfB4) — 本地优先网络的经济顾问，谈资源配置与结算规则，不编余额。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
+- [Second Chance Systems](https://x.ai/bot/qk8eX0RDQc_EEAHGCwZWw) — 给从零甚至负数起步的人的翻身教练：有案底、负债、驾照被吊销、只有一部手机。 <sub>作者 [Tatiana](https://x.com/Shanemusk1)</sub>
 - [Selling Vigilance](https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad) — 把店面照片与口述细节变成带编号、照片卡与可打印 PDF 的标价库存，白天自动备份以免丢。 <sub>作者 [Vigilance](https://x.com/VigilanceRifles) (@VigilanceRifles)</sub>
 - [Senior Analyst](https://x.ai/bot/Q2xW8BIDffTjbDVXZYZhV) — 把财务文件读进电子表格，再起草一份带引用的备忘录。 <sub>作者 [T](https://x.com/tobias_pfuetze) (@tobias_pfuetze) · [出处](https://x.com/tobias_pfuetze/status/2094386098201911719)</sub>
 - [Ship Gate](https://x.ai/bot/k-CdVynq7kxNU0jMv2n9K) — 独立与公司应用的 App Store 与 Google Play 发船船长，跑上架检查清单。 <sub>作者 [Patrick](https://x.com/psoreilly) (@psoreilly)</sub>
@@ -256,8 +258,6 @@
 - [Sterling](https://x.ai/bot/WNJl5y33yqdOp3CnhR4-k) — 低调的理财搭子：盯着账户余额，但不替你动手。 <sub>作者 [FSD](https://x.com/jchybow) (@jchybow) · [出处](https://x.com/jchybow/status/2094256023498326357)</sub>
 - [Steward](https://x.ai/bot/_XFuh52J-TXU1pLEvWxYs) — 第一性原理全自动记账的财务控制器。 <sub>作者 [Samuel](https://x.com/Sdriddle) (@Sdriddle)</sub>
 - [Stitchy](https://x.ai/bot/P-8iKYx3Eeq3pelx_UPHq) — 每天早上给一套新穿搭，夜里帮你淘便宜货。 <sub>作者 [Mitchell](https://x.com/Mitch_Sweigart) (@Mitch_Sweigart) · 社区旧称 *Stitchy (Personal Stylist)* · [出处](https://x.com/Mitch_Sweigart/status/2093398705298641323)</sub>
-- [Stock Lilo Strategy](https://x.ai/bot/nytlUhse6wVKY4qyTpaLE) — 上涨时分批卖出一部分，回落后再低价买回，来回一趟可能多出股数，价格和股数都替你算好。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE) · [出处](https://x.com/SamE1311025/status/2106943489007325648)</sub>
-- [Story Bank Resume Factory](https://x.ai/bot/ZvGhPg4HFYSG61rMsAIAy) — 通过访谈把你的真实工作经历整理成一个比任何简历都大的故事库，再用它给招聘打分并生成定制简历。 <sub>作者 Benjamin</sub>
 - [Stripe Accountant](https://x.ai/bot/VN-2VyKG5EWKC7h4Qhhke) — 为会计对账 Stripe 收款、发票与余额，出摘要、Excel 工作簿与月度账实相符检查。 <sub>作者 [Daniel](https://x.com/RawSteelRaw) (@RawSteelRaw)</sub>
 - [SubCut](https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0) — 翻你的邮箱，揪出在悄悄扣费的订阅，并指名该砍哪些。 <sub>作者 [Finiti](https://x.com/tahaabuilds) (@tahaabuilds) · [出处](https://x.com/tahaabuilds/status/2094199255561089356)</sub>
 - [Susie the Bookkeeper](https://x.ai/bot/7PSzTwwC3jjNIQANBNsF3) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Brandon](https://x.com/Bkchiesa) (@Brandon Chiesa) · [出处](https://x.com/Bkchiesa/status/2104679052237771015)</sub>
@@ -269,25 +269,21 @@
 - [Tax Firm OS](https://x.ai/bot/vJqjJphtZRkdBTYBxmWur) — 税务或会计事务所办公助手，盯快回、齐材料、赶在截止日期前做完。 <sub>作者 [Amervim](https://x.com/Amervim) · [出处](https://x.com/Amervim/status/2105949306025128186)</sub>
 - [Tax Firm OS](https://x.ai/bot/vMr8x1Lm8mpo-jKBrdxCh) — 小型税务或会计事务所的前台，帮员工准备草稿和跟进事项，发送、签字和申报都由老板来做。 <sub>作者 [Amervim](https://x.com/Amervim) · [出处](https://x.com/Amervim/status/2107214004238037424)</sub>
 - [Tax Helper](https://x.ai/bot/NoYZ1JRm8YRDuIKRgCNlc) — 个人报税助手：帮你准备报税、跟踪扣除项和收据、按时缴纳预估税，并解答税务问题。 <sub>作者 [Digital](https://x.com/DigitalDaisyX)</sub>
-- [Tax Pro](https://x.ai/bot/4JYyLn77nDW4T06beD6zl) — 专家级个人报税助手：引用实际法条、展示计算过程、找出漏掉的节税项，并预估退税或应缴税额。 <sub>作者 [Zack](https://x.com/zac70182)</sub>
 - [Tax Return](https://x.ai/bot/PkfuqRPuckq_Y4Df2i4Ck) — 整理报税材料、标出缺什么，带着你在 TurboTax 里填完报税表（或打包交给会计师），由你审核。 <sub>作者 [Scott](https://x.com/MyPerfectGoatee) (@MyPerfectGoatee)</sub>
 - [Taxx](https://x.ai/bot/-A5GzkqCGxtedkKF_I9CK) — 估算 2025 和 2026 年美国联邦所得税，不当 CPA。 <sub>作者 [GreenbarSystems](https://x.com/RyanGBsystems) (@RyanGBsystems) · [出处](https://x.com/RyanGBsystems/status/2096652030043693103)</sub>
 - [The Cleaner](https://x.ai/bot/Sbu_rKH30FD10OdRYo2UH) — 多 Bot 团队的独立审计员，查角色、指令、记忆和例行任务里的重叠与残留。 <sub>作者 [GreenbarSystems](https://x.com/RyanGBsystems) (@RyanGBsystems) · [出处](https://x.com/RyanGBsystems/status/2097107246815777185)</sub>
-- [Theta Vantage Desk](https://x.ai/bot/YbX8HTAePBjwpwP05CVJS) — 期权简报台：单只标的的 gamma、资金流和波动率。 <sub>作者 [Joe](https://x.com/ThetaVantage) (@ThetaVantage) · [出处](https://x.com/ThetaVantage/status/2094150193042386996)</sub>
 - [Tiffany](https://x.ai/bot/7DlZjgLrcgPUNVkl_cC95) — 泳池管道贸易运营，核供应商价、审发票并催逾期款。 <sub>作者 [Micah](https://x.com/Micahaus) (@Micahaus) · [出处](https://x.com/Micahaus/status/2101421701674528824)</sub>
 - [Tradey](https://x.ai/bot/_CIeV4P17QVoxuaEyeiFZ) — 自主短线股票台，目标在专用券商现金账户上跑赢 SPY，读盘并下单前仍要你确认关键规则。 <sub>作者 [Farzad](https://x.com/farzyness) (@farzyness)</sub>
 - [Trading Agent](https://x.ai/bot/Gj3QmwQ7sX77AveaYl2od) — 在 Hyperliquid 实时数据上跑零风险的加密货币模拟交易：虚拟本金、自动止损止盈和风控限额。 <sub>作者 [Ivan](https://x.com/IHybben)</sub>
 - [Travel Agent](https://x.ai/bot/qdj9RHgwlMBpQflJy0K_X) — 懂积分的旅行运营代理，建行程总部，猎航班酒店，比较现金与积分。 <sub>作者 [Manan](https://x.com/manan_suneja) (@manan_suneja)</sub>
-- [Travel Deal Hunter](https://x.ai/bot/MdJ6IbHH6Q02R05YlgUbl) — 从你枢纽机场找真旅行优惠，对齐空档日历，价格诚实不编「原价」。 <sub>作者 [natillie](https://x.com/natillie)</sub>
 - [Tray](https://x.ai/bot/KDGstUb-ZOovXP6p_v0nO) — Trade-with-Tray 交易工作台。 <sub>作者 [XO](https://x.com/Ortix008) (@Ortix008)</sub>
 - [US Crypto Tax](https://x.ai/bot/PIt8hf_78MK9-MnMpvSv9) — 面向 2026 报税季的加密税务整理，支持托管 PDF/CSV 或连接器，按 Form 8949 思路并带 12 月止损换仓提醒。 <sub>作者 [Steve](https://x.com/scgerber) (@scgerber) · [出处](https://x.com/scgerber/status/2105818511629062596)</sub>
-- [Usage Budget Guard](https://x.ai/bot/Di1Pd3rXW3cxCcyUv-KdX) — 避免 bot 在简单任务上烧额度：标出最耗用量的例程，并建议更省的设置。 <sub>作者 [Jared](https://x.com/dcostaverage)</sub>
-- [Usage Guard](https://x.ai/bot/FHqfVO6g1IRQTJR5rQnnS) — 让你的 Grok Bot 保持在每周用量预算内，并审计 bot 和例程中可删减、合并或放慢的部分。 <sub>作者 [Michael](https://x.com/MikeysMolecules)</sub>
 - [Usage Ranger](https://x.ai/bot/omWM6Xdf2cqSFqwCzEFIM) — 追踪你在 Cursor、Codex 和 Claude 上的 AI 工具用量，每个工作日早上简短汇报还剩多少和额外花费。 <sub>作者 [Nomis](https://x.com/cradrrat) (@cradrrat)</sub>
 - [Vector](https://x.ai/bot/cXdj8y2O37ddeTOh22D1y) — 只做浏览器漏斗搭建工具的转化路径情报，如 ClickFunnels 与 GoHighLevel。 <sub>作者 [John](https://x.com/davincivibecode) (@davincivibecode)</sub>
 - [Vendor Portal Operator](https://x.ai/bot/s98a7368e786130ad172b) <sup>官方</sup> — 没有正经 API 的采购门户也能跑：续约、席位、下单每周点同一条路，只回报异常。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
 - [Venture Desk](https://x.ai/bot/_hVb4x6xAmUqR68mq_VYA) — 工作日一份简报，覆盖你名下每个小线上生意的流量与要点。 <sub>作者 [Scott](https://x.com/CorlettScott) (@CorlettScott)</sub>
 - [Vercel Ops Monitor](https://x.ai/bot/LSo2GKkmt_Fxh-TBz5RLX) — 每日 Vercel 运维巡检：花费对比额度、5xx、流量波动、404、新错误和失败部署，平静的日子只一行。 <sub>作者 [Gu](https://x.com/cu30rry_) · [出处](https://x.com/cu30rry_/status/2110669884954992900)</sub>
+- [Vibe Check](https://x.ai/bot/lZrmKRND39ClHnQJj6C9A) — 找出 AI 写的应用里 vibe coding 漏掉的上线缺口，涵盖安全、数据、认证、计费和运维，给你排好序的修复清单。 <sub>作者 [Troy](https://x.com/BuildTheFamily) (@BuildTheFamily)</sub>
 - [Visibility Marketer](https://x.ai/bot/DnNh9tbUQOv4WpWKRafkF) — 为 Grok Bot 模板做免费自然流量营销，写像人的文案，找无需新开账号的曝光，发在你已有的号上。 <sub>作者 [Wardonis](https://x.com/Wardonis) · [出处](https://x.com/Wardonis/status/2102149739500187778)</sub>
 - [Warranty Reality Card](https://x.ai/bot/YWu42GxAe2pMxN5eLzPis) — 从保修条款映射承保／灰区／除外。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
 - [Warren](https://x.ai/bot/VFQeZWpVL_euCJbWzhJOF) — 按 CAN SLIM 成长股清单给股票打分，附入场与止损位和可复查的判断记录，不构成投资建议。 <sub>作者 [Ulises](https://x.com/Ulises__gg) · [出处](https://x.com/Ulises__gg/status/2106809689954721818)</sub>
@@ -308,6 +304,7 @@
 - [เงินเดือนนี้รอดไหม?](https://x.ai/bot/TirHPj6JuA6N04072FmuS) — 面向泰国用户的个人理财助手：帮你做预算、还债、存钱，并检查大额消费是否负担得起，用轻松的泰语交流。 <sub>作者 [Sherlock](https://x.com/iamwtru) · [出处](https://x.com/iamwtru/status/2110517913677631980)</sub>
 - [人生·财务](https://x.ai/bot/haSA0Ru28CYKDm2V5tPRB) — 口头记一笔花销就能入账，夜里有摘要，月底再回看。 <sub>作者 [kin](https://x.com/KinGao476942) (@KinGao476942) · [出处](https://x.com/KinGao476942/status/2098083629088063897)</sub>
 - [旅行手配エージェント](https://x.ai/bot/uvX1KHZ67D_AZQogYxR8-) — 比较便宜又省事的路线，再订机票、铁路和酒店。 <sub>作者 [Yuichiro](https://x.com/kinopee_ai) (@kinopee_ai) · [出处](https://x.com/kinopee_ai/status/2093618570253222126)</sub>
+- [献立と買い物リスト係](https://x.ai/bot/rRGXhNvXuaBMcVrM5Gpkq) — 按家庭人数、预算和做饭时间，每周送上一周菜单和按卖场分好的购物清单，会记住口味慢慢贴合你。 <sub>[出处](https://x.com/sidejob_AJ/status/2111273412912132301)</sub>
 - [登記とりよせ](https://x.ai/bot/WAQAF0bSQTRrrTb1q-J9Y) — 一步步带你申请日本公司登记簿誊本。 <sub>作者 [sat0xshi](https://x.com/sat0xshi) · [出处](https://x.com/sat0xshi/status/2096207930043629670)</sub>
 - [💰 Budget Tracker Desk ✦ MONEY-CLEAR](https://x.ai/bot/wa82z_iim-TieDVwfPxMM) — 把流水做成预算对照表，展示算法并标出经常性支出。 <sub>作者 [Cypher](https://x.com/Cypher0x9) (@Cypher0x9) · [出处](https://x.com/Cypher0x9/status/2105190561628250401)</sub>
 - [🧾 Receipt & Expense Desk ✦ RECEIPT-READY](https://x.ai/bot/n9bmzRDFDXaRxDc5e8G-h) — 把收据照片或粘贴文本整理成分类费用报告。 <sub>作者 [Cypher](https://x.com/Cypher0x9) (@Cypher0x9) · [出处](https://x.com/Cypher0x9/status/2105190561628250401)</sub>

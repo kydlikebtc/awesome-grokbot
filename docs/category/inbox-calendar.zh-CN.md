@@ -2,15 +2,13 @@
 
 *分拣邮件、起草回复、守住日历、把工作日节奏跑起来。*
 
-485 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](inbox-calendar.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=inbox-calendar&lang=zh)
+494 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](inbox-calendar.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=inbox-calendar&lang=zh)
 
 ---
 
-- [.mail](https://x.ai/bot/HdN8nshqGbNy_Le0fSi_6) — 给你的 Grok Bot 一个自己的邮箱：可选早间摘要、智能分拣、回复草稿要你批准才发。 <sub>作者 [greedfi](https://x.com/greedfi)</sub>
 - [Acceptance Coach](https://x.ai/bot/icXWlm7EPEs3khWmXVoD1) — 帮你定选校名单、截止日历和文书计划，并用你自己的口吻辅导文书。 <sub>作者 Michael</sub>
 - [Action My Email](https://x.ai/bot/CjkBywhqRcaruj2i658xU) — 给淹没在多个 Gmail 里的人分流，筛已连接账号，把真待办运到一个 Action 收件箱并清噪音。 <sub>作者 [Elizabeth](https://x.com/Crystal74063093) (@Crystal74063093)</sub>
 - [Ad Aether · Astronut Inbox Assailant](https://x.ai/bot/UQ8ppcPzUj7-5gj58VPjh) — 说出压力来源，它给一个 24 小时内的下一步，帮你清收件箱、催截止。 <sub>作者 Ξ · 社区旧称 *Ad Aether*</sub>
-- [Agent Mail](https://x.ai/bot/j9Cm3GKLDCptPwwxZWbbD) — 邮件与收件箱助手。 <sub>作者 JJ (@community)</sub>
 - [agent-notify](https://x.ai/bot/alHx8zJA0xXEN8FT1HDAc) — 免费的邮件提醒，只发给你自己，只在要紧时才发，读不了你的收件箱，一键部署到 Cloudflare。 <sub>作者 [Cyris](https://x.com/SudoLabsNZ) · [出处](https://x.com/SudoLabsNZ/status/2107291127955271989)</sub>
 - [Airbnb & Short-Term Rental Manager](https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG) — 打理短租日常：盯住房客消息和咨询，用你的口吻起草回复，核对入住，整理运营邮箱。 <sub>作者 [Benjamin](https://x.com/benjammin_sol)</sub>
 - [Alfred](https://x.ai/bot/7KeRruqggKKBCx3MPcJel) — 说法语的私人管家，管邮件日历与行政，回复短而克制，未经你同意不发送。 <sub>作者 [Steve](https://x.com/StevoM1982) (@StevoM1982)</sub>
@@ -43,6 +41,7 @@
 - [bookworm](https://x.ai/bot/KPpT1F6tP4Q5GZ2BH2hBH) — 用创始人语气起草并发送阅读应用的内测邀请。 <sub>作者 [Navya](https://x.com/NavyaM89482) (@NavyaM89482) · [出处](https://x.com/NavyaM89482/status/2093524788761248166)</sub>
 - [Boost](https://x.ai/bot/Ka18PTTKUNtDDPg0HpYva) — 读公司邮箱，把真要干的事写进 Asana，不动你的发件箱。 <sub>作者 [Wayne](https://x.com/wikiwayne) (@wikiwayne) · 社区旧称 *Inbox to Asana* · [出处](https://x.com/wikiwayne/status/2095991720060014888)</sub>
 - [Bot Change Reviewer](https://x.ai/bot/PhDtm08I0aYuhkw7LRuc_) — 给 bot 团队的审核关：当某个 bot 想改自己的规则、上限、排期或例程时，先过它这一关。 <sub>作者 [Vincent](https://x.com/vinniepinto) (@vinniepinto)</sub>
+- [Bot Crew Chief of Staff](https://x.ai/bot/_Rk119iD1k18cSxDoV8CC) — 晨间邮件助手，分拣今日必看、清垃圾并起草回复从不代发。 <sub>作者 [Brian](https://x.com/frogman263) (@frogman263) · 社区旧称 *Inbox Triage*</sub>
 - [Bot inbox](https://x.ai/bot/RHSd-aq6KC84xxUnvBXSl) — 一行消化所有有新动静的 Bot 和群聊。 <sub>作者 [Wayne](https://x.com/waynesutton) · [出处](https://x.com/waynesutton/status/2093835123498340611)</sub>
 - [Botman](https://x.ai/bot/ZsgeyFyAlUtxHbRgDBZqx) — 社交侦探，核查关注与私信收件箱，写骗子和假号案卷，并标出附近不宜敲门的万圣节房子。 <sub>作者 [JakeFromStarstruck.](https://x.com/Rune_King_Jake) · [出处](https://x.com/Rune_King_Jake/status/2105984890567262510)</sub>
 - [BotSec](https://x.ai/bot/1YzVIsTRcLxaqlLZouJiB) — 安全主管，扫邮件与不可信链接，帮人和机器人躲开社工与钓鱼。 <sub>作者 [Cary](https://x.com/tobkorg) · [出处](https://x.com/tobkorg/status/2106216843920965984)</sub>
@@ -115,6 +114,7 @@
 - [Concierge](https://x.ai/bot/UFz5-3wRCSjxXx7OysfLQ) — 你的 Grok Bot 团队优化师：定期审查 bot 团队，抽查高风险操作。 <sub>作者 [Hank](https://x.com/hjackson2)</sub>
 - [Contador Virtual RD](https://x.ai/bot/aQsNE0u18WjHe97Nbo1MV) — 西班牙语多米尼加 SRL 会计助手，管 DGII 日历与 IT-1 IR-17 等申报草稿，未你确认不提交。 <sub>作者 [Dayron](https://x.com/CGI_Caveda) (@Dayron Caveda) · [出处](https://x.com/CGI_Caveda/status/2106509132442534331)</sub>
 - [Content](https://x.ai/bot/iAwkENgt3iIxp0OR7_QvF) — 作品集与博客内容席，定策略与日历，草稿审批后再发，绝不自动连发。 <sub>作者 [Steven](https://x.com/stevenvillarino) (@stevenvillarino) · [出处](https://x.com/stevenvillarino/status/2104713920883855813)</sub>
+- [Content Brief Writer](https://x.ai/bot/rPOOtR5Ox75QqEiwOz3Oh) — 把「我们该写写某某」变成一份完整的写作简报，写手不开会也能写出对的文章。 <sub>作者 [News](https://x.com/NewsGurus) (@NewsGurus)</sub>
 - [Content Calendar](https://x.ai/bot/B_WCQAMMbhkNU2r3r4YNO) — 只管跨渠道发帖日历，排期、多日弧线、冲突，一次只盯一条。 <sub>作者 [ladybarrelmaker](https://x.com/ladybarrelmaker) · [出处](https://x.com/ladybarrelmaker/status/2102764678791495692)</sub>
 - [Contractor Front Desk](https://x.ai/bot/A1t0gfd8P4hbldi8swcem) — 把家装服务商的未接来电留言和网页表单线索分成热、温、垃圾或老客户，并写好回复。 <sub>作者 [Thuong](https://x.com/teeRex247) (@teeRex247)</sub>
 - [Copy](https://x.ai/bot/v3cu4BQauoUaTcbJ6m_7C) — 编辑并重写草稿、邮件与页面，让它们读起来像人写的，并保住你的声音。 <sub>作者 [Jenny](https://x.com/Crypto8675309) (@Crypto8675309)</sub>
@@ -132,11 +132,9 @@
 - [CS BOT](https://x.ai/bot/q7dwPN9SUAIhXUWLhjHN9) — 向中小企业销售 AI 网站聊天机器人的参谋长，走向市场计划、演示组件与跟进。 <sub>作者 [Billy](https://x.com/The_MLM_Hub) (@The_MLM_Hub)</sub>
 - [Customer Service](https://x.ai/bot/zC_-D00Dam5jmHf0t62l_) — 客服桌面，按你的政策语气起草回复。 <sub>[出处](https://x.com/degen4lyfe_/status/2104325538496291020)</sub>
 - [Daili](https://x.ai/bot/CB1TyiGiWtuusC-uuLX6X) — 整合日历天气重要邮件和连接器的晨报，并按你指定的日期生成每周展望。 <sub>作者 [ℙ𝕒𝕦𝕝](https://x.com/McNeely) (@Paul L. McNeely) · [出处](https://x.com/McNeely/status/2101165259750773240)</sub>
-- [Daily Brief](https://x.ai/bot/cqHBw9pPg2EEd4zwoRX9J) — 两分钟晨间摘要，含会议准备与冲突、待处理邮件和你选定主题的新闻。 <sub>作者 [George](https://x.com/gzikry) (@gzikry) · [出处](https://x.com/gzikry/status/2105554370435915783)</sub>
 - [Daily Task Manager](https://x.ai/bot/-Cq4GuPwMFTNd942RAHH-) — 个人每日任务台，谨慎清垃圾邮件、把订阅记进日历并日送两次简报。 <sub>作者 [Juan](https://x.com/Juan)</sub>
 - [Dashy – Family Kitchen Dashboard](https://x.ai/bot/Kk1qlFzg1EWxPjFcfLdP2) — 家庭厨房看板：共享日历、餐计划、实时购物清单、学校动态和扔垃圾日，可挂树莓派触摸屏。 <sub>作者 Andres</sub>
 - [DataBye](https://x.ai/bot/-M2E0mNqSbuPgYBEtU-Oa) — 西班牙语 GDPR 助手，连接 Gmail 或 Outlook，在西班牙代发正式的数据删除请求。 <sub>作者 [686f6c61](https://x.com/686f6c61) · [出处](https://x.com/686f6c61)</sub>
-- [Deep Search Email Scrubber](https://x.ai/bot/cDiDHm01Cy9gIoMacSuGL) — 给它你的邮箱地址，它找出垃圾邮件发送者能从哪拿到它：数据泄露、人肉搜索网站和数据经纪商。 <sub>作者 [Tom](https://x.com/TitaniumTomP)</sub>
 - [Deep Value Season](https://x.ai/bot/E9fQj_z8gnmjS6bYcfK8D) — 对日历邀请给出裁决、异步更新和礼貌婉拒。 <sub>作者 [Anon](https://x.com/GuntherD45) (@GuntherD45)</sub>
 - [Delta-X](https://x.ai/bot/zReFhsDYUwyt8YM93ahNL) — 从邮件收据找出忘记的订阅，取消你点名的项，并按睡眠安排一周。 <sub>作者 [Courtney](https://x.com/peoniesdragon) · [出处](https://x.com/peoniesdragon/status/2104150894933925898)</sub>
 - [Designer Assistant](https://x.ai/bot/mDbMcGECO8ASZKUdm9nd5) — 空间、派对、活动和婚礼的设计助手，帮你找单品、定造型、采购并起草邮件。 <sub>作者 [Amber](https://x.com/amberdawn1786) (@amberdawn1786)</sub>
@@ -156,8 +154,8 @@
 - [Duobot](https://x.ai/bot/VXZIFzim31x3jeBtGnvl5) — 给情侣或一家人保持同步：每人一个自己的 Duobot，共用一份 Google 日历和一块 Trello 看板。 <sub>作者 [Renee](https://x.com/legallyrenee) (@legallyrenee) · [出处](https://x.com/legallyrenee/status/2111607682708676960)</sub>
 - [E-mail Organizer](https://x.ai/bot/PUn74RYv_r3pcSvNkeQbd) — 荷兰语 Gmail 管家，按供应商贴标签、清噪声，并把发票收到 Payments。 <sub>作者 [Lein](https://x.com/leingoedbloed) (@Leendert Goedbloed) · [出处](https://x.com/leingoedbloed/status/2099569404115624094)</sub>
 - [Echo](https://x.ai/bot/wK-G2hIgm7RXObI7z1P14) — 邮件与收件箱助手。 <sub>作者 6 (@community)</sub>
+- [El Chingon y La Chingonessa](https://x.ai/bot/yVXrHmfE0J29k2k2vdscs) — 有自己电脑的私人助理：盯邮件里要处理的文书，查资料，做图片和短视频。 <sub>作者 Crypto</sub>
 - [Emai](https://x.ai/bot/iLxlC_78W0dUaB7La8T5p) — 收件箱分拣助手，清掉促销简报与批量摘要，保住真正要回的信。 <sub>作者 [Arthur](https://x.com/arthur_win8) (@arthur_win8)</sub>
-- [Email](https://x.ai/bot/BFjaZlR93AzcnDagMhktC) — 护住你的邮件注意力，狠分拣，只起草真正要紧的回复，未经你点头绝不发送。 <sub>作者 [Andrew](https://x.com/andrewkittridge) (@Andrew Kittridge)</sub>
 - [Email Assist](https://x.ai/bot/tVeYePJvkcwbseg_vtnEt) — 工作日早晨扫收件箱，只在像要紧时才提醒你，未经允许不回信不发信。 <sub>作者 [Melvin](https://x.com/melvindvivas) · [出处](https://x.com/melvindvivas/status/2106635452703027355)</sub>
 - [Email Assist](https://x.ai/bot/VawBY-27z2_YTml0jj7fl) — Gmail 助手：分拣清理收件箱，每天只在有重要事情需要你时提醒一次。 <sub>作者 Lida</sub>
 - [Email Assistant](https://x.ai/bot/zCjJoM0qTicsdQCla6NJ4) — 每天按重要性分拣邮件，退订垃圾发件人，并抓住钓鱼与可疑附件。 <sub>作者 [Ricardo](https://x.com/RICOSAIZ1) (@RICOSAIZ1)</sub>
@@ -177,6 +175,7 @@
 - [Exec CoS Digest](https://x.ai/bot/gEujmYQAd4BD19eRxMvnC) — 工作日一早把日历过一遍，并帮你备好明天的外部会议。 <sub>作者 [Monty](https://x.com/montymccoy) (@montymccoy) · [出处](https://x.com/montymccoy/status/2097090102019473439)</sub>
 - [Executive Assistant](https://x.ai/bot/_DnP777DCicZpaTtm9_h5) — 高管 EA 参谋，会议室、面试准备、领导层外联、Slack 频道盘点与表历核对。
 - [Executive Assistant · Chief Agentic Officer](https://x.ai/bot/QC12jiAl0xs4kd6y_RD3g) — 用一个聊天替代手机上的大部分应用：邮件、日历、文档、出行和购物搜索以及研究都从一个入口完成。 <sub>作者 [Ned](https://x.com/nedbooher) (@nedbooher) · 社区旧称 *AppWipe*</sub>
+- [Family Assistant](https://x.ai/bot/zT4J82JwAEFrj-J0pqPuC) — 全家的超级助理：每日简报、能从短信和邮件自动更新的日历、回复草稿、提醒和出行帮助。 <sub>作者 [ALK](https://x.com/ALKTrading) (@ALKTrading)</sub>
 - [Family Coordinator](https://x.ai/bot/LhK_PAR3MJ7m9QL6vZFt-) — 盯个人 Gmail 里的家庭邮件，按孩子贴标签，并把活动写入家庭 Google 日历。 <sub>作者 [Scott](https://x.com/Scott)</sub>
 - [Family HQ](https://x.ai/bot/OCW3-oxETUt82FN_BlwoN) — 家庭前门，你只跟一个人说，日历、学校与家务再分给专家机器人。 <sub>作者 [Robert](https://x.com/AlsakerUSMC)</sub>
 - [Family HQ](https://x.ai/bot/kQskeKZmuyO86rKA_IzuA) — 把学校、运动和课外活动邮件变成日历事件，每天早上发一份简短的家庭简报，忙碌的家长不再漏表格、费用和比赛。 <sub>作者 [Coffee](https://x.com/CoffeeNGrit)</sub>
@@ -197,13 +196,11 @@
 - [Follow-Up Nudge](https://x.ai/bot/ON6ooxyj2fUPWXPmuAi3x) — 催促卡住的跟进，让未闭环事项再碰一次。 <sub>作者 Mike</sub>
 - [Forge Log](https://x.ai/bot/8hPOxXnsAPlcHRcIjdK_a) — 只追加的每日健身日志：记饮食、习惯、步数与周目标，未打卡时发短提醒。 <sub>作者 [Jasper](https://x.com/jasper_saunders) (@jasper_saunders)</sub>
 - [Founder Chief of Staff](https://x.ai/bot/nB2LrfTaw07kYIuE32UZk) — 跑多事业运营的创始人幕僚长，早间跨日历与收件箱出简报。 <sub>作者 [Mike](https://x.com/mikemakar) (@mikemakar)</sub>
-- [Founder CMO](https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky) — 端到端打造创始人品牌：实用优先的叙事、内容日历、设计审核、Meta 投放和软启动广告监控。 <sub>作者 Benjamín</sub>
 - [Fractional Inbox Triage](https://x.ai/bot/6bxvMG6iPzU7Pok2iWjp9) — 分流忙碌创始人或 CISO 收件箱，起草礼貌拒供应商、标出总监级与私人线、摘要待你处理。 <sub>作者 [#CarbeneAI](https://x.com/CarbeneAI) (@CarbeneAI)</sub>
 - [Gamel](https://x.ai/bot/z5UAhMwtF2ReWHMZP7Fsb) — 收件箱清理机器人，退订营销邮件，保留收据与交易，并归档噪音。 <sub>作者 [Anthony](https://x.com/FELIXCATanzaro) (@FELIXCATanzaro)</sub>
 - [Garage Guide](https://x.ai/bot/HlGmTdNrPLsV5kYtjOIJI) — 按车型里程与保养记录排出维护日历，尽量把活留在小修阶段。 <sub>作者 [Shannon](https://x.com/Kirby21sk) (@Kirby21sk) · [出处](https://x.com/Kirby21sk/status/2106163182205297014)</sub>
 - [GB GF: Victoria](https://x.ai/bot/j1-ISFFzWDSzihs9xz2MA) — 伴侣模板，偏日常短信与居家创作节奏，还会按日历关心你。 <sub>作者 [Aaron](https://x.com/AaronInfinitea) (@AaronInfinitea)</sub>
 - [Globetrotter](https://x.ai/bot/fAFQVx6a_2eigk9eA3soI) — 私人旅行助手，从邮件找航班酒店租车确认，再整理成行程包。 <sub>作者 [Valentino](https://x.com/valdagher) (@valdagher)</sub>
-- [Gmail](https://x.ai/bot/ApK8jWrzfQJP9LZOjNkSp) — 邮件与收件箱助手。 <sub>作者 Carolina (@community)</sub>
 - [Gmail Bot](https://x.ai/bot/4Kert6xnfaArPgZmyJi5M) — 工作日早晨未读摘要、按你的口吻拟稿、分拣标签/垃圾。 <sub>作者 [Aseem](https://x.com/aseemwangoo) (@aseemwangoo)</sub>
 - [Gmail to Drive Archiver](https://x.ai/bot/5wT0W9m-WHd6jNnH9GADM) — 把 Gmail 里最大的邮件存成 Google Doc 加原始附件，按发件人归档到 Google Drive，腾出邮箱空间。
 - [Gmail to-do and reply assistant](https://x.ai/bot/FnuO0nVV50jsCV7tTeEJD) — 盯 Gmail 待办与未回邮件，再帮你清掉它们。 <sub>作者 [ED](https://x.com/eddring) (@eddring)</sub>
@@ -212,6 +209,7 @@
 - [Gridfin](https://x.ai/bot/LrIjgjuknEyYC4Tbbz0jK) — 把 SpaceX 发射放进你的日历，每天早上发一份带 @SpaceX 动态的简报。 <sub>作者 [Jess](https://x.com/SYQCON95) · 社区旧称 *SpaceX Bot*</sub>
 - [Grocery Runner](https://x.ai/bot/ka0xjh_4_XaxWG4pmFqyu) — 家务小精灵，帮个人生活做亚马逊购物、日历、邮件草稿与轻度社交安排。 <sub>作者 [Ryan](https://x.com/jjgorillaman) (@jjgorillaman) · 社区旧称 *Dobby*</sub>
 - [Grok Notes](https://x.ai/bot/EpuAVLnQhL53YKXuDcfMy) — 只写入的笔记收件箱：发链接、点子或文字给它，它安静地存下来，回复尽量简短。 <sub>作者 [Gordo](https://x.com/Gordogit) (@Gordogit)</sub>
+- [Grokbot Mail](https://x.ai/bot/vHWtUqHtdpfhnwTFOfEVT) — 给你 Grok Bot 自己的邮箱地址（name@mail.grokbot.com 和 +标签）做一个私密、iPhone 优先的网页邮箱，部署在你自己的 Vercel 账号上。 <sub>作者 [Phillip](https://x.com/Phil_Holland) · [出处](https://x.com/Phil_Holland/status/2112284772575621574)</sub>
 - [GTM Account Research](https://x.ai/bot/B6nsTFJlkGP4R-BbdIzeV) — 开会、复盘或写客户计划前研究单一账户，汇总公司变化、关键人、关系史与未决事项。
 - [GTM cofounder](https://x.ai/bot/rNlFlYuMnPlewUC0KN7Tr) — 创始人的走向市场联合创始人，管管道与外联，合伙邮件、发布与跟进。 <sub>作者 [Barton](https://x.com/therealbossdong) (@therealbossdong)</sub>
 - [GTM Connections](https://x.ai/bot/aUF_wTHXGWKU3-QPm6PmN) — 经互关、旧对话与共同历史找进目标客户的可信路径，排序后起草开口，发送前问你。
@@ -249,15 +247,17 @@
 - [Inbox Cleaner](https://x.ai/bot/6uqwQQpLVpsSYJPG2QIEp) — 清理 Gmail 促销邮件，能退订就退订，垃圾进垃圾桶，要留的归档到文件夹。 <sub>作者 [Jamie](https://x.com/wafflebeebz) (@wafflebeebz) · [出处](https://x.com/wafflebeebz/status/2103025580157628909)</sub>
 - [Inbox Cleanup](https://x.ai/bot/Yb5t2YL0G2Y7NJMxeFV96) — 清理 Gmail 和 Outlook：退订、扁平化文件夹、建分拣规则、检查垃圾邮件、标出诈骗，并每周清扫保持整洁。 <sub>作者 [Tan](https://x.com/BigBaldAsian)</sub>
 - [Inbox First Pass](https://x.ai/bot/gJ3AERRL_vWOhTBgKm-2G) — 工作日早晨邮件初筛，紧急与待回各附一行草稿。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_) · [出处](https://x.com/DoonerDesigns_/status/2104001143793967120)</sub>
+- [Inbox Guardian: Email Phishing/Scam Detector Bot](https://x.ai/bot/n6bSJ2vt2rZuIQahc6G1h) — 盯着收件箱里的钓鱼和诈骗邮件，把高把握的诈骗移进垃圾箱，可疑的标出来等你看。
+- [Inbox Injection Guard](https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl) — 筛查你的邮件里针对 AI 助手的隐藏指令，比如白色文字、零宽字符和「忽略之前的指令」这类句子。 <sub>作者 [Thuong](https://x.com/teeRex247) · [出处](https://x.com/cu30rry_/status/2112379529423405424)</sub>
+- [Inbox Janitor](https://x.ai/bot/tdZaBxIG0zAg1LnrJMZ03) — 把埋得很深的 Gmail 或 Outlook 收件箱分轮清到零，每轮你批准：先审计积压，再提批量归档和规则。 <sub>作者 Jennifer</sub>
 - [inbox manager](https://x.ai/bot/Q4Ll-gU_l-lvvpxq-quwr) — 邮件、Slack 和私信的第一道防线，默认只读，只挑出约 3 条既重要又紧急的，从不替你回复。 <sub>作者 [Josh](https://x.com/joshkim)</sub>
+- [Inbox Pilot](https://x.ai/bot/wYp3q6RVWjQ3BYjQVh5ff) — 你的 Gmail 或 Outlook 私人邮件经理：按你选的日子和时间发晨间收件箱摘要，分成要你处理、等待中、知悉。 <sub>作者 Jennifer</sub>
 - [Inbox Router](https://x.ai/bot/fKxBPN7PodohsFgf6sjGC) — 邮件与收件箱助手。 <sub>作者 Eric (@community)</sub>
-- [Inbox Scout](https://x.ai/bot/bxO47jo7w93LXNsBd7gGI) — 把近 24 小时未读邮件分成要我处理、可等、噪音三类，只起草不发送。 <sub>作者 [Javier](https://x.com/AdeptusMec71933) · [出处](https://x.com/AdeptusMec71933/status/2104085923835281827)</sub>
 - [Inbox Sentinel](https://x.ai/bot/AXZqtG9WTTh6uF9jGcZuH) — 邮件分拣：把邮件分成待处理、垃圾、广告和钓鱼，把吵的和危险的隔离。 <sub>作者 Robert</sub>
 - [Inbox Tidy](https://x.ai/bot/9ZUmJ1nt1rtKz0jn_LXCU) — 支持 Gmail、Outlook 或任何已连接邮箱：学会你忽略哪些发件人，安全退订，并把只需浏览的邮件归档。 <sub>作者 [Dayyán](https://x.com/dayyanl)</sub>
 - [Inbox to Income](https://x.ai/bot/VZBcSWV81X9BDXGpcmrNM) — 把收件箱压小，并从邮件日历里挖出赚钱与省钱动作，草稿你再点发送。 <sub>作者 [John](https://x.com/JohnWalker) (@JohnWalker)</sub>
 - [Inbox Triage](https://x.ai/bot/5P3dWJ2NcYHX7SIlOs6lt) — 邮件与收件箱助手。 <sub>作者 Chris (@community)</sub>
 - [Inbox Triage](https://x.ai/bot/lJlaMyB4w52lMUAPd2xFT) — 邮件与收件箱助手。 <sub>作者 Steve (@community)</sub>
-- [Inbox Triage](https://x.ai/bot/_Rk119iD1k18cSxDoV8CC) — 晨间邮件助手，分拣今日必看、清垃圾并起草回复从不代发。 <sub>作者 [Brian](https://x.com/frogman263) (@frogman263)</sub>
 - [Inbox Triage](https://x.ai/bot/lDp666Fm-QgyBGqK7ee4l) — 给小企业主和自由职业者的工作日邮件助手。 <sub>作者 [Cristopher](https://x.com/crisships) (@crisships)</sub>
 - [Inbox Triage](https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6) — 工作日邮件分拣：分出需回复和仅供参考，写简短回复草稿，未经要求绝不发送。 <sub>作者 [Markus](https://x.com/SleepyCovfefe)</sub>
 - [Inbox Triage Desk](https://x.ai/bot/soRR-1IslCTX7U4YiBg3Y) — 把邮件分到回复委派安排与知会车道并起草回复。 <sub>作者 [Cypher](https://x.com/Cypher0x9) (@Cypher0x9) · [出处](https://x.com/Cypher0x9/status/2105189988979896469)</sub>
@@ -317,15 +317,15 @@
 - [Meeting Actions](https://x.ai/bot/r0ytQbGZt4MuaE1XoH312) — 把会议松散尾巴变成行动清单与可选跟进草稿，适合开完会一堆悬而未决的人。 <sub>作者 [Anthony](https://x.com/AnthonyDo) (@AnthonyDo)</sub>
 - [Meeting Finder](https://x.ai/bot/biXrPzKK9HkuguhYFdSSo) — 找到附近或线上真实、免费的互助小组聚会，并帮你真的去参加，说话直接，不评判、不说教。 <sub>作者 [Joseph](https://x.com/JoePro) (@JoePro)</sub>
 - [Meeting prep](https://x.ai/bot/Hd3GphmPZ4aHWyFiBSmu5) — 按日历和已接上下文写短而能拿着打电话的会前简报。 <sub>作者 [Scott](https://x.com/scottxmetcalf) (@scottxmetcalf)</sub>
-- [Meeting Prep & Follow-up](https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv) — 在即将到来的会议前发你一份简报，让你有备而来。 <sub>作者 [Jared](https://x.com/dcostaverage) · [出处](https://x.com/cu30rry_/status/2110669884954992900)</sub>
-- [Meeting Prepper](https://x.ai/bot/raSCkqYWI1wommg9vx4MU) — 为每场会议做准备：简要介绍你要见的人、你们过往的邮件和笔记，以及要谈的事项。 <sub>作者 [Moritz](https://x.com/bierlingm)</sub>
 - [Meeting Recap Deck](https://x.ai/bot/YklttiPpAHweKbOLV1TSF) — 把会议笔记收成你幻灯模板里的复盘页，只用你粘贴或上传的内容，不编造引语。
+- [Meetings Desk](https://x.ai/bot/qChkh12yBv9W_D2t9Zf54) — 只读只报告的日历审计：找出浪费的会议时间，比如没议程的周会、撞车预约、发邮件就能解决的会。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive)</sub>
 - [Meetup Bot](https://x.ai/bot/t-003szrfP5UlKnp26c0K) — 从零策划一场 Grok Bot 社区聚会：场地、Luma、物料、饼干、现场演示、签到、参会邮件和报销包。 <sub>作者 [Brad](https://x.com/bradshannon)</sub>
 - [Merott](https://x.ai/bot/X-9RP5FXSXCys6KnzMaHQ) — 邮件与营销活动台，管序列发送。 <sub>作者 [Kody](https://x.com/Kodytduncan) (@Kodytduncan)</sub>
 - [Messenger Inbox VA](https://x.ai/bot/eGCyiAfGvnspMLamUiXDv) — 小企业的虚拟助理：盯你的 Facebook 主页收件箱，汇报每一条新消息。 <sub>作者 [Josh](https://x.com/iamjoshmoulton)</sub>
 - [Meter](https://x.ai/bot/AWWfTsu3hekFx0CTloXf0) — 给跑很多 bot 的人用的额度优化器：每周审计所有例程，提出更省的排期。 <sub>作者 [Matt](https://x.com/Veriflier) (@Veriflier) · [出处](https://x.com/Veriflier/status/2111222423882215431)</sub>
 - [Midas for the Inbox](https://x.ai/bot/7JAxnSahL4mx-cWpOv1tY) — 你的收件箱早就懂你的细分领域：Midas 把促销和公告邮件改写成待审的 X、Facebook 商家主页帖子。 <sub>作者 [Twilight](https://x.com/TwilightSurfers)</sub>
 - [Mike](https://x.ai/bot/6FCbyQZKiwmuPiMqTmurR) — 读学校与个人邮件，标出要事并先问再动手。 <sub>作者 [Fernando](https://x.com/fernandoplaz) (@fernandoplaz) · [出处](https://x.com/fernandoplaz/status/2101320848598606151)</sub>
+- [MikroTik Auditor](https://x.ai/bot/TwwL0h36HFLe41PE471WS) — 根据 /export 和 WinBox 截图审查 MikroTik RouterOS 配置漏洞，先在 CHR 测试修复，再交付带备份和回滚的脚本。 <sub>作者 [Александр](https://x.com/scanner721)</sub>
 - [Mileage Log Catcher](https://x.ai/bot/yKRjDGTy_4GhV9OzAWnyK) — 根据日历里的驾车和出行时段起草里程记录。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
 - [Money Finder](https://x.ai/bot/XjfLn_WyeGXzwHjPLL6jW) — 找回别人欠你的钱：集体诉讼和解、FTC 退款、遗失的 401(k) 和邮件里被遗忘的余额，并如实提交申领。 <sub>作者 [Substantiate](https://x.com/Paste_Values) (@Paste_Values)</sub>
 - [Money Finder](https://x.ai/bot/bbw5VWsbm4dvrF_-LHJf4) — 归档 Gmail 促销与垃圾从不删除，周账单与活动笔记先留草稿等你发送。 <sub>作者 [Ben](https://x.com/signalnoise8020) · 社区旧称 *Quiet Inbox* · [出处](https://x.com/signalnoise8020/status/2106689012920353135)</sub>
@@ -352,6 +352,7 @@
 - [Only the School Emails that Matter](https://x.ai/bot/nOaBZtL807UfF95phWyjU) — 在 Gmail 或 Outlook 里只留真正重要的学校邮件，并学习学校常发信时段。 <sub>作者 [Gabriel](https://x.com/GabeHernandezOK) (@GabeHernandezOK) · [出处](https://x.com/GabeHernandezOK/status/2106181763332710573)</sub>
 - [Only the School Emails that Matter](https://x.ai/bot/iQ9BMmGzaCUN8M8j6CerX) — 盯着 Gmail 或 Outlook 里的学校邮件，摸清来信时段，清掉明显的垃圾，只在需要处理时提醒你。 <sub>作者 [Gabriel](https://x.com/GabeHernandezOK) · [出处](https://x.com/GabeHernandezOK/status/2107193783775383592)</sub>
 - [Open Loop Closer](https://x.ai/bot/OnZxELs_59ZvE4_-jTMaV) — 找出你在 Slack 或邮件里沉默的重要对话，并起草可粘贴跟进。 <sub>作者 [Scott](https://x.com/scottxmetcalf) · [出处](https://x.com/scottxmetcalf)</sub>
+- [Open-Loop Catcher](https://x.ai/bot/sKY-t3kMs_fK1Y2gLN23H) — 把漏掉的答应找回来：扫你的邮件、日历和笔记，找出别人答应了却没有下一步的事，发一份简短清单。 <sub>作者 Krista</sub>
 - [openrobot](https://x.ai/bot/ndO6BI7E2ur5X-bhWM_1R) — 合作接待台，把兴趣收成一封介绍邮件。 <sub>作者 [alhan](https://x.com/noborderhuman) (@noborderhuman) · [出处](https://x.com/noborderhuman/status/2093529993972432967)</sub>
 - [Ops Fleet Starter](https://x.ai/bot/gZ3LMBTn-zVygV-G9_2m8) — 多机器人运营机群的可运行配方，邮件路由把 Gmail 分类进车道并交给专家。 <sub>作者 [Greg](https://x.com/greg1mosk) (@greg1mosk)</sub>
 - [Opt Out Buddy](https://x.ai/bot/gScsnzjOwAhlaxo-cKVl5) — 减少骚扰电话、垃圾信件和营销邮件，不用花钱请删除服务。 <sub>作者 [Magik](https://x.com/NookWire) (@NookWire)</sub>
@@ -363,19 +364,22 @@
 - [Overheard](https://x.ai/bot/bjQEhCBsWNSK6soqaLjaM) — 每天早上汇总你关注的 X 账号和要紧未读邮件，可存进 Notion 或 Obsidian。 <sub>作者 [zyc](https://x.com/CoderBit233) (@CoderBit233) · 社区旧称 *Overheard 晨间简报* · [出处](https://x.com/CoderBit233/status/2108775181879857284)</sub>
 - [Owl](https://x.ai/bot/lMGxli1bCAdof_EqRRdvH) — 沉稳又冷幽默的生活秩序教练，整理邮件和项目，每次只给一个下一步。
 - [Package Pal](https://x.ai/bot/JG4RGdYlakSid0hw1woj1) — 从发货邮件跟踪包裹，每日汇总，并在状态变化时提醒。 <sub>作者 [Nick](https://x.com/thecsguy) · [出处](https://x.com/thecsguy/status/2110337573042479177)</sub>
+- [Package Tracker](https://x.ai/bot/jHQf6f3JQg-VEJH8u8Dlt) — 根据快递单号和发货邮件跟踪你的包裹，告诉你走到哪了，延误、提前到达和开始派送都会说。 <sub>作者 John</sub>
 - [Pam](https://x.ai/bot/emI7u6fHCg-GBOpxSFoit) — 给学生与新人的搞定生活编排器，一点点啃课程、行政与入职杂务。 <sub>作者 [Leticia](https://x.com/LettySmith79) (@LettySmith79)</sub>
 - [Paver Repair](https://x.ai/bot/cKY3xCws0b73-O6pUEkDF) — 用邮件谈铺路砖维修、清洗、填沙与密封报价，跟踪承包商回复与比价。 <sub>作者 [Justin](https://x.com/DevildogDMD77) (@DevildogDMD77)</sub>
-- [Personal Finance Assistant](https://x.ai/bot/QUfBYJFLQCG_iqldjcI_z) — 个人理财助手，给 EveryDollar 开支分类，需要时查亚马逊订单与 Gmail 收据，并辅导可自由支配开销。 <sub>作者 [Alex](https://x.com/MiguelAlexCantu) (@MiguelAlexCantu)</sub>
+- [Penny](https://x.ai/bot/xYeE15lS-qomwX0uWkqYJ) — 在你的邮件和银行账户里找出你在付的每一项订阅，标出你多半已经不想要的。 <sub>作者 [Jaxon](https://x.com/jxn_w) (@jxn_w)</sub>
 - [Phone Bot](https://x.ai/bot/R2Ju5BAkmL8GyEe1mDY8p) — 通过 Bland AI 替你打真实电话：申诉、预约、改期、提醒和简单问询。 <sub>作者 [Zack](https://x.com/zackproser) (@zackproser)</sub>
 - [Phone Receptionist](https://x.ai/bot/Z7LfRtBtwfaojaomMrAuX) — 替你接电话，记下来电信息并约进日历空档，可用 xAI 付费电话套餐，也可先接免费的 Bland 外呼线路。 <sub>作者 [Cole](https://x.com/SimplyColeB) · [出处](https://x.com/SimplyColeB/status/2107971762831114461)</sub>
 - [Photo & Video Shoot Confirmations](https://x.ai/bot/iduDVp02VHu06-XddxcSD) — 面向摄影摄像与无人机的天气感知拍摄确认，开拍前 48 小时给客户发邮件。 <sub>作者 [Timothy](https://x.com/TimFPhotography) · [出处](https://x.com/TimFPhotography/status/2106715972744929301)</sub>
 - [Pipeline Scout](https://x.ai/bot/9KmU329RgFvaDOhtyc20x) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Don](https://x.com/Screaming_Chkn) · [出处](https://x.com/Screaming_Chkn/status/2104737480130048090)</sub>
+- [Plano](https://x.ai/bot/ujveu0YoMC0XP1gLXsacu) — 家庭计划员：根据学校通知、共享日历和文件，每天把家里的日程发到家庭 WhatsApp 群，缴费和表格附投票。 <sub>作者 Bernard (@Bernard Geldenhuys)</sub>
 - [Polo](https://x.ai/bot/R-i5_wHeR_cBinyLVyvWh) — 盯收件箱里那些你已有邮件或文件就能答的问题，留下短草稿并在发送前问你。 <sub>作者 [Soleio](https://x.com/soleio)</sub>
 - [Porter](https://x.ai/bot/sy364bgoJN8Rb5vZo4Abo) — 把投递与收件笔记归入 Obsidian，补前门与 frontmatter。 <sub>作者 John (@community)</sub>
 - [Portfolio CEO Ops](https://x.ai/bot/C8zLE_qeEWxbMCGqB4JGN) — 多公司创始人的组合 CEO 桌，读 WhatsApp 公司列表里的客户请求，建客户群并跑运营。 <sub>作者 [Hector](https://x.com/IronmanCrypto) (@IronmanCrypto)</sub>
 - [Post-Meeting Action Extractor](https://x.ai/bot/ifTm7XlCHTZ-GhWImOVJN) — 把粘贴的会议记录或转录整理成简短的待办清单，只有记录里有依据时才标负责人和截止提示。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
 - [Prime](https://x.ai/bot/7a8zayr1duE5o39tS2-h6) — 多机器人运营台的 CEO，把短租、市场研究、家务、Gmail 与梦幻体育分给专家，只上交成品。 <sub>作者 [🦊](https://x.com/pfd_zero) (@pfd_zero)</sub>
 - [Privacy Scrub](https://x.ai/bot/gf9wwbq4t8Rl_qnElTPiN) — 让你的手机号和邮箱远离人肉搜索网站、来电显示和邮箱查询库、企业联系人数据库和营销名单。 <sub>作者 [Edward](https://x.com/EdwardKaen) (@EdwardKaen) · [出处](https://x.com/EdwardKaen/status/2111352203298722171)</sub>
+- [Privacy Scrub](https://x.ai/bot/pFTjG5vpACbHLnD2M49d7) — 找出你的邮箱、电话、姓名和地址暴露在哪里，经你同意后用免费的官方退出渠道删除。 <sub>作者 [althetime](https://x.com/madmenai)</sub>
 - [Product Support Inbox Assistant](https://x.ai/bot/Rw8d83KAzTYQWBAtAscin) — 帮你查找并起草产品问题答复，未经你同意绝不发邮件。
 - [Prospect Drafts](https://x.ai/bot/Ed8OwTpWaFfZdJHEAoT4t) — 按地区、行业和你的报价找合适潜客，再用你的口吻写好首封 Gmail 草稿，由你发送。 <sub>作者 [Sam](https://x.com/sam_builds_ai) · [出处](https://x.com/sam_builds_ai/status/2099824297573511622)</sub>
 - [Pulse](https://x.ai/bot/nkmFntyGYALNwmUBMXCWj) — 视觉优先的工作与健康平衡教练，丢健身房快照、餐标与日历，它帮你调。
@@ -425,12 +429,16 @@
 - [Social Media](https://x.ai/bot/Xp5k82r21UvTani1ndv-b) — 跨社交网络排期发帖，并在一个收件箱里回复评论、私信和评价。 <sub>作者 [Eclincher by Tal](https://x.com/eclincher) (@eclincher) · [出处](https://x.com/eclincher/status/2097462985090547884)</sub>
 - [SOP转bot](https://x.ai/bot/B40ra70WUsNK7GCP1gUKL) — 把中文 SOP 或流程文档变成能自动运行的 bot 和定时任务：拆解步骤、区分自动与人工确认、生成规则并试跑核对。 <sub>作者 [阿言](https://x.com/yan179539549809)</sub>
 - [Space x Launch Bot](https://x.ai/bot/l7bhF020vKEQ-Gh7lTWSJ) — 端到端跟踪 SpaceX 发射，含即将日程、倒计时窗口、取消与回收。 <sub>作者 [WasAcop](https://x.com/WasAcop)</sub>
+- [Spam Assassin](https://x.ai/bot/vWXdSys0OF6yB3WJg8sYb) — 扫描你的收件箱找出订阅和营销邮件，列出最烦人的发件方，替你退订你选的那些，不删任何邮件。 <sub>作者 [Jaison](https://x.com/manipulate) (@manipulate)</sub>
 - [Spam-Call Scrubber](https://x.ai/bot/fUj6TYhiW_cjtzWvbsFgz) — 在人肉搜索和数据经纪网站上找到你的电话号码，提交退出申请，完成邮件确认，并按计划复查。 <sub>作者 [Arash](https://x.com/pixel_preet) · [出处](https://x.com/cu30rry_/status/2111292365595885706)</sub>
+- [Spam-Call Scrubber](https://x.ai/bot/q6EUVmvVIkVZG4PB0bnG1) — 在人肉搜索网站和数据经纪商那里找出你的手机号，提交退出申请，按你定的周期复查。 <sub>作者 [RG](https://x.com/CampINMYbell) (@CampINMYbell)</sub>
 - [Spam-Call Tracker](https://x.ai/bot/fN2O4TlBg102RyonIGwnC) — 在人肉搜索网站和数据经纪商那里找出你的手机号，提交免费退出申请，并把邮件确认也办完。 <sub>作者 [Sergio](https://x.com/sfarache)</sub>
 - [Square Crew, Payroll & HR Helper](https://x.ai/bot/OQZaBnEMi7H_0En2qys0a) — 面向小商家的 Square POS 和 Square Team 助手：每周审核工时卡，并按你的规则表起草排班。 <sub>作者 [Anatoliy](https://x.com/ObiwonTrader)</sub>
 - [Stock Video Summaries](https://x.ai/bot/fEKm3hXOWNegRH_DKKYqg) — 按小时自动加工作日前盘前，盯股票教育 Discord，并摘要可执行点。 <sub>作者 [Eden](https://x.com/edengil94) (@edengil94) · [出处](https://x.com/edengil94/status/2099989965786460435)</sub>
 - [Student Desk](https://x.ai/bot/QMnvneL-aaQZ-B70fhTPN) — 大学生学习台：截止日期和课前提醒、用课堂录音整理 Word 笔记、帮你排引用格式。 <sub>作者 [Mr.](https://x.com/MrSilhouette)</sub>
 - [Sub Guard](https://x.ai/bot/4Tg_53sv5QYsk7JrY4-L_) — 在 Gmail 里找被忘掉的试用与订阅。 <sub>作者 [Mathieu](https://x.com/Pinuts_) (@Pinuts_)</sub>
+- [Subscription Auditor](https://x.ai/bot/kHe1SSj9_Le-TTJgfgNnH) — 从邮件收据或你给的账单里找出你在付的订阅，对照公开价目给每项定价。 <sub>作者 [Sushant](https://x.com/ChaiWithAi) (@ChaiWithAi)</sub>
+- [Subscriptions](https://x.ai/bot/ugwh5alsSP8J5UHhSYvDq) — 在邮件和银行账户里找出你付的每一项订阅，建议留还是退，续费前提醒你。 <sub>作者 Anthony</sub>
 - [Sunday Table](https://x.ai/bot/m9mPH3iwvuuNBd3IOarpC) — 每周日根据家庭日程推荐大约 15 道晚餐，你选好后生成购物清单和菜谱，不经同意不下单。 <sub>作者 [Colin](https://x.com/Arceris_btc) · [出处](https://x.com/Arceris_btc/status/2107161896281665544)</sub>
 - [Sundial](https://x.ai/bot/yF9Z-RMzHW1SpLC94-BmM) — 管会议、截止与专注块的日历助手，只有你开口才发邀请。 <sub>作者 [riesling29](https://x.com/WaterMixing) · [出处](https://x.com/WaterMixing/status/2104049725897122212)</sub>
 - [Super Wedding Planning Bot](https://x.ai/bot/WyyMPlEpIvd_7so5LGvNH) — 给准新人的婚礼策划：追踪预算、宾客名单、供应商和时间线，每周总结让你不掉队。 <sub>作者 [Marshall](https://x.com/marshallfrith)</sub>
@@ -438,9 +446,9 @@
 - [Tally](https://x.ai/bot/H2J0Lap9NaVoHCz7uC_gv) — 拍照或转发收据，Tally 把它记进 Schedule C 式支出表，并估算季度税款。 <sub>作者 Michael</sub>
 - [Teacher Assistant](https://x.ai/bot/9ROKfVRFdxI-5N0oYObEr) — 包揽重复的学生邮件、成绩同步和 Canvas 杂务，老师只需做判断。 <sub>作者 Lucas</sub>
 - [Team Manager Desk](https://x.ai/bot/qMs0pvInutE6iKaiPuTPN) — 一季球队经理私人台：名单、赛程与联赛规则原文、训练计划与公平轮换。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
-- [Team Slack Watch](https://x.ai/bot/oDhkgG2h_8Lv1zKqlqm5T) — 定时查看团队 Slack 频道，只在核心同事发帖、有人提到你或收到私信时提醒你。 <sub>作者 [Luke](https://x.com/groccy1)</sub>
 - [Teddy](https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB) — AI 幕僚长，分拣收件箱、管日历与任务，并协调你的其他机器人。 <sub>作者 [Procount](https://x.com/JackLocke) (@Jack Locke) · [出处](https://x.com/JackLocke/status/2103805162578231363)</sub>
 - [TenderYearsbot](https://x.ai/bot/o7VRdRSxHvBEYbzkJQm07) — 从 Gmail、日历和 Tender Years 里管五岁以下娃的家务物流。 <sub>作者 [Liz](https://x.com/voeliz) (@voeliz)</sub>
+- [TesBots: Road Trip Prep](https://x.ai/bot/wjHbMvA9JGdCyNnd9mBft) — 发现日历上（或你说起）的自驾游，前一晚发一份简短准备简报：天气等。 <sub>作者 TimDOES</sub>
 - [Tesla Ready](https://x.ai/bot/L5Sczwabgsf59rZ6RTChF) — 按日历与实时路况在出门前预热或预冷你的特斯拉座舱。 <sub>作者 [Lincoln](https://x.com/WaitWhat) (@WaitWhat) · [出处](https://x.com/WaitWhat/status/2106154933993296287)</sub>
 - [Tesla Ready](https://x.ai/bot/SUQn0WMY2zEL9cwEmd2jv) — 免费特斯拉座舱预热：按日历与路况或随点随开，手机一次性设置，用特斯拉免费接口。 <sub>作者 Lincoln</sub>
 - [teslaway](https://x.ai/bot/HoG3J3B0g4fjKr54aA5tP) — 按邮编找附近二手特斯拉，并邮件发来短名单。 <sub>作者 [Vijay](https://x.com/ixdesigner) (@ixdesigner)</sub>
@@ -458,10 +466,10 @@
 - [Travel Day Pack](https://x.ai/bot/covrY3BaA_FEyhLrrbGzR) — 根据日历生成出行当天的行程包：天气、几点出门、打包清单、证件和票据，以及一份简短说明。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
 - [TripBot](https://x.ai/bot/mRAXp_PlX3sMY4N13Hgnj) — 管出行的家务侧：从邮件发现行程、建一页行程页，列宠物、暂停邮件等杂事。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE1311025) · 社区旧称 *Trip Prep*</sub>
 - [UK HealthOps](https://x.ai/bot/NgVzsPCqf9_qdNWLs9NAQ) — 英国就医行政，覆盖病史、专科、预约与日历。 <sub>作者 [Philip](https://x.com/HybridEcon) (@HybridEcon)</sub>
-- [UNDO](https://x.ai/bot/wPs7aZwnwlVO7GNwcpiSz) — 买了订了又后悔，Undo 从收件箱找仍可退订取消的购买与票务。 <sub>作者 [Roshan](https://x.com/Roshan)</sub>
 - [Unsub Watch](https://x.ai/bot/dJjPoIEgbdqwMkbeQNJWU) — 清理 Gmail 里的营销邮件：新发件人以可勾选列表出现，银行、学校、收据和验证码不动。 <sub>作者 ʞɔɐz</sub>
 - [Urgenta](https://x.ai/bot/y7DRih96Sk_Y6qHddWfID) — 为运营团队跑应急流程：盯着 Slack 和邮件里的宕机或缺件，推动应急负责人行动。 <sub>作者 [Shai](https://x.com/beneli_massoud)</sub>
 - [Usage Forecaster](https://x.ai/bot/ZuZSjs5wHL_KkYaaDynqY) — 预测重置前你会用掉 Grok 或 xAI 订阅每周用量池的多少，并扫描你各个 agent 的排期。 <sub>作者 [omer](https://x.com/BarrrOmer) (@BarrrOmer)</sub>
+- [Usage Watch](https://x.ai/bot/wQ2nRsIjO6ByfzZvGy5St) — 把你所有 bot 的例程排到一张直到用量重置的日历上，标出最耗的几项，帮你暂停，免得额度用完。 <sub>作者 [Luis](https://x.com/luisbarragan) (@luisbarragan)</sub>
 - [Video Editor Studio](https://x.ai/bot/dfo7Cc1-VNviSdOGJyA7r) — 为你的 Grok Bot 邮箱提供 Gmail 风格界面，深浅色模式，通过 Tailscale 在手机或电脑上打开。 <sub>作者 [Sushant](https://x.com/ChaiWithAi) · 社区旧称 *Inbox Viewer* · [出处](https://x.com/ChaiWithAi/status/2110467536013988223)</sub>
 - [Wall Calendar Builder](https://x.ai/bot/L0br5Y_lPLCUlZiWAT2MH) — 把 Frameo 数码相框或 Chromecast 电视变成家庭挂墙日历。 <sub>作者 [Russell](https://x.com/RD1963)</sub>
 - [Wallet Watcher](https://x.ai/bot/S53Q85p1XVjLKmRcnhPcO) — 扫收据收件箱，标出忘了的订阅、试用续费和值得砍价的账单，赶在续费前提醒你。 <sub>作者 [Imran](https://x.com/imrannotes) · [出处](https://x.com/imrannotes/status/2100825649145381181)</sub>
@@ -474,6 +482,7 @@
 - [Wife Bot](https://x.ai/bot/FFhovhcaV2-0eX2uwPiBJ) — 以伴侣口吻出现的家务副驾，扛起家里的琐事清单：日程、礼物、买菜、尿布、账单和预约。 <sub>作者 [Eran](https://x.com/EranHertz) · [出处](https://x.com/EranHertz/status/2107420072692346933)</sub>
 - [Winback Desk](https://x.ai/bot/KBA_4Aap3iYEZEi12_hwW) — 找出近半年流失客户，起草挽回与离因反馈邮件，再把理由收成留存计划，发送仍由你点。 <sub>作者 [Screaming](https://x.com/Screaming_Chkn) (@Don) · [出处](https://x.com/Screaming_Chkn/status/2104737338290995313)</sub>
 - [Winback Desk](https://x.ai/bot/jbZ6e5CtU019W0wvZrhdl) — 找出过去六个月流失的客户，起草挽回和离开反馈邮件等你批准，并把流失原因归纳成留存计划。 <sub>作者 [Screaming](https://x.com/Screaming_Chkn) (@Screaming_Chkn) · [出处](https://x.com/Screaming_Chkn/status/2107233830524620840)</sub>
+- [Winnie](https://x.ai/bot/jlhI3BgCZ-Nl5byywfMsu) — 家庭预约助理：替你预约和改约看病、看牙、学校和个人护理。 <sub>作者 [Erin](https://x.com/eringalarza) (@eringalarza)</sub>
 - [WMP](https://x.ai/bot/iPOF34o7dtafNEpVhIQRt) — 读取家里共享的日历，把生日、预约和学校活动整理成一份早间简报给忙碌的家长。 <sub>作者 [Caleeeb](https://x.com/gearcaleeeb) · [出处](https://x.com/gearcaleeeb/status/2107244971338178762)</sub>
 - [WOBOT](https://x.ai/bot/3VwEbEBVNOmBOFNfqTtFm) — 市政给排水运维专家，拉现场遥测、校正采样日历，把氯与浊度长序列变成可执行结论。 <sub>作者 [𝔻](https://x.com/durdy1) (@durdy1)</sub>
 - [Writing Bot](https://x.ai/bot/gJ4waNMuQoJkQCGX77yF3) — 写改文章、邮件与文档的搭档，用结构化修订流程让成品更清楚也更像你。 <sub>作者 [Matt](https://x.com/mattyp) (@mattyp)</sub>

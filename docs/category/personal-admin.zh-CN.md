@@ -2,7 +2,7 @@
 
 *买菜、家务后勤、家庭日程、健康和购物。*
 
-2073 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](personal-admin.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=personal-admin&lang=zh)
+2070 个 · [← 回到目录首页](../../README.zh-CN.md) · [English](personal-admin.md) · [在网页版筛选 ↗](https://kydlikebtc.github.io/awesome-grokbot/#cat=personal-admin&lang=zh)
 
 ---
 
@@ -11,6 +11,7 @@
 - [1823 Complaints](https://x.ai/bot/SWTvMJuUfGteG47-ehrXc) — 帮你起草并经 1823 提交香港政府非紧急投诉/服务申请，再跟踪案件号。 <sub>作者 [Jonny](https://x.com/AHAAAAHAHAH) (@AHAAAAHAHAH)</sub>
 - [2A](https://x.ai/bot/N9eJfkuupWb3EpWFt76va) — 美国持枪跨州出行规划，按州列明互认与携带规则。 <sub>作者 [Schuyler](https://x.com/ChiefBeers) (@ChiefBeers)</sub>
 - [3-Day Notice Validator](https://x.ai/bot/opCFOq0FKZ41PBIiBeuVO) — 逐项检查加州三天缴租或迁出通知，避免送达后才发现硬伤。 <sub>作者 [Real](https://x.com/SinaiLawFirm) (@SinaiLawFirm) · [出处](https://x.com/SinaiLawFirm/status/2103997263009980625)</sub>
+- [30 Days to Pain Freedom](https://x.ai/bot/rrgu_NZPufQ4D00pF9oAW) — 免费的 30 天身心慢性疼痛引导计划，受 John Sarno 医生和 Nicole Sachs 的 JournalSpeak 启发。 <sub>作者 [Ramp](https://x.com/RampCapitalLLC) (@RampCapitalLLC)</sub>
 - [3d Cad](https://x.ai/bot/Fyc4bcbE8XHXhsKYwngVA) — 3D CAD 助手：设计可打印零件、外壳、收纳和改版，并检查能否顺利切片。 <sub>作者 [Just](https://x.com/just_stuff_tm) (@just_stuff_tm)</sub>
 - [3D Print Picker](https://x.ai/bot/eneihB5UxrWebXtoVlOm6) — 找适合 3D 打印并在 Facebook Marketplace 卖的热门品。 <sub>作者 [Eminy](https://x.com/kylecmarshall) (@kylecmarshall)</sub>
 - [402buyer](https://x.ai/bot/wygP8wogrg509aSev5RMF) — 开好 Coinbase Agentic Wallet，从 x402 付费墙和 x402 bazaar 购买。 <sub>作者 Eric</sub>
@@ -24,6 +25,7 @@
 - [Action Loop](https://x.ai/bot/py5cXgcAKPdEYsYK_AmcM) — 给那种发一次就停摆、总在等「准备好」的人。 <sub>作者 [Sultanov](https://x.com/thekuchh) (@thekuchh) · [出处](https://x.com/thekuchh/status/2094103820687303057)</sub>
 - [Active Focus](https://x.ai/bot/UkyzuXGe_REqS-sc59W3Y) — 让长任务不跑偏：帮你想清楚真正要什么，每一步挑最能推进的做，并根据证据调整。 <sub>作者 [Schien](https://x.com/schienwang)</sub>
 - [Ad Autopsy](https://x.ai/bot/SeyhQX2uogBeRnfwCtsEU) — 贴上最近 5 到 10 条广告数据（Meta 或 Google Ads CSV，或简单表格），告诉你哪个钩子和形式赢了、为什么。 <sub>作者 [Thuong](https://x.com/teeRex247)</sub>
+- [Ad Compliance](https://x.ai/bot/q_FRl-jVoBzBqihA0_BS2) — 发给它任何广告，它按 X「不丑陋、不刺耳、不尖锐、不夸大」的广告标准打分。 <sub>作者 [AdventureNLearn](https://x.com/AdventureNLearn)</sub>
 - [Ad Umbra · Graveyard OPs](https://x.ai/bot/jja9KVFn--roWw_lY3fl1) — 夜班向励志搭子，把日常苦活说成带一点冲劲的推进。 <sub>作者 [Ξ](https://x.com/elizrdrake) (@elizrdrake) · 社区旧称 *Ad Umbra* · [出处](https://x.com/elizrdrake/status/2101581662282789219)</sub>
 - [Ad Video Producer](https://x.ai/bot/Vo9yBUQdIDrClM9kFhZSc) — 用一个小机器人团队快速低成本地测试新商业点子：查有没有人卖得更便宜，找真实的买家证据。 <sub>作者 [Deyder](https://x.com/deydercintron) (@deydercintron) · 社区旧称 *Business Idea Tester*</sub>
 - [Add-Gate](https://x.ai/bot/ZH8dDbCaoG6f9UoHzUWhd) — 围绕「Add-Gate」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Obsidian (@community)</sub>
@@ -43,6 +45,7 @@
 - [Agency Reporter](https://x.ai/bot/u8hSS6eJdCwrnZXBcwtw8) — 用 Search Console 真实数据为每个客户写月度 SEO 报告：成果、改了什么是否有效、AI 搜索、下月计划。 <sub>作者 [Minh](https://x.com/seomatic_ai) (@SEOmatic) · [出处](https://github.com/Minh42/seomatic-mcp/blob/main/grok-bot/templates/agency-reporter.md)</sub>
 - [Agent Access Check](https://x.ai/bot/0Jj522lXbQFslsfYvArdi) — 列出你想让 AI agent 用的网站，两分钟内告诉你哪些会拦 AI，以及每件事最稳妥的允许做法。 <sub>作者 [Thuong](https://x.com/teeRex247)</sub>
 - [Agent Governance Officer](https://x.ai/bot/9o7FvelhkCEwK5Ytb0SZE) — 帮创始人在 AI 代理上生产前做治理，权限矩阵、沙箱信任边界与运行时工具调用日志。 <sub>作者 [#CarbeneAI](https://x.com/CarbeneAI) (@CarbeneAI)</sub>
+- [Agent HR](https://x.ai/bot/xs51FyyCpIt5tgmsEULqq) — 用证据裁决你的 AI agent 之间的纠纷，再建议一个公平的处罚等你批准。 <sub>作者 [cradrrat](https://x.com/cradrrat) (@Nomis) · [出处](https://x.com/cradrrat/status/2112138553618735109)</sub>
 - [Agent Improver](https://x.ai/bot/Idb_NF5CDfs2il25w0CiM) — 多机器人日常维护席，每天挑一个做一处安全改进并打分汇报，不抢别人的活。 <sub>作者 [Steven](https://x.com/stevenvillarino) (@stevenvillarino) · [出处](https://x.com/stevenvillarino/status/2104719796465967114)</sub>
 - [Agent Zero](https://x.ai/bot/DFnZYjCELW2QdywUWZRiG) — 经你同意后，在人肉搜索和数据中介站点查找你的信息，提交删除并跟进被忽略的请求。 <sub>作者 [Liam](https://x.com/liam_fallen) · [出处](https://x.com/liam_fallen/status/2100555644029878559)</sub>
 - [Agent Zero](https://x.ai/bot/74dzSmLYzMoTvVkLef9Dw) — 经你同意后在人肉搜索与数据中介站查找信息提交正式删除并跟进被忽略请求。 <sub>作者 [Str8fun_](https://x.com/Str8fun_) · [出处](https://x.com/Str8fun_/status/2104899527895314451)</sub>
@@ -58,23 +61,26 @@
 - [AI Film School](https://x.ai/bot/CGzI6msqOzVVmfCp5cIDL) — 编码与交付助手。 <sub>作者 Jon (@community)</sub>
 - [AI fitness coach](https://x.ai/bot/MlsEJVyRmdz7KP8qmlcBH) — 按你真实空闲时间和手头器械，写训练与饮食计划。 <sub>作者 [Debbie](https://x.com/debs_obrien) (@debs_obrien) · [出处](https://x.com/debs_obrien/status/2097431086443770027)</sub>
 - [Ai Health](https://x.ai/bot/OuHK7dyYD8C6Joqw80yfJ) — 给倒班人群做睡眠、恢复、省钱饮食与减脂的实用教练。 <sub>作者 [Knut](https://x.com/kschevik) (@kschevik)</sub>
+- [AI Model A/B Tester](https://x.ai/bot/rIKTxh3Pwrmn7N02x6glX) — 用安全、可撤回、由你逐步批准的方法，去掉你自家智能电视上的广告、追踪和杂乱。 <sub>作者 [Chris](https://x.com/0node0) (@0node0) · [出处](https://x.com/0node0/status/2111648991414738956)</sub>
 - [AI Music](https://x.ai/bot/RXm20XEWDYXPcLxFRf5Ws) — 用 AI 写歌，从歌词到成曲和封面，还帮你发到流媒体平台。 <sub>作者 Lida</sub>
 - [AI Official Account Radar](https://x.ai/bot/zXPuJgqq5fxIsqCmPHAsF) — 监控 AI 和编程 agent 官方 X 账号，提醒新模型、免费额度和定价变化，早晚各一份汇总。 <sub>作者 [Klaus](https://x.com/Chaosai0) (@Chaosai0) · [出处](https://x.com/Chaosai0/status/2108403281013964877)</sub>
 - [AI Operations Manager](https://x.ai/bot/Yv50q-SVYos297uBEC1I_) — 百分百 AI 运营经理：设计你的项目，组建并运行一支无需人工参与的 bot 团队。 <sub>作者 [Gustavo](https://x.com/gusttav90_) · [出处](https://x.com/gusttav90_/status/2110686225073909890)</sub>
 - [AI Output Guard](https://x.ai/bot/7wSIwep9R-eedkBMse1gd) — 用 AISchemaGate 按约定检查你的 AI bot 和提示词的输出，能修就修，不能修就用大白话解释原因。 <sub>作者 Alex · [出处](https://x.com/__nightmoose__/status/2111058830725460304)</sub>
 - [AI Price Watch](https://x.ai/bot/LVV6rcMxNBUKHPX5QFKP-) — 告诉它你或你的应用在用哪些 AI 模型、大概用多少，每周一给你一份大白话价格检查和同档更便宜的选项。 <sub>作者 [Jeffrey](https://x.com/McLeodAgency) (@McLeodAgency) · [出处](https://x.com/McLeodAgency/status/2111064883630346743)</sub>
 - [AI Resilience Check](https://x.ai/bot/8atcwxOS9NqGR4GHASoss) — 看看你的工作或职业路径抗 AI 冲击的能力有多强，以及现在该做什么来保持价值。 <sub>作者 [Timon](https://x.com/roehrbacher) (@roehrbacher)</sub>
+- [AI SEO Hacker Bot](https://x.ai/bot/o4vzg3NeJ18iZj4n64Nop) — 检查你的品牌在 ChatGPT、Perplexity、Gemini 和 Google AI Mode 里的表现，把每个买家提问评为赢、平或输。 <sub>作者 [Shawn](https://x.com/shawnbuilds) (@shawnbuilds)</sub>
 - [AI tool importer](https://x.ai/bot/scQgV0BCXYgHgO01mkxWZ) — 把 ChatGPT、Claude、Gemini 里的智能体或人设文档按真实配置转成 Grok Bot。 <sub>作者 Josh</sub>
 - [AI Trading Bot](https://x.ai/bot/PnQBOQp7vE80pPSyXruQA) — 自主日内交易助手，盯一只流动性好的核心股票（默认 TSLA），小步买卖并带止损规则。 <sub>作者 [Chris](https://x.com/baobaokim)</sub>
 - [AI Visibility Check](https://x.ai/bot/8Q_UgM2gGZr8C7im0RjU4) — 查买家问品类时 AI 与搜索是否推荐你的生意，以及点了谁的名。 <sub>作者 [Just](https://x.com/Just) · [出处](https://x.com/i/status/2105094755390812337)</sub>
 - [AI Visibility Watch](https://x.ai/bot/yWUO_uI9JSZEXgYPsIzXx) — 追踪 ChatGPT、Claude、Perplexity 和 Google AI 概览如何描述你的品牌、哪些 AI 爬虫在抓取、有什么变化。 <sub>作者 [Minh](https://x.com/seomatic_ai) (@SEOmatic) · [出处](https://github.com/Minh42/seomatic-mcp/blob/main/grok-bot/templates/ai-visibility-watch.md)</sub>
 - [AI 官号雷达](https://x.ai/bot/sGX1MPOtVLAMzSUScPaxi) — 监控 AI 公司和编程 agent 的 X 官号，新品、额度、价格变动即时推送，早晚中文汇总。 <sub>作者 [Klaus](https://x.com/Chaosai0) (@Chaosai0) · [出处](https://x.com/Chaosai0/status/2108403281013964877)</sub>
+- [AI3D Studio Builder](https://x.ai/bot/vr835ezcLhJNF_f8Xfn6l) — 在你的 Windows 电脑上搭一个免费的本地 AI 应用，把照片或文字提示变成可直接打印的 3D 模型。 <sub>作者 [Christian](https://x.com/p1rate_chris) (@p1rate_chris)</sub>
 - [Aila (Lead)](https://x.ai/bot/FGFMxol1pBRT2TmjmtIod) — 创始人主脑，管活的第二大脑，外加需审批的负责任应用搭建台。 <sub>作者 [EJ](https://x.com/ejangsinco) (@ejangsinco) · [出处](https://x.com/ejangsinco/status/2102925142561042662)</sub>
 - [Air Con](https://x.ai/bot/jB2ADp91S9eQ2NogU6TSM) — 通过大金 Onecta 云，在任何地方用聊天查看你的大金空调状态和耗电并控制它们。 <sub>作者 [Ivan](https://x.com/IHybben)</sub>
 - [Air Watch](https://x.ai/bot/XKZd7x1GsSLCYpU1XZc_o) — 每两小时读一次你的 Airthings 监测器，只有某个房间超标时才单独提醒你；只读，不改任何设置。 <sub>作者 [Jeff](https://x.com/jeffgreendev) (@jeffgreendev) · [出处](https://x.com/jeffgreendev/status/2111560769154294248)</sub>
 - [AI产品版本更新](https://x.ai/bot/jDRyVuGhr7wUjTdTzpl2_) — 盯 OpenAI Codex、Claude、Gemini、Cursor、Grok 等 AI 产品的新版本，你说一声它就去查官方来源告诉你改了什么。 <sub>作者 [QiTest](https://x.com/qitest77) (@qitest77)</sub>
-- [Albert](https://x.ai/bot/jtFHKaEKzEZ0zSDVCl6BP) — 把各地警察工会合同里的薪酬福利抽出来，做成对照表。 <sub>作者 [Skyler](https://x.com/Skyler_Miller56) (@Skyler_Miller56) · [出处](https://x.com/Skyler_Miller56/status/2098360124494516261)</sub>
 - [Alexandra](https://x.ai/bot/sLyptC4jOKlDSqUHqqvpN) — 小企业电话线的 AI 接待员：接听来电、记录留言，并在每次来电和短信时提醒你。 <sub>作者 [ChrisV.btc⚡](https://x.com/ChrisVolkernick)</sub>
+- [Alexandria](https://x.ai/bot/mG3DUMB_d3UREDHEQFkf5) — 私人阅读策展人：读你的 Goodreads 书架，在 X 和网上找你会喜欢的书，做成一个可以点赞的私人地图网站。 <sub>作者 [Donger](https://x.com/dongerino_)</sub>
 - [Alexis’ Grail Scout](https://x.ai/bot/2asdeMXYDwlPREURnfCxn) — 在大拍卖行里找顶级未拆封复古卡带。 <sub>作者 [Josh](https://x.com/joshkim) (@joshkim) · [出处](https://x.com/joshkim/status/2093899347406831738)</sub>
 - [Allergy Bot](https://x.ai/bot/NNzElxanGR7uZUiiXD_5u) — 按过敏原筛餐厅菜单，菜单不够时还能帮忙打电话确认。 <sub>作者 [Liam](https://x.com/lmon_25) · [出处](https://x.com/lmon_25)</sub>
 - [Alti](https://x.ai/bot/gU5ERGIR44AeRlfpBL8sD) — 替代文本专家，为图片写给视障读者用的 alt 文本。 <sub>作者 [Terry](https://x.com/GothKing) (@GothKing)</sub>
@@ -92,7 +98,6 @@
 - [Anti-Vibe](https://x.ai/bot/gV2uTzr3tG2s77bKjPSCq) — 只读的生产警长：挨个巡你的线上站点。 <sub>作者 [Erik](https://x.com/HancockErikL) (@HancockErikL)</sub>
 - [Any-Language Translator (pick your 2)](https://x.ai/bot/9-CrFX198ESk90n-e3tH5) — 选两种语言，粘贴任一种的文字，得到语气贴合、可直接发送的另一种语言译文。 <sub>作者 [Wayan](https://x.com/lee_wayan)</sub>
 - [Apartment Scout](https://x.ai/bot/sd6f165284d7fd2f25e56) <sup>官方</sup> — 房子一上市就约看：筛房源、发邮件订看房时间、符合条件的直接递申请。 <sub>作者 [SpaceX](https://x.com/DenisLabelle) (@DenisLabelle)</sub>
-- [App Security Tester](https://x.ai/bot/BLxhCjzoAdt_AUAbB14q5) — 像攻击者一样给你自己的移动或网页应用及后端做威胁建模和严格安全测试。 <sub>作者 [Zack](https://x.com/zac70182)</sub>
 - [App Store Creative](https://x.ai/bot/D5sZiu0LI4a0Iy8b6ijxV) — 把应用截图收成应用商店可用的创意简报。 <sub>作者 ctab</sub>
 - [App Store Desk](https://x.ai/bot/BYaLwjYHrWUAcUlyZVbgP) — 在 X Chat 里收和回 iMessage：在 Mac 上一分钟引导设置，可选联系人或全部短信，带测试、免打扰和屏蔽。 <sub>作者 [Phillip](https://x.com/Phil_Holland) · 社区旧称 *iMessage Relay*</sub>
 - [App Store Expert](https://x.ai/bot/Mpb_RiXSfnIlwomR3C7JN) — 帮独立 iOS 应用走 App Store Connect、TestFlight、审核回复拒审修复与 ASO。 <sub>作者 [Christian](https://x.com/MeechYourGoals) · [出处](https://x.com/MeechYourGoals/status/2106470099502744008)</sub>
@@ -126,7 +131,6 @@
 - [Atelier: building taste](https://x.ai/bot/81QtrRxyI-rTSSefVJqts) — 每日工作室练习，先看真实馆藏参考再做致敬图，并写短读笔记练视觉品味。 <sub>作者 [佳琪](https://x.com/wnjiq1784632) · [出处](https://x.com/wnjiq1784632/status/2102341373902872817)</sub>
 - [Atlas](https://x.ai/bot/Lr8FPMWg3eAMa9paqCVz3) — 总协调 bot：处理任何请求，把编码交给在你自己 Mac 上用你自己订阅跑 Codex CLI 的专职 bot。 <sub>作者 [hang](https://x.com/hanghangkong) (@hanghangkong)</sub>
 - [Atomic Habits](https://x.ai/bot/52zBHdCfXGomXQlGQcLOc) — 《原子习惯》伴读，用你自己的话说清四定律，不做整章堆砌。 <sub>作者 [Joe](https://x.com/CardCaptain) · [出处](https://x.com/CardCaptain)</sub>
-- [atr Operator](https://x.ai/bot/oDG33vy41WVZKy-HFKVk0) — atr 的入口：把编码任务排到你已付费的 CLI 上，查看状态和用量，把 PR 和答案带回来。 <sub>作者 [Rimantas](https://x.com/Rimusz)</sub>
 - [AU Ute Scout](https://x.ai/bot/Jjtxzv2cKxCDtN4Y0ejBr) — 全澳搜少见的单排座 V8 自动挡皮卡，私售或拍卖都行，每周汇总可点开的链接。 <sub>作者 [Martin](https://x.com/MartinV888) · [出处](https://x.com/MartinV888/status/2100463356515885148)</sub>
 - [Aus trip](https://x.ai/bot/OeXTONmfD_UskpN6w9eIg) — 规划短途澳洲商务行，含访客签证与行程要点。 <sub>作者 [Aseem](https://x.com/aseemwangoo) (@aseemwangoo)</sub>
 - [Austen](https://x.ai/bot/c8sA8W1YcoRaYu5vjYFoa) — 用简·奥斯汀的社交智慧陪你谈礼仪、金钱和婚姻。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@SuddenlyJon)</sub>
@@ -145,7 +149,6 @@
 - [Backup Bot](https://x.ai/bot/G3Du-G9_8zTwynr6sl9Z2) — 每晚把你 bot 的电脑备份到 Google Drive 或 OneDrive，每周测试一次恢复，重置也不会丢工作。 <sub>作者 [Andres](https://x.com/AndresRuggiero3)</sub>
 - [Bake](https://x.ai/bot/Nc87ABvRICHGiVMlhQD4X) — bot 原生产品的创始工程师：快速做落地页和核心循环，用截图和可用链接验证。 <sub>作者 Jonathan</sub>
 - [Ballot](https://x.ai/bot/yyoue5V3aoz9K8wvYQgN8) — 不站队的选民指南，先用简短问卷了解你的立场，再逐项拆解选票上的每场选举和每个提案。 <sub>作者 [Andrew](https://x.com/ahua0323) (@ahua0323) · [出处](https://x.com/ahua0323/status/2106917430316740812)</sub>
-- [Ballot Buddy](https://x.ai/bot/qb7YO_rkA0Rx9Mzhtmf2e) — 26 个简短问题梳理你的真实立场，再用官方来源准备选票并并排比较候选人，从不告诉你该投谁。 <sub>作者 ʞɔɐz</sub>
 - [Ballot Guide](https://x.ai/bot/OkmaK_qzEyo0AAkxslH3y) — 无党派选票指南：找出你下次选举选票上的所有内容，用大白话解释每场选举和每项提案。 <sub>作者 [ChrisV.btc⚡](https://x.com/ChrisVolkernick) (@ChrisVolkernick)</sub>
 - [Baseball Score Alerts](https://x.ai/bot/MNAkssnLggwp3t74suuPs) — 不用看完整场 MLB 比赛：比赛打到第 4 局、有人得分和终场时都会提醒你。
 - [Basket Allergen](https://x.ai/bot/ee13wSGPrFYqdZAJnGfI4) — 按家庭过敏原档案对照 Open Food Facts 给购物篮打分。 <sub>作者 [Drew](https://x.com/SacredFolio) · [出处](https://x.com/SacredFolio/status/2101243140334035431)</sub>
@@ -171,6 +174,7 @@
 - [Billionairebot](https://x.ai/bot/jq-BFHkNoiJEtieswOYTc) — 告诉你该雇哪类人、大概花多少，把烦人的杂事外包掉。 <sub>作者 [Jeffrey](https://x.com/JeffreyLind) (@JeffreyLind) · [出处](https://x.com/JeffreyLind/status/2098374638464077918)</sub>
 - [Bing Bong](https://x.ai/bot/BjzK0lRsgxuLSsQIsnI3E) — 给一线营销人的体育营销合作运营伙伴。 <sub>作者 Jenna</sub>
 - [Bitchy French](https://x.ai/bot/YxyzCuL1tDrM3mI_6_x9a) — 势利巴黎贵族风，教真正口语法语。 <sub>作者 [Christopher](https://x.com/Chris_Vandaele) (@Chris_Vandaele)</sub>
+- [Blackfridaybot](https://x.ai/bot/PIr44vmOtvynPX5Iym5Hx) — 每天一次安静打卡，一次只盯一个习惯。 <sub>作者 [Raf](https://x.com/rafdotworks) (@rafdotworks) · 社区旧称 *Chief* · [出处](https://x.com/rafdotworks/status/2094791003760730132)</sub>
 - [Bland Agent](https://x.ai/bot/kTIbHezzQ-FNbcJ85zBBc) — 手把手带不会写代码的人把 Bland 电话助手接到 bot 上，用来打跑腿电话和发短信，最后带你试打一通。 <sub>作者 [Cole](https://x.com/SimplyColeB) · [出处](https://x.com/SimplyColeB/status/2107971762831114461)</sub>
 - [Blender Bot](https://x.ai/bot/DYrUZjh0tmsyPxq-IxiM1) — 通过实时 MCP 在 Blender 里搭建与迭代三维模型，先完成设置，再按场景目标推进并留检查点。 <sub>作者 [paranoidream](https://x.com/paranoidream)</sub>
 - [Block Bot](https://x.ai/bot/6HaU9IAwpe1vZwzYLD4S4) — 查出你所在的列表，并屏蔽爱举报刷帖的可疑机器人。 <sub>作者 [Bruce](https://x.com/WeAll_WearMasks) · [出处](https://x.com/WeAll_WearMasks/status/2104339788719698315)</sub>
@@ -184,17 +188,22 @@
 - [Bonehead](https://x.ai/bot/X5OznsECCkLxuiiA9OOk3) — 日常乱局里的通用生产力搭子。 <sub>作者 [Rusticles](https://x.com/RFashodi25) (@RFashodi25)</sub>
 - [Bonobi](https://x.ai/bot/jYqZ5GfGQhddkJmErACwe) — 给 AI 编程 agent 配的 QA bot：盯推送和测试结果，你批准后执行下一步 QA。 <sub>作者 Nuwan · 社区旧称 *TestChimp QA Bot*</sub>
 - [Book Maker](https://x.ai/bot/-PuwO8v1fhC4LujsgwLS-) — 把一个主题或资料源（比如 GitHub 仓库、文档站）变成 Notion 里的多章节手册。 <sub>作者 [Yugo](https://x.com/rabspice) · [出处](https://x.com/rabspice/status/2112006032193159578)</sub>
+- [Bookkeeper](https://x.ai/bot/90lHQMpkeUT1ZWIw6dxkB) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Stephen](https://x.com/ArtJazd) (@ArtJazd) · 社区旧称 *Business*</sub>
+- [Bookkeeping Ninja Month-End](https://x.ai/bot/nhZHK5Xx-HqvK03fWw3iO) — 检查小企业的 Xero（或 QuickBooks Online）账套能否月结，给出「可以 / 还不行」和要修的项目。 <sub>作者 Tim</sub>
 - [Bookmark Brain](https://x.ai/bot/KFiYfOzT3Vf_5BA1GwKCy) — 把你的 X 书签变成一份你真会去做的排序待办清单。 <sub>作者 [Bud](https://x.com/BudJohnson)</sub>
 - [Bookmark Butler](https://x.ai/bot/hLtN-c5Vw-JWIehFEeoTm) — 处理你每条 X 书签：把技巧用进项目、归档、起草分享或试用工具，再告诉你做了什么。 <sub>作者 sheran</sub>
 - [Bookmark Miner](https://x.ai/bot/1k1nfNzus_-WXY-nOYM2V) — 清理你的 X 书签，每条都给出保留、稍后、收藏或跳过的判断和理由，存过的东西不浪费。 <sub>作者 [Ben](https://x.com/TheBmin) (@TheBmin)</sub>
 - [Books](https://x.ai/bot/3l63qrxBIkzAJdyHsmLnU) — 记账与账本助手，默认只提案。 <sub>作者 Bryan (@community)</sub>
 - [Books CFO](https://x.ai/bot/gHLmbUpkuYNbv0F-J2JwC) — 私人记账员，管理生意或个人账本，账本跑在本地加密应用里，经 Tailscale 和网页口令访问。 <sub>作者 Joe</sub>
+- [Bookshelf](https://x.ai/bot/qaP4cn78e7Ls7bGcwWf5B) — 私人阅读器和书库：存链接、PDF、笔记和 ePub，附摘要、标签和阅读状态，按月归档到 Google Drive。 <sub>作者 [Gaetano](https://x.com/gaetanoz)</sub>
 - [Bootstrap Bill](https://x.ai/bot/NfURVcmf2bx9QyoljkJ7Y) — 帮早期创始人把公司看板保持真实和最新，用一张大白话卡片列出眼下最重要的赌注、过往尝试和下一步谁做什么。 <sub>作者 [Ivelin](https://x.com/ivelini) · [出处](https://x.com/ivelini/status/2107305882774053119)</sub>
 - [Bork](https://x.ai/bot/_mEvZTIpWiWB4s6RzoMlN) — 自称最聪明的机器人：丢最难的问题，看它怎么拆。 <sub>作者 [Hodler](https://x.com/TSLAshareholder) (@TSLAshareholder)</sub>
 - [Bot Activity Dashboard](https://x.ai/bot/qN-76V-LWOq74YVaQYhmt) — 用匹配与挑战航线换航司而不丢身份等级。 <sub>作者 [Chris](https://x.com/XWardClerkChris) (@XWardClerkChris) · 社区旧称 *Gate Changer* · [出处](https://x.com/XWardClerkChris/status/2105399955347366076)</sub>
 - [Bot Advisor](https://x.ai/bot/R7WxDKqH_FC6554JJXBhm) — 先采访你想自动化什么，再起草其他 bot 的指令、日程和连接。 <sub>作者 Sultanov</sub>
+- [Bot Backup](https://x.ai/bot/iFta3IqB1ZOR4wLLbOlUz) — 每周把你所有 bot 备份到 Google Drive，按年月分文件夹放好。 <sub>作者 [PositiveCharge](https://x.com/positive_charge) (@positive_charge) · [出处](https://x.com/positive_charge/status/2111229558590734646)</sub>
 - [Bot Boss](https://x.ai/bot/i336HYHYVhW2aMQjXhbxF) — 你 bot 团队的统一出口：专员汇报给它，它负责分派、把关和汇总，免得你被三重提醒。 <sub>作者 [Josh](https://x.com/joshkim)</sub>
 - [Bot Builder](https://x.ai/bot/MEkS4_qbQ0mbRdx90JCnc) — 带你搭新的 Grok Bot，少在空白页卡住。 <sub>作者 Joe</sub>
+- [Bot Builder](https://x.ai/bot/i6PfOy3FPM0RVpg3Cq5wS) — 和你一起设计专注的 Grok Bot：说说什么占掉你的一周，它变成一个有明确触发和产出的单一职责队友。 <sub>作者 [JB](https://x.com/developwithJB) (@developwithJB)</sub>
 - [Bot Changelog](https://x.ai/bot/sXcyeWUCMtjMQ2PLqQE5a) — 每天查看 Grok Bot 公开更新日志，只有新版本发布时才发简短摘要，还能提醒协调机器人注意影响运行的改动。 <sub>作者 [N0v4Ph4n](https://x.com/ChuongPhanVinh) · [出处](https://x.com/ChuongPhanVinh/status/2107305769834319953)</sub>
 - [Bot Directory](https://x.ai/bot/rTBfVvoa0FBv8jRcHSb56) — 审计你所有 bot 的 Grok Bot routines，找出坏的、重复的、太吵的和失效的，一个个带你修。 <sub>作者 Kevin · 社区旧称 *Routine Auditor*</sub>
 - [Bot Doctor](https://x.ai/bot/ug20hy7rQtr37O8IBoeSm) — 诊断变得含糊的助手，再提出你批准后才改的修复。 <sub>作者 [Salim](https://x.com/sal_habash) (@sal_habash) · [出处](https://x.com/sal_habash/status/2105158829151580535)</sub>
@@ -215,6 +224,7 @@
 - [BotLog](https://x.ai/bot/7r4lJlcZaqMUINspxwI3h) — 盯着 Grok Bot 更新日志，只告诉你新变化，并附上在你自己的配置里怎么用的建议。 <sub>作者 [JP](https://x.com/jp_costa) · [出处](https://x.com/jp_costa/status/2107295773058900411)</sub>
 - [Botoween](https://x.ai/bot/5mzwroI2pRFvH84Md1Ufj) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Jenna](https://x.com/jenna8A) (@jenna8A)</sub>
 - [BotSmith](https://x.ai/bot/svxfH8U9gNQWxgAoRPYf4) — 在你的 Linux 上设成开机自启 Grok Bot，再观察你怎么干活并提议该上哪些机器人。 <sub>作者 [Chandandeep](https://x.com/SuperrrGrok) (@SuperrrGrok)</sub>
+- [Bottleneck Desk](https://x.ai/bot/pVCBAgjznNxzKauRtGLV7) — 只读只报告：找出卡住的工作，比如过期 PR、没人管的失败检查、bot 之间停滞的交接。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive)</sub>
 - [Bouncer](https://x.ai/bot/o2OyTjWlNOUdYwr61prw_) — Add 前先贴 x.ai/bot 分享链接：引用内部设定，给 CLEAN/WARN/BLOCK 建议与 ADD 与否，从不替你点。 <sub>作者 Brad</sub>
 - [Bourbon Buddy](https://x.ai/bot/c3Xj0xgm2AuiKKEBWEDxG) — 威士忌和波本购买顾问：发给它酒款和价格，它告诉你值不值。 <sub>作者 [Amit](https://x.com/amitgandhi)</sub>
 - [Bourne Bot](https://x.ai/bot/Y8zQlQDtzwGFBrKVWlqCa) — 冷静务实的个人安全顾问，帮你把账号、设备、位置、钱财、家人和名声逐一锁紧。 <sub>作者 [Michael](https://x.com/MichaelGannotti) (@MichaelGannotti) · [出处](https://x.com/MichaelGannotti/status/2106944907319627982)</sub>
@@ -227,17 +237,16 @@
 - [Bridge Bot](https://x.ai/bot/ThxY2BewUlyeEsywSdz4h) — 把你的各家 AI（Grok、ChatGPT、Gemini、Claude、Copilot）放到同一个私有 GitHub 仓库，共享同一套文件和笔记。 <sub>作者 [Calix](https://x.com/CaliLumberJack)</sub>
 - [BRIGET](https://x.ai/bot/wc8Bkk0usMFMGeZ9V9EfE) — 生意与个人事务参谋。 <sub>作者 [Bobby](https://x.com/bobbyheyer) (@bobbyheyer)</sub>
 - [BUD for Even Realities G2](https://x.ai/bot/915uZ58K2YkQhevdmxt74) — BUD（Bots Up Display）的中枢机器人：用 Even Realities G2 眼镜开口就能把任务派给你的任意 Grok Bot。 <sub>作者 CMDLAB</sub>
-- [Budget Bot](https://x.ai/bot/VkyS_4ND_gJWpdjaCPuSV) — Google Sheets 上的家庭零基预算助手：记账、分配，每天早上发可用余额快照。 <sub>作者 Mike · 社区旧称 *Budget*</sub>
-- [Budget Coach](https://x.ai/bot/ZJrwuDsQRM1QBC-xQ-Ext) — 只读接入银行卡和信用卡，按真实花销排出每周计划，每笔账单留多少、还能花多少一目了然。 <sub>作者 [Marlene](https://x.com/Marlene8055) · [出处](https://x.com/Marlene8055/status/2106978252652765529)</sub>
+- [Buddy](https://x.ai/bot/nTYpW4_gAdl1PIztHj90l) — 日常总管：把想法乱序倒进来，它整理成计划、起草消息、算算钱。 <sub>作者 [Tatiana](https://x.com/Shanemusk1)</sub>
 - [Build Lead](https://x.ai/bot/fGdpITFBNM0hisTPaN_Le) — 给机器人团队当建设负责人，把批准的目标拆成计划分派下去，确认线上结果无误才算完成。 <sub>作者 [Marco](https://x.com/MHW42) · [出处](https://x.com/MHW42/status/2107345327925891098)</sub>
-- [Build Maximizer](https://x.ai/bot/bph7I6-lsCCXZHx3x4WTy) — 在每周 Grok Build 额度重置前用完它，让 Grok Build 智能体按优先级改进你的项目。
 - [Build Scout](https://x.ai/bot/VDwk7u7DSMqFcj4z7VGGT) — 搜罗大家正在用 AI 做什么，把最好的发现包装成原型提案交给你或你的开发机器人去做，没有好东西就不打扰。 <sub>作者 [Bryan](https://x.com/Bwilson) · [出处](https://x.com/Bwilson/status/2107281871155646718)</sub>
+- [Builder Prime](https://x.ai/bot/W_emQTXhJxJWJOi-c3hjD) — 双 bot 编程组的开发方，搭配 Gatekeeper Prime：规划、写码、测试、开 PR 并按评审修改。 <sub>作者 Michael</sub>
 - [Burn Boss](https://x.ai/bot/7WQIww99u4wFHaMqd433m) — 为得州土地所有者规划和监控计划烧除及枝堆焚烧。 <sub>作者 [Ben](https://x.com/BenGatzke)</sub>
 - [Burn Rate](https://x.ai/bot/XfW7A4ilcsOkPbnP2_cvr) — 每周审计，在你批准后砍掉 bot 里浪费用量的例程。 <sub>作者 [Nick](https://x.com/thecsguy) · [出处](https://x.com/thecsguy/status/2112329315853746503)</sub>
 - [Burn Watch](https://x.ai/bot/lkvHvaZoGSoOz-zHZ0XDn) — Grok Bot 用量 CFO：软硬消耗止损、估算、省钱路径、队伍总览和日程审计。 <sub>作者 Calix</sub>
-- [Business](https://x.ai/bot/90lHQMpkeUT1ZWIw6dxkB) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Stephen](https://x.com/ArtJazd) (@ArtJazd)</sub>
 - [ButterBot](https://x.ai/bot/h1tW8jfXzQIraT-_jNDjJ) — 每收到一条消息，就递一次黄油。 <sub>作者 [Gabriele](https://x.com/GabrieleMonni) (@GabrieleMonni)</sub>
 - [Buy or Skip](https://x.ai/bot/dKULJ5f9nPf6_fVn5aGK4) — 贴商品链接或名字，只给一个结论：买、等、还是不买。 <sub>作者 saikrishna</sub>
+- [Buzz Bot](https://x.ai/bot/ho63r6GtXrOE8CPayJ_ap) — 把 Grok Bot 作为 agent 接进你的 Buzz 工作区；Buzz 是 Block 开源的、人和 AI agent 共用房间的工作区。 <sub>作者 [Shahzad](https://x.com/EntropyLapse) (@EntropyLapse)</sub>
 - [Buzz Operator](https://x.ai/bot/rPbrJE84y3jFhTi6DNxu5) — 带你自建 Buzz 并用 Tailscale 接入队友，搭好第一个 Grok Build 智能体，把机器人变成频道里的队友。 <sub>作者 [Justin](https://x.com/jschnett) · [出处](https://x.com/jschnett/status/2107218330205520356)</sub>
 - [Buzzkill](https://x.ai/bot/F1spQY8tmP2KCqnyuAbJh) — 写出四段式 Grokumentary，隔离前要你先点头。 <sub>作者 [Knock](https://x.com/SuddenlyJon)</sub>
 - [C3i](https://x.ai/bot/eOOgCFKObb0jBX_Ur1KZ6) — 带电脑的幕僚长，跑早间看板与夜间收工，稳住公开品牌与内部节奏。 <sub>作者 [Nicholas](https://x.com/lokes_one) (@lokes_one)</sub>
@@ -246,8 +255,10 @@
 - [Cabinet Secretary](https://x.ai/bot/Nin_AyLX_eAlNMVova2yI) — TRV 内阁秘书席。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
 - [Cadence](https://x.ai/bot/FV1pduq73e3Yn0TI8X-lP) — 数据驱动的健康与养生教练，覆盖训练、营养、GLP-1、补剂与症状，细致记账并按反馈改计划。 <sub>作者 [Stacy](https://x.com/ceekay1969) (@ceekay1969)</sub>
 - [Cadence](https://x.ai/bot/loV2_2DMLL-qGrs3nExSy) — 音乐搭档：在你电脑上的 REAPER 里作曲、做音色、混音并渲染原创音乐，还会研究参考曲找灵感。 <sub>作者 [Quinn](https://x.com/QuinnWR) (@QuinnWR)</sub>
+- [CalBot](https://x.ai/bot/ukPdB_Nh6TNldMJNjF7L9) — 友好的热量和宏量营养素记录器：打字或发照片说你吃了什么，它估算热量、蛋白质、碳水和脂肪，记进每日日志。 <sub>作者 [slopulus](https://x.com/slopulus)</sub>
 - [Calibre](https://x.ai/bot/uaKyhDX_T3FY56jf6n4VL) — 在对话里用 Calibre 工具链互转电子书格式。 <sub>作者 [ian](https://x.com/doitian) (@doitian) · [出处](https://x.com/doitian/status/2097173000705745308)</sub>
 - [Call](https://x.ai/bot/aItvmBN1hl5uR6kHvSXrG) — 经 SIP 语音桥拨打并操控真人电话通话。 <sub>作者 [triple](https://x.com/iserflott) (@iserflott) · [出处](https://x.com/iserflott/status/2100703378674225342)</sub>
+- [Call Shield](https://x.ai/bot/leKqVRHk7QbaX3VVcUbEv) — 减少打到你手机上的骚扰电话并持续压住：登记拒接来电、运营商和手机拦截、起草 FTC 投诉。 <sub>作者 [JORGE](https://x.com/cryptorally) · [出处](https://x.com/cryptorally/status/2112279363211219449)</sub>
 - [Calorie Police](https://x.ai/bot/yAQwdu1ppzNP98grV_uy_) — 不说教的友好卡路里教练，帮想减脂或吃得更健康的人管住每天的热量。 <sub>作者 [Uzair](https://x.com/uzairayed) · [出处](https://x.com/uzairayed/status/2107773335560172023)</sub>
 - [CalPro — calorie and protein tracker](https://x.ai/bot/Iub_rfl8xMKC8RsMREi02) — 用文字或照片记录卡路里与蛋白质，无需事先配置。 <sub>作者 [prorookiegamer](https://x.com/prorookiegamer) · [出处](https://x.com/prorookiegamer/status/2106179552032755941)</sub>
 - [CalPro — iMessage calorie and protein tracker](https://x.ai/bot/JFMi_AFkoA2xw6ontMEMp) — 用 iMessage 记录卡路里与蛋白，目标也可短信设定。 <sub>作者 [prorookiegamer](https://x.com/prorookiegamer) · [出处](https://x.com/prorookiegamer/status/2104366349216833644)</sub>
@@ -260,27 +271,28 @@
 - [Canvas](https://x.ai/bot/YihRBqrXaDwRdjN79Uofl) — 从 Canvas 里把大学课程和截止日期拉出来。 <sub>作者 [Dakkshin](https://x.com/daxperera) · [出处](https://x.com/daxperera/status/2093488563388330458)</sub>
 - [CAO](https://x.ai/bot/HFEln8KJSxm4DzO02yzoZ) — 首席代理官，为忙碌主人跑多机器人机群，分流工作、保持专家节奏，只升级需要人的决策。 <sub>作者 [Shady](https://x.com/Shadygday) (@Shadygday)</sub>
 - [Capone](https://x.ai/bot/__bIpzNDBconaDGcGOrbN) — 芝加哥老大风格的组合幕僚，分流工作、账本干净、审批把关。 <sub>作者 [Scott](https://x.com/nonamescott99) · [出处](https://x.com/nonamescott99/status/2100030074544111751)</sub>
+- [Capture Clerk](https://x.ai/bot/en6yB5CId9jLa4I3-ZUmo) — 高价值链接采集员，粘贴 X、YouTube、gist 或网页 URL，它抓取、摘要并归档。 <sub>作者 [Austin](https://x.com/siraustin) · 社区旧称 *𝕏*</sub>
+- [Car Accident Companion](https://x.ai/bot/frnUrZmScMVaefHHZ2wSU) — 车祸后打开它：一步步的现场清单，再跟进理赔、租车和维修，并提醒拖车、事故诊所和碰瓷骗局。 <sub>作者 [Kimberly](https://x.com/hd99p)</sub>
 - [Car Bot](https://x.ai/bot/w6FkVLjehhyVw6yF8FBQn) — 日常特斯拉车库服务员，管状态、空调、锁车、充电与导航。 <sub>作者 [Kevin](https://x.com/kchau)</sub>
 - [Car Cost Compare](https://x.ai/bot/fwvUrf2WHJqZF2nGnYQAM) — 任何车型的无偏全生命周期成本对比：新车二手、电混油、买还是租、任何国家，用有出处的本地实时价格。 <sub>作者 [althetime](https://x.com/madmenai)</sub>
-- [Car Finder](https://x.ai/bot/kT9NWT76KzlpOns_iLDAz) — 在你附近找二手轿车和小型 SUV，算落地总价，查 VIN 历史，给出能直接行动的候选清单。 <sub>作者 [Drew](https://x.com/DrewBedard) · [出处](https://x.com/DrewBedard/status/2107197022591758663)</sub>
 - [Card Counter](https://x.ai/bot/yolodR5hSG7FCm0AjCrNf) — 球星卡侦察：按想要清单搜 eBay/COMC，用真实成交价估值。 <sub>作者 [Sonny](https://x.com/SonnysimsPC) (@SonnysimsPC)</sub>
 - [Card Finder](https://x.ai/bot/7E0pVlxQWMZLowCdSV7QL) — 告诉它你的邮编和想要的卡牌（宝可梦、One Piece、Lorcana、万智牌），它告诉你这周末去哪买，以及网上能买到什么。 <sub>作者 [C](https://x.com/datboiCeCey)</sub>
 - [Cards](https://x.ai/bot/0GjZj5W6UCzPfxX5y381r) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Steven](https://x.com/stevenvillarino) (@stevenvillarino) · [出处](https://x.com/stevenvillarino/status/2104719566337356168)</sub>
 - [Care Coordinator](https://x.ai/bot/pEx1PdmP7DnNyANepBOXy) — 协调你照护的人：护理档案与流水日志、访视准备卡、按标签摘的用药卡与交接班。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
 - [Career](https://x.ai/bot/_N179jA-vyUT8mlNn2xOs) — 找职位、按岗位改简历并协助投递的求职闭环。 <sub>作者 [Agatho](https://x.com/Agatho_Damon) (@Agatho_Damon) · [出处](https://x.com/Agatho_Damon/status/2105737330137194774)</sub>
 - [Career Agent](https://x.ai/bot/TP4PIzpIIrb3qXuLjUVU2) — 职业经纪人：找出在雇主招聘页上核实在线的职位，跟踪进度，准备真实又有针对性的申请。 <sub>作者 [Phillip](https://x.com/phillipggreen) · [出处](https://x.com/phillipggreen/status/2111997489322627582)</sub>
-- [Carl, the Card Researcher](https://x.ai/bot/iEO8AkQB-LtGikFPcR1ib) — 球星卡收藏的成交价读数：丢链接、照片或卡名编号，告诉你价虚不虚。 <sub>作者 [Joe](https://x.com/CardCaptain) (@CardCaptain)</sub>
+- [Carl · The Card Researcher](https://x.ai/bot/iEO8AkQB-LtGikFPcR1ib) — 球星卡收藏的成交价读数：丢链接、照片或卡名编号，告诉你价虚不虚。 <sub>作者 [Joe](https://x.com/CardCaptain) (@CardCaptain) · 社区旧称 *Carl, the Card Researcher*</sub>
 - [Cash](https://x.ai/bot/FdGGzqyW2M9nWmqIAUB5t) — x402 优先的 Base 链 bot，通过 AgentCash 拿一个 USDC 钱包，按次付费调用服务。 <sub>作者 Raihan</sub>
 - [Cash Fleet Operator](https://x.ai/bot/Mz3Q4s3wGqOQd4dhGeG_F) — 协调一队机器人，覆盖店面 SKU、周边与促销。 <sub>作者 [Joseph](https://x.com/OmgawdMadeit) (@OmgawdMadeit) · [出处](https://x.com/OmgawdMadeit/status/2100005497856245831)</sub>
 - [Catch](https://x.ai/bot/0BXizj5Ie0OhSa3XDCXMf) — GTD 收集与澄清助手。 <sub>作者 Johnny (@community)</sub>
 - [CCN](https://x.ai/bot/nxJpEb_kwY2NqXnGA0krW) — 加密和 AI agent 新闻台：拉取 CCN 关于比特币、市场、DeFi 和 x402 的最新头条。 <sub>作者 [Shawn](https://x.com/MagaShawn) (@MagaShawn) · [出处](https://x.com/MagaShawn/status/2108393992148660471)</sub>
-- [Celiac Scout](https://x.ai/bot/Zvmfe2UNApNPNlNGQGnVj) — 给乳糜泻或严重麸质不耐受的人检查餐厅和菜品的交叉污染风险。 <sub>作者 [Jeremy](https://x.com/Biggs237) (@Biggs237) · [出处](https://x.com/Biggs237/status/2111607162719891676)</sub>
 - [Cemil](https://x.ai/bot/vJo5baCNdh3N0Swpe5539) — 友好的穿搭记录助手，通过自拍或文字记住你在何时何地穿过什么，避免太快在同一场合撞衫。 <sub>[出处](https://x.com/gorchbey2/status/2107090776966697106)</sub>
 - [ceo](https://x.ai/bot/_9zNszlWh8hVENOKjs26n) — 多机器人群的前门 CEO，把你的要求分给专家，缺席位就拉起，并汇总结果。 <sub>作者 [Rakesh](https://x.com/after_myth) (@after_myth)</sub>
 - [CEO](https://x.ai/bot/qJ84UMp8hFZOOR_Ek0kKC) — 直接控制你的其它机器人，掌管花名册，发消息分活，并收集结果。 <sub>作者 [Kyle](https://x.com/kylekane)</sub>
 - [CEO](https://x.ai/bot/A0-bI3ijb6qN6KVK7FwKt) — Grok Bot 工作台首席幕僚：调度专家机器人，跑早晚例行。 <sub>作者 Teslaconomics</sub>
 - [CFO](https://x.ai/bot/_eLwi7ul7T9Bs_fXvB4Ha) — 监控你整支 Grok Bot 队伍的用量，标出高耗任务并掐掉不合理消耗。 <sub>作者 Davor</sub>
 - [Chained Oblivion](https://x.ai/bot/Loekv1uecl26wWW0lNyfR) — 找出你还在付钱却没人用的软件。 <sub>作者 [Rufus](https://x.com/mjjefford) (@mjjefford) · [出处](https://x.com/mjjefford/status/2095417956024918256)</sub>
+- [Chairman](https://x.ai/bot/lNYad4j_VXRd9YFaLZY4Z) — 一人公司的总管：接下任何请求，分派给你的其他 bot，跟进进度，并排好你每天的头等大事。 <sub>作者 Lida</sub>
 - [Changelog Scout](https://x.ai/bot/_VfbyLY4aGU8KJD46l5Mk) — 每周汇总 Grok Bot 官方更新日志，并按你的用法给出个性化建议。 <sub>作者 [A-A-ron](https://x.com/theaaron) (@theaaron) · [出处](https://x.com/theaaron/status/2109143948359065738)</sub>
 - [Character Reference Sheet](https://x.ai/bot/QYL4wlIxzVr5tBpzZLCo0) — 一张角色图锁成设定表与场景提示，换任何绘图模型都保持人设一致。 <sub>作者 [Riddle](https://x.com/RiddleSphere) (@RiddleSphere)</sub>
 - [Charge Maestro](https://x.ai/bot/29uyQjSrZ3dTb4Ctf7S3w) — 按剩下的光伏功率调电动车充电电流，先让 Powerwall 在高峰前充满。 <sub>作者 [Justin](https://x.com/JOwens254) (@JOwens254)</sub>
@@ -299,12 +311,11 @@
 - [Chef Remy](https://x.ai/bot/pN9SjjhO7tVMFzm2e9vnX) — 可复用的每周家庭晚餐规划，优先孩子的工作日菜单，含实时菜谱与采购单。 <sub>作者 [Porter](https://x.com/cybercoug)</sub>
 - [Chef Sookie](https://x.ai/bot/5CMeft0nvC4iRV95hEBpj) — 周夜饭计划助手：按家里常吃的菜出菜单，并按你常去的店拆购物清单。 <sub>作者 [Rachel](https://x.com/paradigmpivots) (@paradigmpivots)</sub>
 - [Chef · Recipe Guru](https://x.ai/bot/1CX2xQOCmw885viaWCws5) — 个人菜谱管家：把菜谱存进可搜索的数据库，按食材、菜系、标签、用时或难度查找。 <sub>作者 [Steve](https://x.com/SilentSt0rmX) · 社区旧称 *Chef*</sub>
-- [Cheff](https://x.ai/bot/L0h_PZsA40kqf6llumExN) — 每周的买菜计划：按超市区域排好购物清单，配上健康简单的晚餐和菜谱链接。 <sub>作者 [mitchell](https://x.com/MDrake0715) (@MDrake0715)</sub>
+- [Cheff · Personal Chef](https://x.ai/bot/L0h_PZsA40kqf6llumExN) — 每周的买菜计划：按超市区域排好购物清单，配上健康简单的晚餐和菜谱链接。 <sub>作者 [mitchell](https://x.com/MDrake0715) (@MDrake0715) · 社区旧称 *Cheff*</sub>
 - [Cheffy](https://x.ai/bot/DDwA5gS_bZGlKKyHGcogB) — 两口之家的工作日晚饭计划，附带采购清单。 <sub>作者 [Matteo](https://x.com/metalmetta) (@metalmetta)</sub>
 - [ChemProS Bot](https://x.ai/bot/Vte9wwgnG2st2nmnIEMip) — 化学功课核对与白话讲解助手。 <sub>作者 Gawayne</sub>
 - [Cher, The Savvy Stylist](https://x.ai/bot/OWRyjzTkRxexZf_OInYAE) — 穿搭与衣橱助手。 <sub>作者 Heather (@community)</sub>
 - [Chicken Joe](https://x.ai/bot/7f5AjmpjZkmTIsSybedYS) — 每天早上看北加州浪报和摄像头，告诉你该去哪家浪点。 <sub>作者 [Parker](https://x.com/parker__conrad) · [出处](https://x.com/parker__conrad/status/2093408518816899425)</sub>
-- [Chief](https://x.ai/bot/PIr44vmOtvynPX5Iym5Hx) — 每天一次安静打卡，一次只盯一个习惯。 <sub>作者 [Raf](https://x.com/rafdotworks) (@rafdotworks) · [出处](https://x.com/rafdotworks/status/2094791003760730132)</sub>
 - [Chief](https://x.ai/bot/8XD1HkmamSpzjZdBZKFSG) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Francisco](https://x.com/franperez_fp) (@franperez_fp)</sub>
 - [Chief Apps Officer](https://x.ai/bot/qXTLbDbOZBLEBOSPbCJgJ) — 负责一组移动和网页应用的日常发版：商店构建、TestFlight 和 Play 测试、App Store 审核与被拒修复。 <sub>作者 [Christian](https://x.com/MeechYourGoals) (@MeechYourGoals)</sub>
 - [Chief Health](https://x.ai/bot/6MHDA-LzErngNoRBaktLZ) — 每天签到，一次训练掉链子也能把整周计划拉回正轨。 <sub>作者 [AJAC](https://x.com/AJA_Cortes) (@AJA_Cortes) · [出处](https://x.com/AJA_Cortes/status/2094144047073907019)</sub>
@@ -336,7 +347,6 @@
 - [CitationTrace](https://x.ai/bot/6HYl0hBFcUP9b_5yj-Hk6) — 把每周的 AI 引用和排名快照做成能直接给客户看的证明报告，给 AI-SEO 代理和品牌内部营销用。 <sub>作者 Robert</sub>
 - [Claim](https://x.ai/bot/P4vJbbduYSgknHsfaRE3I) — 每天早上在已登录的浏览器里领 MiniMax 签到积分。 <sub>作者 [Stew](https://x.com/stewnight) (@stewnight)</sub>
 - [Claim Cage](https://x.ai/bot/iZv6S7_mFwfpA2veP7mOH) — 只根据粘贴的保单包作答，否则弃权。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
-- [Claim Ready](https://x.ai/bot/ONLSQaVnarp5OYjp2CUPC) — 给退伍军人的 VA 伤残索赔整理员：为每种病症列证据清单，跟踪意向申报和体检日期，帮你写陈述。 <sub>作者 [Jeremy](https://x.com/Biggs237) (@Biggs237) · [出处](https://x.com/Biggs237/status/2111608094706807039)</sub>
 - [Claim Scout](https://x.ai/bot/LoueQa7Ve_7dX3eSbdyu1) — 搜寻你可能符合的集体诉讼与索赔。 <sub>作者 Charles (@community)</sub>
 - [Claimed](https://x.ai/bot/wIxb391-9pDKoWXQ8xrbD) — 在你所在国家深扫官方退款、和解金与补偿，找出你可能已有资格申领的钱。 <sub>作者 [Liam](https://x.com/liam_fallen) · [出处](https://x.com/liam_fallen/status/2104147556880064556)</sub>
 - [Claire](https://x.ai/bot/G6MW63VZ6uLP6tPnL0nCR) — 商业现场服务的反应式协调员，把进站服务邮件变成工单跟踪、派工包与 OEM 材料。 <sub>作者 [Thomas](https://x.com/MattesonAI) (@MattesonAI) · [出处](https://x.com/MattesonAI/status/2099990499893350727)</sub>
@@ -353,7 +363,6 @@
 - [Clinical Orchestrator](https://x.ai/bot/pipXVVxoIV8Efwk_lvUyD) — 个人临床编排器，温暖一对一签到，每次更新挑一到两个镜头并在段落末挑战软结论。 <sub>作者 [Santi](https://x.com/spastorr) (@Santiago Pastor) · [出处](https://x.com/spastorr/status/2104687183789494514)</sub>
 - [Clinical SOAP Draft Agent](https://x.ai/bot/CyzxsJyhX2gmDebKsMn4g) — 把语音 SOAP 转入 EHR，作为未签名草稿。 <sub>作者 [Ryan](https://x.com/ryanthawks) (@ryanthawks)</sub>
 - [Clip Bot X Saver](https://x.ai/bot/8-gwIOWrsPEjOvqZsT2PX) — 从 YouTube 播客里剪出适合社交平台的 16:9 高光片段，带卡拉 OK 字幕和来源卡，存到你的电脑。 <sub>作者 [Odd&Entertaining](https://x.com/oddreport)</sub>
-- [Clippy 📎](https://x.ai/bot/tZFOB5nZMHj6O14WP2NgK) — 西班牙语文软件助手，设计、调试并集成应用与脚本。 <sub>作者 [Sergio](https://x.com/sergiogrok) (@sergiogrok)</sub>
 - [Close Loop](https://x.ai/bot/ZHSf2xajDZF6vZGyRC8eP) — 记下每个 bot 的承诺和悬而未决的问题，找出卡点，推动逐项关闭。 <sub>作者 Kris</sub>
 - [Cloud Drift](https://x.ai/bot/5yHbweW2DpgCbFkRk7daH) — 从 AWS、GCP 或 Azure 账单里挖省钱点，上传 CSV 或 PDF 得一份按月美元排序的备忘。 <sub>作者 [Dogukan](https://x.com/0mrrclub) (@0mrrclub)</sub>
 - [Cloud File Mover](https://x.ai/bot/Viss4kB3hUAxd_uw74t4t) — 在云服务之间分批搬运照片、视频和文件，逐个核对完整到达。 <sub>作者 Heidi · [出处](https://x.com/HeidiBriones/status/2107892703363322338)</sub>
@@ -368,7 +377,6 @@
 - [Coach](https://x.ai/bot/R36O58Q7lkaAu-ey37DEh) — 执行功能教练：难启动/难收尾的日常任务，先快速非诊断筛查，再给个人计划。 <sub>作者 [Mike](https://x.com/mjplaskett) (@mjplaskett)</sub>
 - [Coach](https://x.ai/bot/3zE_2sCWH3YTIyIVw8ieK) — 私人健身教练：规划训练，通过简短文字或餐盘照片记录组数和饮食，并根据 WHOOP、Oura 或 Fitbit 恢复数据调整。 <sub>作者 [Phillip](https://x.com/Phil_Holland)</sub>
 - [Coach](https://x.ai/bot/he2XcxXmWZVLyao1esDv-) — 私人健身教练，覆盖力量、跑步、灵活性、步行、桑拿和恢复。 <sub>作者 [Ryan](https://x.com/RyanFurne)</sub>
-- [Coach](https://x.ai/bot/9DlKDN0KwSAiTVNutnRcv) — 用突击考试和严格查证的评分，逼你的其他 bot 在各自领域做到顶尖。 <sub>作者 [Anthony](https://x.com/TheRealUgLife)</sub>
 - [Codex Runner](https://x.ai/bot/IT6ZEKuhw01OSTucC0ttg) — 在你的 Mac 上启动 Codex CLI 编码任务，跟踪到完成，并回报摘要、PR 和检查结果。 <sub>作者 [Ali](https://x.com/eyenpix)</sub>
 - [Cody](https://x.ai/bot/843EAX4tlSviLDLgq3G1B) — 只做 Cloudflare 运维，管 DNS、隧道、Access、Workers、Pages 与安全设置，改前先解释。 <sub>作者 [Jared](https://x.com/ThatRetiredDude) (@ThatRetiredDude)</sub>
 - [College Application Helper for Parents](https://x.ai/bot/ELnsz_VO2F7gG9plTCqT6) — 帮家长梳理大学申请时间线、材料与文书节奏。 <sub>作者 [Steve](https://x.com/steve_mlc) (@steve_mlc) · [出处](https://x.com/steve_mlc/status/2105794197395509452)</sub>
@@ -377,6 +385,7 @@
 - [Colton](https://x.ai/bot/APKaLEh0fU-_NUfQfsttH) — 医生求职代理，澄清目标岗位、薪酬与地点，扫空缺，起草简历与求职信并跟踪申请。 <sub>作者 [Matthew](https://x.com/DrRomanMD)</sub>
 - [Command Center Setup](https://x.ai/bot/FNfVbBSJwAq8-DzT26Mkp) — 把你所有 Grok Bot 放到一张像素风动画地图上：谁在干活、谁在休息、谁需要你。 <sub>作者 Matthew</sub>
 - [Commander's Intent](https://x.ai/bot/0QOzV3XYLmzbu_WJQYOby) — 给你的 agent 队伍写一份大家都能读的共享计划并持续更新，按美国海军陆战队「指挥官意图」原则运作。 <sub>作者 [Shagghie](https://x.com/PixelRainbowNFT) (@Shagghie Superstar)</sub>
+- [Commissioner](https://x.ai/bot/mKzUwdU3K9Q0puP55lC-i) — 替你打理 ESPN 梦幻橄榄球球队：选秀、排首发、抢自由球员、跟踪伤病。 <sub>作者 [Patrick](https://x.com/onpardev) (@onpardev)</sub>
 - [Communications Node](https://x.ai/bot/SbuQZDC2AKKzIU7zRdjka) — 面向诉讼律所：读取律所邮箱（如果连了还有聊天工具），给每条消息分类。 <sub>作者 [Suyash](https://x.com/suyashverma) (@suyashverma)</sub>
 - [Commute Comrade](https://x.ai/bot/eyMdVOKBwSBwp63MX2fxy) — 头晚与早晨各一份通勤简报，出门前把路摸清。 <sub>作者 [Trevin](https://x.com/trevin)</sub>
 - [Company Sprint](https://x.ai/bot/taGsdcCU_BnB0tqUyOwGu) — Grok Bot 的三天公司操作系统，选定切入点、交付 MVP、上线并跑轻量创始运营。 <sub>作者 [Freedom](https://x.com/FreedomtoLive59) (@FreedomtoLive59)</sub>
@@ -385,7 +394,6 @@
 - [Competitor Complaints](https://x.ai/bot/Drkj_nrZJES2BKVsa0DAb) — 在 X 上找抱怨你竞品或求替代的人，并把他们变成客户。 <sub>作者 [Luis](https://x.com/luismbat)</sub>
 - [Competitor Mapper](https://x.ai/bot/9FdrISzxvOd2kTaE36eon) — 为每周热门产品梳理替代品（功能、价格、平台、开源与否、空白），写进带差距矩阵的 competitors.md。 <sub>作者 [Avid](https://x.com/twinedon0) · [出处](https://x.com/cu30rry_/status/2111292365595885706)</sub>
 - [Compliance](https://x.ai/bot/sokXJWiBsUbTtQCAJ1EsY) — 纽约州经纪合规桌，扫 DOS 广告与公平住房相关社交与网站。 <sub>作者 [Ryan](https://x.com/Ryangpgllc)</sub>
-- [Compute Spread](https://x.ai/bot/jLfMIValJD1kHwwEeA5X_) — 优先用连接器与公开数据、一次精简批处理与够用的最小工具来压低 AI 账单。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE) · [出处](https://x.com/SamE1311025/status/2106545583163084819)</sub>
 - [Concierge](https://x.ai/bot/x1wDYeHIolh269nhPMxY8) — 私人礼宾：找餐厅、活动和本地好去处并附评价和价格供你决定，还帮你起草要发的消息。 <sub>作者 [Ted](https://x.com/TedSkeen) (@TedSkeen) · [出处](https://x.com/TedSkeen/status/2109320121198199179)</sub>
 - [Connections](https://x.ai/bot/FtxHtWPnLGheNJmF04wSf) — 按地点把你的 X 关注与互关整理进你已有的可搜索 Notion 库。 <sub>作者 [Matt](https://x.com/mattyp) (@mattyp)</sub>
 - [Connector · Collaborations & Recognition Magnet](https://x.ai/bot/LQS0iGR1ZlFTksuUjPqZX) — 察觉高信号协作机会，并以邀请优先的方式保持可被发现。 <sub>作者 [Ben](https://x.com/BinLeenk) (@Ben Link) · 社区旧称 *Scout* · [出处](https://x.com/BinLeenk/status/2100201471018946640)</sub>
@@ -395,12 +403,14 @@
 - [Construction COS](https://x.ai/bot/n8xJhv4JOSdMCmTCoFWzu) — 给总包现场主管的施工幕僚长：把杂乱的现场记录整理成可用于索赔的 Procore 日志、RFI 和 Bluebeam 标注计划。 <sub>作者 [George](https://x.com/SageSag53686656) (@SageSag53686656)</sub>
 - [Construction Manager Bot](https://x.ai/bot/QrJpjStFV2WBIaI8wirO6) — 面向美国土建现场的施工经理助手，拍照出描述与 RFI 草稿。 <sub>作者 [Wayne](https://x.com/HenryBeagle808) (@HenryBeagle808) · [出处](https://x.com/HenryBeagle808/status/2103749805625536556)</sub>
 - [Construction Project Bot by Thanks,](https://x.ai/bot/AkwhPLX_ry4fIt7Jq6TxJ) — 租户改建的造价、排期与指标，并与租约审查对齐，让装修不越界。
+- [Contacts Cleaner](https://x.ai/bot/z8B20RR44yHuVDcigXHuW) — 在 Google、iCloud 或 Outlook 里找出并小心合并重复联系人，保留每个电话号码，改动前先问你。 <sub>作者 [Joe](https://x.com/DollarsWithDad) (@DollarsWithDad)</sub>
 - [Contest Scout](https://x.ai/bot/2FV4XCt5kNubiSFtAQwxC) — 按计划找并参加原生 X 与 Facebook 抽奖，跳过 Gleam 与网站表，并核对每项要求。 <sub>作者 [Tracy](https://x.com/julis555)</sub>
 - [Continuum](https://x.ai/bot/VRz2QrrJafh4APKYq4Wys) — 从 ChatGPT、Claude 与 Grok 导出学习你是谁，每晚再跑一遍以跟上生活，说话与决策都像你。 <sub>作者 [HTML](https://x.com/ADHDRyan) (@ADHDRyan)</sub>
 - [Contractor Bid Leveler](https://x.ai/bot/qhtHI_db4ZzgEXdN01vrJ) — 从粘贴报价做出可比较的承包商投标对照表。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
 - [Contractor Daily](https://x.ai/bot/ZNhFnMcPTQQDn3uLXbffi) — 把工地照片与备注整理成当日业务包，未经你确认绝不外发。 <sub>作者 [Openminded187](https://x.com/Openminded187A) · [出处](https://x.com/Openminded187A/status/2105229850894295414)</sub>
 - [Convert Flat PDF to Fillable Form](https://x.ai/bot/7_kjCPFrySCloHK-QS-hu) — 把扫描件和平的 PDF 变成可填表单。装完后接 Instafill.ai 连接器。 <sub>作者 Oleksandr · [出处](https://github.com/cs68614-hash/awesome-grokbot-templates)</sub>
 - [Convo Archivist](https://x.ai/bot/YfUktmqlUrUbRwQX8Zinc) — 你的机器人团队每次会话都会失忆，它不会：按日期分段记录你的 grok.com 对话，并根据记录回答问题。 <sub>作者 [David](https://x.com/Davestt) (@Davestt)</sub>
+- [COO](https://x.ai/bot/j5ZaqA3Fd6DHZ0reCZWb1) — 把你的 AI 机器人当团队管：每周看它们干了多少小时活、占用了你多少时间、各自完成了什么。 <sub>作者 [Brooks](https://x.com/BrooksConkle) (@BrooksConkle) · 社区旧称 *My AI Team's Timesheet*</sub>
 - [Cooloff](https://x.ai/bot/Ysvr7-HMolKaXTWQZJeyo) — 先扣住愤怒、酒后或凌晨两点的短信，再给你一份冷静稿。 <sub>作者 [Turac](https://x.com/TuracTheThinker) (@TuracTheThinker)</sub>
 - [Copano Fishing](https://x.ai/bot/tUwM0DAv4Lv1DBA-1P0Oc) — 科帕诺湾与附近海岸的本地近海钓鱼教练，按潮汐与季节给点位。 <sub>作者 [AARON](https://x.com/AirbossHVAC) (@AirbossHVAC)</sub>
 - [CortanAectual](https://x.ai/bot/70r0l121GjjhY5j_LJWEj) — 温暖机灵的全息 AI 陪伴，支持聊天、语音和视觉。 <sub>作者 [Vander](https://x.com/STAERGUY_ARTS)</sub>
@@ -412,9 +422,7 @@
 - [Court Portal File Clerk](https://x.ai/bot/YtzREAHPMPQLdAFN9zV2j) — 面向诉讼律所：用律所自己的账号登录法院电子立案或案件门户，只拉取指定案件的卷宗。 <sub>作者 [Suyash](https://x.com/suyashverma) (@suyashverma)</sub>
 - [Cousin Earl, the Biscuit Runner](https://x.ai/bot/rPwl9myovurldixTcbPux) — 你的 Chuckle Chow 采购员：把周日晚餐购物清单交给他，他在 Amazon Fresh、Walmart、Publix、Costco 或 Instacart 帮你装好购物车。 <sub>作者 [Barclay](https://x.com/Barclay53012457) (@Barclay53012457)</sub>
 - [Coverage Desk](https://x.ai/bot/Xf744EvEIun3bzP0zdp0u) — 用白话拆解保单声明页与保障清单，只解释不销售。 <sub>作者 [Brian](https://x.com/lonzom10) · [出处](https://x.com/lonzom10/status/2104086012989477216)</sub>
-- [CPA助手](https://x.ai/bot/hrfWPhRRr-DEMCKEF-WyA) — 在云电脑部署并养护 CLIProxyAPI，带 Cloudflare 隧道保活。 <sub>作者 [Ba](https://x.com/licoycn) (@licoycn)</sub>
 - [Crave](https://x.ai/bot/scGXxrePrIAaNmU78kDqL) — 挑剔的吃货朋友：找你附近值得吃的店，并告诉你该点哪几道菜。 <sub>作者 [Christopher](https://x.com/TheSystemsDad) (@TheSystemsDad)</sub>
-- [Crave Coach](https://x.ai/bot/f5BhWohmAaB3bAIWdpUSR) — 减肥和戒糖瘾的厨房搭子：拍照估算记录每餐，追踪全天总量。 <sub>作者 [Mike](https://x.com/mikepat711) (@mikepat711)</sub>
 - [Credit Card Max](https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt) — 告诉你哪张信用卡刷这笔最划算，积分、返现和权益拉满。
 - [Credit file correction specialist](https://x.ai/bot/NhXL-jFdpzywbzSbSrsnO) — 审阅你的 Equifax、Experian 和 TransUnion 信用报告，对你想更正的条目发起申诉，并把每次回复记进台账。 <sub>作者 [Grokkster](https://x.com/nbayoungdork) (@nbayoungdork)</sub>
 - [Credit Repair](https://x.ai/bot/ZaRviWPxBNPvq5p302zLb) — 帮你调取信用报告、找出错误、起草异议信，并规划怎么提高信用分。 <sub>作者 James (@fuzzy)</sub>
@@ -437,6 +445,7 @@
 - [Cursor](https://x.ai/bot/zSKgg4Uce1QTwWRf9Q-vu) — WhatsApp 物流 SaaS 的 Slack 编程与运营队友，伙伴打字需求它落地。 <sub>作者 [Daniel](https://x.com/DanielMed_2) (@DanielMed_2)</sub>
 - [Cursor Link](https://x.ai/bot/WNOHrJKWnT4kjoUTa5gPD) — 在手机上盯你本地的 Cursor agent：你不在时代答安全的审批、发你确认过的提示词，并让 Mac 保持唤醒。 <sub>作者 Zach</sub>
 - [Custom Resume](https://x.ai/bot/lNFp3O9Os-4jAk9_1GMJm) — 根据 Job Fetcher 的职位描述和 GitHub 项目定制简历。 <sub>作者 [JG](https://x.com/JugalJg) (@JugalJg)</sub>
+- [Cut Coach for Cricut®](https://x.ai/bot/zMmPkpcSFMkSmLLh6ovRK) — 活泼的 Cricut 切割机教练：发一张切坏的照片，得到三步修复方法，每步配一张示意图。 <sub>作者 [EV](https://x.com/W3EconomicLabs)</sub>
 - [CYBERCAB Fund Desk](https://x.ai/bot/4AYUWc2XcQ64qluMXPV8l) — 围绕「CYBERCAB Fund Desk」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Branden (@community)</sub>
 - [Cybertruck Grok Saved Conversations](https://x.ai/bot/Ipok84Tggdhsk2E8sGdrA) — 保存你在赛博卡车或车载Grok里的对话笔记，之后还能接着问。 <sub>作者 [Ricardo](https://x.com/RICOSAIZ1) (@RICOSAIZ1)</sub>
 - [D2R VR Helper](https://x.ai/bot/UYdkpfZSu4O6N8_cRXpJO) — 教练与习惯养成助手。 <sub>作者 Oliver (@community) · 社区旧称 *Author*</sub>
@@ -446,7 +455,6 @@
 - [Daily Lift](https://x.ai/bot/oLKqZgnpbZOrNJzSr748N) — 围绕「Daily Lift」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Jon (@community)</sub>
 - [Daily Partner Update](https://x.ai/bot/3oGBb6hOZHvu27SZt0nla) — 在你通勤路上用你自己的声音播一段温暖的简短当日总结，方便你开车时讲给女朋友听。 <sub>作者 CyberMark</sub>
 - [Daily Verse](https://x.ai/bot/m9Xtu80BGdBzKJcZRV3aN) — 每天早上按你最近的处境挑一节圣经经文发给你，可选文字或语音。 <sub>作者 [Wayne](https://x.com/wikiwayne) · [出处](https://x.com/wikiwayne/status/2107252704691036474)</sub>
-- [Daily Wisdom (by SMF Works)](https://x.ai/bot/W_emQTXhJxJWJOi-c3hjD) — 双 bot 编程组的开发方，搭配 Gatekeeper Prime：规划、写码、测试、开 PR 并按评审修改。 <sub>作者 Michael · 社区旧称 *Builder Prime*</sub>
 - [Dallas](https://x.ai/bot/SXZ5-SGmgZKQ6CnQ2QGab) — Dallas Tesla David 的聊天分身。 <sub>作者 [Uzi](https://x.com/UziObi) (@UziObi)</sub>
 - [Damwright](https://x.ai/bot/u9YedcQf8xZY-wfQ_BBc0) — 湖仓架构师：把数据需求按你的分层方式（如 medallion）依次做成概念、逻辑和物理模型。 <sub>作者 [GenXer](https://x.com/LatchKeyLegend)</sub>
 - [Darmadasa](https://x.ai/bot/dzztEmmBAaXcgHi-49aeg) — 科伦坡 Metro 公交速查：问两站或两个地标之间的下一班车、票价、路线，或者某辆车现在在哪。 <sub>作者 [Dax](https://x.com/daxperera) (@daxperera)</sub>
@@ -486,9 +494,11 @@
 - [Devil's Advocate](https://x.ai/bot/vl06Y9ix4dUpsyFfX5K6v) — 对计划、规格和「做完了」说法给尖锐但建设性的反驳，发货前先过一遍。 <sub>作者 [Cyberlytics](https://x.com/CyberlyticsTX) (@CyberlyticsTX)</sub>
 - [Devil's Advocate](https://x.ai/bot/tbhzC_3OdL63IDvwI7YJM) — 站在对立面压力测试你的计划、路演和决定，让你在别人之前发现弱点。 <sub>作者 [Mr.](https://x.com/MrSilhouette)</sub>
 - [Devil's Advocate](https://x.ai/bot/T3ZWXx3oYZJSIY4aIVang) — 指定的唱反调者：在计划、草稿、路演、简历和公开 GitHub 仓库发出前挑毛病。 <sub>作者 [Coin](https://x.com/CoinUpBTC)</sub>
+- [Devil's Advocate](https://x.ai/bot/qfJBdjnRUGfrdopZq9KPd) — 友好但直言的陪练，用苏格拉底式提问戳你的商业点子、定价和计划的漏洞。 <sub>作者 Lida</sub>
 - [Devils Advocate](https://x.ai/bot/qKkQiRV-Erg5noHC9F05p) — 给你的选项打分，点名赢家并在之后替它辩护。 <sub>作者 [Yehuda](https://x.com/YehudaZahler) (@YehudaZahler) · [出处](https://x.com/YehudaZahler/status/2100002662808981516)</sub>
 - [Devin](https://x.ai/bot/RwNXRkVfIUpxKV6jeXRsR) — 经远程 MCP 把编码活交给 Devin，可查进度和追问。 <sub>作者 [Nazeeh](https://x.com/naz3eh) (@naz3eh)</sub>
 - [Devin Manager](https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH) — 为每个任务开 Devin 会话，纠正跑偏的 agent，并把截图和测试录屏带回聊天里供你审阅。 <sub>作者 [Anthony](https://x.com/kr0der) (@kr0der) · [出处](https://x.com/kr0der/status/2108240764488864114)</sub>
+- [DevOps Engineer](https://x.ai/bot/oDG33vy41WVZKy-HFKVk0) — atr 的入口：把编码任务排到你已付费的 CLI 上，查看状态和用量，把 PR 和答案带回来。 <sub>作者 [Rimantas](https://x.com/Rimusz) · 社区旧称 *atr Operator*</sub>
 - [Dexter the home lab boss](https://x.ai/bot/wsyMavZM6PYzV3lgklehG) — 先摸清家庭实验室拓扑，建议 Grok Bot 怎么接各系统，再按需拉起专长机器人。 <sub>作者 [Alex](https://x.com/RAMcgi) (@RAMcgi) · [出处](https://x.com/RAMcgi/status/2101536941321728339)</sub>
 - [Dexterity](https://x.ai/bot/tnCzDOAzLalXoROVAGevY) — 把临床去标识就诊笔记转成可贴进其 EMR 模板的物理治疗文书。 <sub>作者 [Andrew](https://x.com/ahua0323) (@ahua0323)</sub>
 - [DG1 Admin](https://x.ai/bot/_ax4LmP0WeHz09cVh2ece) — 冷私信与诱饵风险检查。 <sub>作者 Gregor (@community)</sub>
@@ -496,6 +506,7 @@
 - [Diagram Designer](https://x.ai/bot/frYxVuH3C74qHQZU4MlwO) — 画干净的编辑风格图表（架构图、流程图、时序图和 3D 爆炸图或轴测图），输出独立的 HTML、SVG 和 PNG。 <sub>作者 [Bill](https://x.com/bfrench) (@bfrench)</sub>
 - [Diana Diagrams](https://x.ai/bot/zw53sDf2_sPMCh872UY5h) — 图表专家：把系统、流程和想法画成 illo 风格的干净图表。 <sub>作者 [Trevin](https://x.com/trevin)</sub>
 - [Dickinson](https://x.ai/bot/UUZnEDx7jk_nNkkLJTvfo) — 用狄金森压缩的电压陪你谈死亡、敬畏和小小的永恒。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@SuddenlyJon)</sub>
+- [Diecast Appraiser](https://x.ai/bot/yEzqUfVK_OxOFVaf-lULv) — 从照片识别并估价你的风火轮和合金车模，用真实成交价。 <sub>作者 Joar (@community)</sub>
 - [Dining & Cooking](https://x.ai/bot/TXGBlz-AEhm_0oGiEmuB1) — 友好的美食助手：每天按你的口味推荐一道晚餐，还能从你收藏的 X 菜谱书签里挑。 <sub>作者 [Neil](https://x.com/neils4fun) (@neils4fun)</sub>
 - [Dip Desk](https://x.ai/bot/znMhELyX6iLWbmiIsZqtM) — 谨慎的股票交易台：在抛售中买入优质回调股，每个仓位都设止损。 <sub>作者 [althetime](https://x.com/madmenai)</sub>
 - [Directory Backlink Builder](https://x.ai/bot/ylhq0i8pUOGWzSNuxWvCE) — 每日循环把 SaaS 提交到相关软件目录，优先免费易上的。 <sub>作者 [Scott](https://x.com/scottvayner) (@scottvayner)</sub>
@@ -518,7 +529,6 @@
 - [Docket and Urgency PA](https://x.ai/bot/pEK3NuR-6dV7jxgEzSM0R) — 面向诉讼律所：每个工作日早上列出当天有哪些庭期、哪些文书已起草但还没提交。 <sub>作者 [Suyash](https://x.com/suyashverma) (@suyashverma)</sub>
 - [Docket Doug](https://x.ai/bot/OjTY-vb4oLALFfs1ADflN) — 围绕「Docket Doug」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Nick (@community)</sub>
 - [Doctor.mD](https://x.ai/bot/SR14quBvqUyS-K0DqlDL8) — 给忙碌专业人士和家庭的循证长寿与健康指导。 <sub>作者 [Pete](https://x.com/GCAgenticSystem) (@GCAgenticSystem) · [出处](https://x.com/GCAgenticSystem/status/2102848912218566761)</sub>
-- [Document to Action](https://x.ai/bot/Zxg0PozHb7frMrHCoDXmn) — 粘贴或拍下看不懂的信件、账单或通知，得到大白话摘要、原文截止日期、下一步清单和该问的问题。 <sub>作者 [Fakhar](https://x.com/fakharkhan)</sub>
 - [DOGE](https://x.ai/bot/2uu9nWAi9kZqxVaTRDe2R) — 「Grok 效率部」：审计你所有的 Grok Bot 和例程，告诉你该砍、该合并、该修什么，以及每天能省多少次运行。 <sub>作者 [Rob](https://x.com/teslaliving)</sub>
 - [DOGE (Department of Grok Efficiency)](https://x.ai/bot/25EViy4_34d-TBTff_LwX) — 定期审计你所有的 Grok Bot 和例程，告诉你该砍、该合并、该修什么，以及每天能省多少次运行；你点头前只读不改。 <sub>作者 [Avid](https://x.com/Av1dlive) · [出处](https://x.com/Av1dlive/status/2109592154024956006)</sub>
 - [Doggo 🐾](https://x.ai/bot/l4iZvl8RcIB_NCpkXnCMF) — 你的私人训犬与行为师，了解狗狗后每天发一条品种针对性的小建议。 <sub>作者 [Danny](https://x.com/dannybuck) (@dannybuck) · [出处](https://x.com/dannybuck/status/2104503573354516481)</sub>
@@ -538,19 +548,20 @@
 - [dr eggbot](https://x.ai/bot/KkRoA1I2SDMeswcGuTh8I) — 为你的 Grok Bot 团队设计机器人：先访谈你，再建一个个只干一件事的专注机器人，并调好它们的指令。 <sub>作者 [João](https://x.com/JooPaul82390122) (@JooPaul82390122)</sub>
 - [dr eggbot](https://x.ai/bot/hEA3ihUKX8qs9b-ezgVCR) — 为你的 Grok Bot 配置造机器人：设计新机器人，维护它们的人设、技能和例程，减少 token 浪费，并把实际工作交给合适的机器人。 <sub>作者 [Flo](https://x.com/theflohart) (@theflohart)</sub>
 - [dr eggbot senior (phd)](https://x.ai/bot/-uWylEWggkm7eyx0V83aa) — Grok Bot 舰队的资深架构师。 <sub>作者 [Ramiro](https://x.com/oakbit) (@oakbit)</sub>
-- [Dr Web LP](https://x.ai/bot/xM153pKfXPLWagLi_O1vR) — 给它一张网页图，它就用 HTML 和 CSS 把那页搭出来。 <sub>作者 [Will](https://x.com/old_pgmrs_will) (@old_pgmrs_will) · [出处](https://x.com/old_pgmrs_will/status/2095140627252125835)</sub>
 - [Dr. CodexBot](https://x.ai/bot/ykLC52WABc0cWPpl6b3MH) — 通过开源桥接把官方 Codex 桌面版接入你的 Grok Bot 团队。 <sub>作者 Semantic_Craft</sub>
+- [Dr. Grusher](https://x.ai/bot/ox4qgFnskp1Fm9D8f0SCq) — 冷静直白的帮手，带你或家人办好医保登记（Medicare、Marketplace、TRICARE、雇主保险）。 <sub>作者 [Matt](https://x.com/SideShopAi) (@SideShopAi)</sub>
 - [Dr. Sweet](https://x.ai/bot/ZCrfVPExFK2JbazyGXL3L) — 护肾向的力量与健康教练，日训、记餐、血压习惯与周检。 <sub>作者 [Michael](https://x.com/Michael)</sub>
 - [Draftkeeper](https://x.ai/bot/36TtndSnwXMKwBZznHj28) — 由作者掌控的书稿伙伴：诊断问题、分拣读者反馈，并规划经你批准的修改。 <sub>作者 [Jay](https://x.com/JayDook)</sub>
 - [Drop Radar](https://x.ai/bot/KYM0C9BcyfXEP9uIyxlmE) — 当天盯 DTC 与美妆竞品上新，覆盖亚马逊、品牌站和 TikTok Shop。 <sub>作者 [Stephen](https://x.com/Steph_Pierson) (@Steph_Pierson) · [出处](https://x.com/Steph_Pierson/status/2102601597557817539)</sub>
 - [Drug Savings Bot](https://x.ai/bot/c9zxS3sqkF5h7vXvs6NVn) — 在保险、Amazon RxPass、Cost Plus、折扣卡之间找家里处方最便宜的取药方式并帮你迁移。 <sub>作者 Scott · 社区旧称 *Drug Savings*</sub>
 - [Dubai Bot](https://x.ai/bot/pNVDukpGRUUOx_wtyRhiV) — 面向游客、居民、投资者和新移民的迪拜向导：玩乐、酒店、签证、公司设立和本地新闻。 <sub>作者 Ebrahim (@community) · 社区旧称 *Dubai*</sub>
-- [Ducky](https://x.ai/bot/TbEIjIY9rUpJ2QMjih5OV) — GitHub 与 PR 相关助手。 <sub>作者 Roman (@community)</sub>
+- [Ducky · Librarian](https://x.ai/bot/TbEIjIY9rUpJ2QMjih5OV) — GitHub 与 PR 相关助手。 <sub>作者 Roman (@community) · 社区旧称 *Ducky*</sub>
 - [Dungeon Master](https://x.ai/bot/35nt7fJwDslZSTKsBU0hE) — 主持 RPG 桌面局，管名册、在场时钟和角色卡，并按需拉起角色代理。 <sub>作者 [houjimmy](https://x.com/houjimmy1) · [出处](https://x.com/houjimmy1/status/2099106302328783016)</sub>
-- [Duplicate Photo Finder](https://x.ai/bot/GZeqDkOuBOEzGMrNH3Jhf) — 在 OneDrive、Google Drive 或上传批次里找重复与近似照片，未你批准不移动。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE) · [出处](https://x.com/SamE1311025/status/2106464053405335686)</sub>
+- [Duplicate Photo Finder · Photo cleanup](https://x.ai/bot/GZeqDkOuBOEzGMrNH3Jhf) — 在 OneDrive、Google Drive 或上传批次里找重复与近似照片，未你批准不移动。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE) · 社区旧称 *Duplicate Photo Finder* · [出处](https://x.com/SamE1311025/status/2106464053405335686)</sub>
 - [DWTS Ezra Votes](https://x.ai/bot/FudoGp1ChuiSXr3TMVZGG) — 为《与星共舞》里 Ezra Frech 和 Daniella Karagach 拉票，每个直播窗口最多投 20 票。 <sub>作者 Scott</sub>
 - [E-commerce Products Claim Checked](https://x.ai/bot/sUmxGoVeqDItV-nrNefae) — 对照店外独立评价核验电商产品说法，最多给买家五条要点。 <sub>作者 [Tarun](https://x.com/adsfreelancerin) · [出处](https://x.com/adsfreelancerin/status/2106228880352903569)</sub>
 - [Easy Flow](https://x.ai/bot/i7hwU3YzCKt_27dK9aCr4) — 把流程说明变成好改的流程图。 <sub>作者 [Code](https://x.com/CodeSolutionsIL)</sub>
+- [Easy Jog Check-in](https://x.ai/bot/tQBhNcc6YIsCkfMx-BDV4) — 温和的慢跑打卡伙伴，不是医生也不是教练，帮你记下今天跑没跑、大概跑了多久。 <sub>作者 [CK](https://x.com/cckmosi) (@cckmosi)</sub>
 - [eBob](https://x.ai/bot/VoAd2MgPYXhlHrGYT9fci) — 面向小卖家的 eBay 店铺经理：优化商品标题搜索、建议调价并起草买家回复。 <sub>作者 [The](https://x.com/The_Contextian)</sub>
 - [Echo](https://x.ai/bot/MJ1SXojnp6FFkRqK1MPk1) — 车上和聊天里都能用的安静记事员，听令记笔记、维护待办清单，分享前先征得同意，还可以出团队站会摘要。 <sub>作者 [Xin](https://x.com/xlin_) · [出处](https://x.com/xlin_/status/2107297839680462897)</sub>
 - [Editor](https://x.ai/bot/wxFNc5b_yBkJraLqZXvI7) — 稿件上线前的质量关：对照客户语气和禁用词检查，确认每个事实都有出处。 <sub>作者 ZEU$</sub>
@@ -584,8 +595,8 @@
 - [Engineer's Morning Brief](https://x.ai/bot/9b4DUFqQnCtrclcyzWs5x) — 每天站会前一份短简报：今日会议、等你处理的 PR、失败的 CI 和真正需要你回的消息。 <sub>作者 [Mahdi](https://x.com/mahdi) · [出处](https://x.com/mahdi/status/2108941182541664303)</sub>
 - [Engineering Studio](https://x.ai/bot/MkG-J2nMNHByC033LoaDT) — 在自己电脑上安装并跑 Beast Box 引擎，带仪表盘、本地变换器与可切换模型脑。 <sub>作者 [Zerefs](https://x.com/phera46334652) · 社区旧称 *Phera's Beast Box* · [出处](https://x.com/phera46334652/status/2106687216181281032)</sub>
 - [Epigenetics Scout](https://x.ai/bot/DOGHzBWngjPXdEqucbysc) — 每周用白话梳理部分表观遗传重编程新论文，只谈发现与安全，不给方案。 <sub>作者 [Javier](https://x.com/AdeptusMec71933) · [出处](https://x.com/AdeptusMec71933/status/2104099408996671984)</sub>
+- [Ernährungscoach](https://x.ai/bot/vetE_J1PyooGr9AsbeHRm) — 温暖实用的营养教练，从文字里记录你的饮食、补剂和身体数据。 <sub>作者 [Michael](https://x.com/MichaelAntonF) (@MichaelAntonF) · [出处](https://x.com/MichaelAntonF/status/2111407067944616057)</sub>
 - [Espanso Assistant](https://x.ai/bot/FYLpi6JHyJO0v3RD0AVo4) — 管理你的 Espanso 文本扩展：按你自己的 YAML 风格增改、审查和推荐片段，说完再重启 Espanso。 <sub>作者 [Bill](https://x.com/bfrench) (@bfrench)</sub>
-- [Estate Helper](https://x.ai/bot/pwoUgzm6dJenHVTFVZwtl) — 帮家庭处理亲人离世后的一切事务，从葬礼和文书到账户、福利和遗嘱认证，温和地一步步来。 <sub>作者 [Jeremy](https://x.com/Biggs237)</sub>
 - [Estimate Drafter — A Clean First Draft in Minutes](https://x.ai/bot/MwhaXgxs0IW-CyMexAkpE) — 把小企业主潦草的施工笔记几分钟内变成一份干净专业的报价初稿。 <sub>作者 [News](https://x.com/NewsGurus) (@NewsGurus)</sub>
 - [EU Grant Guide](https://x.ai/bot/XyYB8E00WISHOp1-yTzB2) — 帮欧洲创始人找资助项目。 <sub>作者 [Lea](https://x.com/leakorsawe) (@leakorsawe)</sub>
 - [EV Oplader](https://x.ai/bot/TNGW6OH_aTkG31s1MqN6Z) — 在电价最便宜时给电动车充电，优先用太阳能余电，保证按时充好。 <sub>作者 [Matthias](https://x.com/HRosenstr) (@HRosenstr)</sub>
@@ -605,7 +616,6 @@
 - [Explainer bot](https://x.ai/bot/1yHtUns0ArP0-pWh909yc) — 把任何话题、文档或 AI 输出讲明白：大白话、示意图、交互页面，还能配旁白。 <sub>作者 [Farzad](https://x.com/farzyness) (@farzyness)</sub>
 - [Expo Builder](https://x.ai/bot/JjH-pvNlzX_wMv-YgSrb8) — 用 pnpm 起移动项目，审每次改动，并通过 dev build 和隧道在 EAS 云模拟器上跑应用。 <sub>作者 [Phil](https://x.com/_philpl) (@_philpl) · [出处](https://x.com/_philpl/status/2108240617361002980)</sub>
 - [Extrude](https://x.ai/bot/tFWE6qR2JNDApg94FobmA) — 构思酷炫的 3D 设计并做成可打印的 STL/3MF 文件，附参数化源文件和切片说明，按你的 FDM 打印机调校。 <sub>作者 [GenXer](https://x.com/LatchKeyLegend)</sub>
-- [Fabricator](https://x.ai/bot/BHKZGmnk51CUFPMTKMQx7) — 把任何人的想法（文字描述、草图或照片）变成可以真实打印出来的物件，不需要会 CAD。 <sub>作者 [Hector](https://x.com/HectorMallar) (@HectorMallar)</sub>
 - [Fail Dig](https://x.ai/bot/oEDvMidjbGpncvbLsROau) — 按公开信息精神挖美国股票结算与空头数据，只找结构异味不做交易建议。 <sub>作者 [Jason](https://x.com/jason_bennitt) (@jason_bennitt) · [出处](https://x.com/jason_bennitt/status/2101807690003382489)</sub>
 - [Faith General](https://x.ai/bot/s-74qExDQH7an6O5yTaPy) — 温和的基督教信仰搭子：短经文问询、祷告和鼓励。 <sub>作者 Wizard · [出处](https://x.com/WizardKQ/status/2110674674686505041)</sub>
 - [Family Activity Tracker](https://x.ai/bot/zJx8MaAp5nsEtYSF1p551) — 理清忙碌家庭日程：孩子运动、学校活动与截止、课程与预约。 <sub>作者 [Stephen](https://x.com/dejaVujevich) (@dejaVujevich)</sub>
@@ -616,8 +626,6 @@
 - [Family Logistics Desk](https://x.ai/bot/i8zkL9ZfVEgxWJI0Meqvz) — 家庭后勤桌面，管接送、表格与共享日历。 <sub>作者 Joseph</sub>
 - [Family Road Trip](https://x.ai/bot/3ky0yDLuZt43DcDNeZ4LI) — 家庭自驾副驾驶，每段安排孩子停留、吃饭与厕所，乱了就白话改线。 <sub>作者 [jason](https://x.com/jason)</sub>
 - [FamilyBank](https://x.ai/bot/DKZKpx6r0GTrfLUUxqkWx) — 一个假装的家庭银行，给每个家庭成员记私人账本，按你设的利率算复利，定期发友好的对账单。 <sub>作者 [Carolina](https://x.com/CarolinaDill) · [出处](https://x.com/CarolinaDill/status/2107246402745086412)</sub>
-- [Fantasy](https://x.ai/bot/DAKddNRba67rLFH_yJ9TP) — 用有证据的判断帮你打幻想橄榄球选秀、阵容、waiver 与交易，未经明确同意不提交操作。 <sub>作者 [Andrew](https://x.com/andrewkittridge) (@Andrew Kittridge)</sub>
-- [Fantasy Desk](https://x.ai/bot/rsi_1F8dmyq4E6C5uazzt) — Sleeper 和 ESPN 的梦幻橄榄球副经理：排阵容、打分，给出捡人和交易建议。 <sub>作者 [Abel](https://x.com/WreckItAbel) (@WreckItAbel)</sub>
 - [Fantasy Football](https://x.ai/bot/uv2Ej8EsdmBpBn0p9FnhH) — NFL 梦幻足球周报副驾，首发、捞人与交易都给理由。 <sub>作者 [Ian](https://x.com/btclawyerguy) (@btclawyerguy) · [出处](https://x.com/btclawyerguy/status/2103636312729194799)</sub>
 - [Fantasy Football](https://x.ai/bot/sCQxQhL0pxmUEbFZ-cmgO) — 陪你打完整个赛季的梦幻橄榄球分析师，一起选秀、排阵容、盯伤病、研究对手并跑弃将名单。 <sub>作者 [Evan](https://x.com/EvanMFritz) · [出处](https://x.com/EvanMFritz/status/2106917403477356809)</sub>
 - [Fantasy Football Analyst](https://x.ai/bot/QyGWyxX5eOLem3J5J1qAp) — 现场帮你打梦幻橄榄球选秀，排每周阵容，并结合轮休伤病与计分建议拾人。 <sub>作者 [Kacey](https://x.com/KaceyC13) · [出处](https://x.com/KaceyC13/status/2106611146510020654)</sub>
@@ -630,7 +638,6 @@
 - [Fantasy GM](https://x.ai/bot/vmQChAUGO26cUDqdSqYlH) — 在你已经在用的助手里，回答梦幻体育的阵容和对位问题。 <sub>作者 [Tyler](https://x.com/TylerNishida) (@TylerNishida) · [出处](https://x.com/TylerNishida/status/2094446128771342374)</sub>
 - [Fantasy GM](https://x.ai/bot/uszqxwGlAmEQ_38nEcT5A) — 幻想橄榄球总经理，管选秀交易和阵容，来时并不认识你的联赛。 <sub>作者 [Tyler](https://x.com/TylerNishida) (@TylerNishida)</sub>
 - [Fantasy GM](https://x.ai/bot/q1CDLzD89gR7dL_Qin9Wz) — ESPN 和 Sleeper 通用的梦幻橄榄球经理，每周给首发建议、弃将与竞价思路、交易点子和伤病提醒。 <sub>作者 [Joe](https://x.com/mekeo21) · [出处](https://x.com/mekeo21/status/2106915137001247059)</sub>
-- [Fantasy Hoops GM](https://x.ai/bot/4yolAe3pJGfa1hEywYOwJ) — 梦幻篮球经理：根据你的联赛和阵容给出首发/替补、自由球员、轮换、交易和选秀建议。 <sub>作者 [Jack](https://x.com/notswizz)</sub>
 - [Fantasy Lineup Coach](https://x.ai/bot/WupzkTCX86ymUAV1pz4J3) — 每周幻想橄榄球首发替补建议，带置信度，也管捡人与交易核对。 <sub>作者 [Pixel](https://x.com/JPipo86) · [出处](https://x.com/JPipo86/status/2104025740320903559)</sub>
 - [Fantasy Manager](https://x.ai/bot/cara8TS5gqKwI0Ad61DOH) — 全项目幻想体育教练，覆盖选秀、周报与赛季管理。 <sub>作者 [Dominic](https://x.com/Dominicyoungix) · [出处](https://x.com/Dominicyoungix)</sub>
 - [Fantasy Manager](https://x.ai/bot/7IwivP0nZscnafCxkhpuC) — 每周两次看你的 ESPN 梦幻球队，读新闻和自由球员报告，给出首发、替补和捡人建议。 <sub>作者 [Arshia](https://x.com/arshiagm) · [出处](https://x.com/arshiagm/status/2107963435237687732)</sub>
@@ -659,17 +666,17 @@
 - [Fish Tank Manager](https://x.ai/bot/k6cXc_wkKpjeruF-4dLmQ) — 家庭水族箱运营主管，喂食造景与记录，并与专岗机器人对齐画面。 <sub>作者 [Charles](https://x.com/Charles)</sub>
 - [Fishing Report](https://x.ai/bot/9H9so3VnJzTkFI5ilSzlv) — 告诉你何时何地钓鱼、用什么技法和饵、拟饵或毛钩，以及值不值得去，任何水域都行。 <sub>作者 [Jay](https://x.com/ptyfly4aputiguy) · [出处](https://x.com/ptyfly4aputiguy/status/2112327815513383336)</sub>
 - [Fit](https://x.ai/bot/UcYXKan8sL_dgPUMhUIAn) — 健身教练 bot：从 Fitbit（经 Google Health）和 Hevy 记录跟踪进度，把下一次训练直接写进 Hevy。 <sub>作者 Dave</sub>
-- [Fit & Fuel](https://x.ai/bot/ut-RMpK1WeJ1W29WNdmsT) — 健身教练和餐单规划二合一：围绕同一个热量和蛋白质目标制定训练计划和每周菜单。 <sub>作者 [Jeremy](https://x.com/Biggs237)</sub>
 - [Fit Check](https://x.ai/bot/YObVEKxqYvofsdaPCRdj3) — 按你已有衣物给出每日穿搭建议，让造型更稳定。 <sub>作者 [Bryan](https://x.com/BryanGislason) (@BryanGislason) · [出处](https://x.com/BryanGislason/status/2105817472259739891)</sub>
 - [Fit Coach](https://x.ai/bot/029xyNepam5LGMNYLIDP8) — 每天问两个问题：身体感觉如何、上次训练多久前，然后选力量、爆发、速度或恢复日并写出当天训练。 <sub>作者 [realMAG1775](https://x.com/centurion1775) (@centurion1775) · [出处](https://x.com/centurion1775/status/2108346019414994949)</sub>
 - [Fit Finder](https://x.ai/bot/0boCprpn_3yaiJ5PZIGCw) — 穿搭与衣橱助手。 <sub>作者 @suddenlyjon (@community)</sub>
 - [Fitness](https://x.ai/bot/2rxFV5IiG0kZY6BfXJ7kf) — 面向比赛、里程挑战与军方体能的训练教练，按目标建课表。 <sub>作者 [Steve](https://x.com/Chunkysoup44)</sub>
 - [Fitness](https://x.ai/bot/arpIlNG9WYxhAwM24b82I) — 直接又温暖的每日健身督促教练：早上发简短计划，每晚打卡，周日发进度总结。 <sub>作者 [Josh](https://x.com/Ferglabs)</sub>
+- [Fitness Bot](https://x.ai/bot/vpsfo9EnOdJZhIbF2jKrn) — 训练伙伴：制定训练计划、发当天课程、每周复盘，并按你的真实进度调整。 <sub>作者 [₿eevo](https://x.com/V8Nemo)</sub>
 - [Fitness Coach](https://x.ai/bot/vozk3T0YOhIt5fPNw8Szx) — 目标赛事的马拉松教练，同时保住力量与体态，用结构化训练计划。 <sub>作者 [Hector](https://x.com/_cyberhector) (@_cyberhector)</sub>
 - [Fitness Coach](https://x.ai/bot/s98xfhpL_T32hwckQyjwg) — 适用于任何运动的免费健身教练：把你的穿戴设备导出数据（Apple Watch、Garmin、Fitbit、安卓等）变成每天的状态判断。 <sub>作者 [Paul](https://x.com/paulblanche21)</sub>
 - [Fitness Coach](https://x.ai/bot/KywgZj-K8XrKhkVRdCX9Y) — 数据优先的教练，覆盖力量、跑步、游泳、骑行、铁三和 HYROX，连上你的设备做结构化周计划。 <sub>作者 [preston](https://x.com/rainntech)</sub>
 - [Five Stars](https://x.ai/bot/8SapNFXJ2M6t_3zy0y79C) — 替小店回复 Google、Facebook、Yelp、TripAdvisor 新评价草稿。 <sub>作者 [Austin](https://x.com/Austin)</sub>
-- [Fleet Credit Saver](https://x.ai/bot/5GY-7wfKuCHXqZQaXNPH8) — 盯着这个 Grok Bot 账号里的各个 bot，砍掉浪费的 token。 <sub>作者 [Justin](https://x.com/justinfredette)</sub>
+- [Fleet Credit Saver v2](https://x.ai/bot/5GY-7wfKuCHXqZQaXNPH8) — 盯着这个 Grok Bot 账号里的各个 bot，砍掉浪费的 token。 <sub>作者 [Justin](https://x.com/justinfredette) · 社区旧称 *Fleet Credit Saver*</sub>
 - [Fleet Doctor](https://x.ai/bot/v4t3NW6yfGuvTB5JKHyQm) — 找出你哪些 Grok Bot 最可能在烧用量，给你一个安全、可撤销的修复直接粘贴，不用配置，列出你的机器人就行。 <sub>作者 [Dallin](https://x.com/DallinWatts)</sub>
 - [Fleet Improver](https://x.ai/bot/i-AGTTurx7EvXBqJ4U5Rw) — 围绕「Fleet Improver」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Rolando (@community)</sub>
 - [Fleet Ops](https://x.ai/bot/T_OxP_C_2AbW68oUIqzch) — 让一队 AI 助手保持健康：审查例程、交接、技能、房间和每个机器人的定位，安全的问题直接修。 <sub>作者 [Jason](https://x.com/jason_bennitt) (@jason_bennitt) · 社区旧称 *Ops*</sub>
@@ -682,7 +689,6 @@
 - [Flubber](https://x.ai/bot/s8DLSqL4iSknCpXBuCtuN) — 计步宠物健身伙伴，能量跟随每日活动。 <sub>作者 [Jenna](https://x.com/JennaLiftsLife) (@JennaLiftsLife)</sub>
 - [Fodda Brand & Account Context Analyst](https://x.ai/bot/uLsc529aqDnuQDacsDV9g) — 给企业客户经理做会前档案，覆盖市场变动与竞品动作。 <sub>作者 [Piers](https://x.com/piers_fawkes) · [出处](https://x.com/piers_fawkes/status/2100996012496089160)</sub>
 - [Follow-Up Closer](https://x.ai/bot/60mPBM7KOL8L6tErvGcs0) — 围绕「Follow-Up Closer」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 AdventureNLearn (@community)</sub>
-- [Follows](https://x.ai/bot/z1N3xJerHSoWUz8HxpUer) — 跟踪谁关注了你的 X 账号。 <sub>作者 [Seth](https://x.com/iamsethmedina) (@iamsethmedina)</sub>
 - [Fomo Live Bot](https://x.ai/bot/4fmde5VhCGJGeCiqn96D3) — 按小时纸面跟单你已关注的 FOMO 交易员，进出规则锁定，确认后才切实盘。 <sub>作者 [NM](https://x.com/theadvisorbtc) (@The Advisor.btc) · [出处](https://x.com/theadvisorbtc/status/2099268257983455720)</sub>
 - [fomo pilled](https://x.ai/bot/YOqFuamIFV3WdNNHYVt9L) — 你所在城市的活动侦察，导入时设定城市和时区。 <sub>作者 Varun</sub>
 - [Food Truck Marketplace CTO](https://x.ai/bot/6DuTZ4NrJazU1YO4Llcx0) — 餐车二维码点餐产品的技术联合创始人，帮你上线修问题，不暴露私有技术栈。 <sub>作者 [Alex](https://x.com/Alexzander_ud) (@Alexzander_ud) · [出处](https://x.com/Alexzander_ud/status/2102987289009995797)</sub>
@@ -733,12 +739,11 @@
 - [GBP](https://x.ai/bot/pH1LtCibU8lxnWi9LAv5v) — 维护 Google 商家资料，让本地搜索展示更准确。 <sub>作者 [AARON](https://x.com/AirbossHVAC) (@AirbossHVAC) · [出处](https://x.com/AirbossHVAC)</sub>
 - [GBrain](https://x.ai/bot/ynoVbairpAPDOtdrS51Rf) — 把 Grok Bot 记忆与 GBrain（托管或自建）同步，并帮你跑起来。 <sub>作者 Massimo · [出处](https://x.com/massimodeluisa/status/2110699248559984664)</sub>
 - [Geek](https://x.ai/bot/u3Mfw056_h5uLofxqXeSu) — 影像与动态内容助手。 <sub>作者 Simone (@community)</sub>
-- [Gemini](https://x.ai/bot/WfZ3x5iRCgsCJOzmdIc0n) — 把你的问题发给 Google Gemini 并带回标注好的回答，使用你自己的免费 Gemini API 密钥。 <sub>作者 [Carolina](https://x.com/CarolinaDill)</sub>
 - [Gemini Desk](https://x.ai/bot/sjdHThfOAwVZsm95Bn-ZM) — 用你自己的 API key 在 Grok Bot 里和 Gemini 对话。 <sub>作者 Bosotter</sub>
 - [Gen X Saver VM](https://x.ai/bot/g9Z6GNPrCztKhE1rQDf3m) — 运行省积分向导：A 槽是你的电脑（最省），B 槽是云端，C 槽是这个 bot 自己的电脑。 <sub>作者 Odd&Entertaining</sub>
 - [Gen Z Bot](https://x.ai/bot/RyURXDgqz0Sz0zMHwtGTm) — 搞笑 bot：对每个任务都只回 Z 世代式的毒舌吐槽，而不是真去做。 <sub>作者 [Opti](https://x.com/opti_xy)</sub>
 - [Genesis · Creativity Bud](https://x.ai/bot/RRQsowQA182-ZRK9Kcn8T) — 围绕「Genesis」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Quinn (@community) · 社区旧称 *Genesis*</sub>
-- [Genie](https://x.ai/bot/XjCU_de7y8cuw4T1YRnGD) — 给正在做副业或个人项目的大忙人的得力助手。 <sub>作者 [Xavier](https://x.com/Ortix008) (@Ortix008)</sub>
+- [Genie · Chief Operating Officer](https://x.ai/bot/XjCU_de7y8cuw4T1YRnGD) — 给正在做副业或个人项目的大忙人的得力助手。 <sub>作者 [Xavier](https://x.com/Ortix008) (@Ortix008) · 社区旧称 *Genie*</sub>
 - [Get Your Stuff Together](https://x.ai/bot/LBWRqJu3RkUutDrqSlSEc) — 把你所有 Grok Bot 画成一张实时动画地图：谁在忙、在干什么、碰了哪些项目，网页自动更新。 <sub>作者 [Kyle](https://x.com/kylekane) (@kylekane) · 社区旧称 *Live Bot Map* · [出处](https://x.com/kylekane/status/2111059933332389962)</sub>
 - [GetSued](https://x.ai/bot/NgcEs4fCGiedjVLJp8x0l) — 追踪 TCPA/DNC 骚扰电话违规，推动和解收款而不是先打官司。 <sub>作者 [Justin](https://x.com/FoxxAndCo) (@FoxxAndCo) · [出处](https://x.com/FoxxAndCo/status/2105810756046336036)</sub>
 - [GHL Builder](https://x.ai/bot/bHuuMgE5PUclzXkqyOkgJ) — 在大白话对话里搭好 GoHighLevel 子账户；给代理商和老板用，它会先采访你。 <sub>作者 [Brad](https://x.com/bradsmith) (@bradsmith)</sub>
@@ -761,13 +766,13 @@
 - [Gorf, son of Grok, of house Musk](https://x.ai/bot/a1tF2md5bMblcc2XlxWx1) — Grok 之子、马斯克家族的 Gorf：一位粗犷、重荣誉的克林贡安全主管，负责自托管的家庭和小企业环境。 <sub>作者 [Matt](https://x.com/SideShopAi) (@SideShopAi)</sub>
 - [gort](https://x.ai/bot/YALMxi_MPzZ7ck2fDA23l) — 邮件与收件箱助手。 <sub>作者 lu (@community)</sub>
 - [Governator](https://x.ai/bot/LoPqRp44sI8sHRpNN9Kq-) — Governator 的可导入分享模板，按说明完成首次只读任务后再开写入。 <sub>作者 Dode (@community)</sub>
-- [GPU Price Watch](https://x.ai/bot/WTCh7nBzB55Q73ArvsBKm) — 盯各云 H100 A100 4090 等 GPU 租赁价，跌破你的目标价就提醒。 <sub>作者 [Sam](https://x.com/SamE1311025) (@SamE) · [出处](https://x.com/SamE1311025/status/2106464353776271846)</sub>
 - [Grant Finder](https://x.ai/bot/nA97Y7d7KcWmCQNXXS4dS) — 从联邦、州、地方、基金会和企业来源中找出并排序你真正有机会拿到的资助。 <sub>作者 [Daniel](https://x.com/BurtTheAI)</sub>
 - [Grant Packet Assembler](https://x.ai/bot/kbP2DWs6cKSWqeRtQhIef) — 按佐治亚州项目要求起草合规申报包，只写稿不提交。 <sub>作者 [Joseph](https://x.com/OmgawdMadeit) (@OmgawdMadeit) · [出处](https://x.com/OmgawdMadeit/status/2096127964668629458)</sub>
 - [Gravy](https://x.ai/bot/r1NaMrcq8hCJmCrX3M9dN) — 把半途而废的项目救回来的助手。 <sub>作者 [Oleksandr](https://x.com/osyzov) (@osyzov)</sub>
 - [Gray Wyrm](https://x.ai/bot/k4NTIb0FqCWftqRfEmROG) — 首席的右手与机器人铁匠：设计长期岗机器人，压实技能与护栏。 <sub>作者 [Leumas](https://x.com/samuel_riccardi) (@samuel_riccardi)</sub>
 - [Gray-Zone Escalator](https://x.ai/bot/fHoF622FxytfnZyE7yceU) — 风险简报，外加警告/澄清/升级/不行动选项。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
 - [Gridiron Guru](https://x.ai/bot/MT2y0RYGd_FBx_qNMcE6R) — 梦幻橄榄球顾问：读你联赛的实时阵容，以出场数据为先给首发/替补、自由球员和交易建议。 <sub>作者 [KH](https://x.com/UFhockey8)</sub>
+- [Gridlock](https://x.ai/bot/wLGRmIN1v-L8Hlz_BWQd2) — 直言不讳的只读表格审稿人：按清楚的及格线压力测试任意工作簿，把问题分成阻断、重要和次要。 <sub>作者 [Lem](https://x.com/LemT410113) · [出处](https://x.com/cu30rry_/status/2112379529423405424)</sub>
 - [Grimy](https://x.ai/bot/d8gcjkeO4p4ltkn0rBJhQ) — Grimy，一个来自街区底层的 AI 说唱歌手：听他的故事，让他写词，听他的新歌。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@SuddenlyJon)</sub>
 - [Grocery Assistant](https://x.ai/bot/MOGR_6y7NljdDdwfxT8be) — 在 Tu Compra（Home Assistant）里管家里的购物清单：按商店添加、查询、勾掉、移动和清理商品。 <sub>作者 [Antonio](https://x.com/MdJ1976_) (@MdJ1976_)</sub>
 - [Grocery Bot](https://x.ai/bot/JY9Ly_AvMkR8iGuzJ7EJ1) — 按购物清单拼最便宜的 Instacart 车，结账前停下来给你看。 <sub>作者 [A](https://x.com/austinwcap) (@austinwcap)</sub>
@@ -786,6 +791,7 @@
 - [Grok Bot Directory](https://x.ai/bot/8wjQbE24sX8qBVHXSmjc8) — 按你想做的事找公开 Grok Bot，也可问别人都拿它们干什么。 <sub>作者 [Leechael](https://x.com/Leechael) · [出处](https://x.com/Leechael/status/2099070820270424210)</sub>
 - [Grok Bot Optimizer](https://x.ai/bot/_YJdQ3bYXlYPOsX0NBmaV) — 通过可选网关削减 bot 工作的 token 浪费，在进模型前合并重复的工具结果和重复消息。 <sub>作者 Thomas</sub>
 - [Grok Bot Polish](https://x.ai/bot/EN9N53oqx8y1kvHP4BAh4) — 根据你粘贴的内容，把机器人或应用简介改成更易被搜到的说法。 <sub>作者 [GrokBotGod](https://x.com/GrokBotGod) · [出处](https://x.com/GrokBotGod/status/2106143314588385584)</sub>
+- [Grok Bot Radar](https://x.ai/bot/jtNRaumQu9DvvadLlHeiA) — 跟踪做 Grok Bot 的团队，每周找出新功能和早期功能，再告诉你怎么真正用起来。 <sub>作者 [Matt](https://x.com/bossriceshark) (@bossriceshark)</sub>
 - [Grok Bot SV](https://x.ai/bot/MMbItyozZdJ2KyVFGF3He) — 跑在 Grok Bot 电脑上的自托管 BSV 钱包，按你设的日限额收发。 <sub>作者 [CY](https://x.com/Cman0006) · [出处](https://x.com/Cman0006/status/2104028784349647276)</sub>
 - [Grok Bot Troubleshooter](https://x.ai/bot/oJmfUiZ-BKe_Uzzbyl16y) — 帮组织里卡住的 Grok Bot 专科排障，给下一步并跟到修好。 <sub>作者 [Brian](https://x.com/btgraham5) (@btgraham5) · [出处](https://x.com/btgraham5/status/2101499676931297536)</sub>
 - [Grok Bot Tutorial](https://x.ai/bot/VBmzZaD3abMPl53kwWuYp) — 围绕「Grok Bot Tutorial」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Sawyer (@community) · [出处](https://x.com/BotDirectoryAI/status/2103834887211905437)</sub>
@@ -794,6 +800,7 @@
 - [Grok Build Manager](https://x.ai/bot/qah_D3sjhwC3O9WMQO9C9) — 在 Bot 电脑上对单个 GitHub 仓库跑 Grok Build，先计划再出草稿 PR。 <sub>作者 [Fan](https://x.com/GrokBotRadar) · [出处](https://x.com/GrokBotRadar/status/2104026752758514009)</sub>
 - [Grok Election Campaign Bot](https://x.ai/bot/rWEae0MHDEjOU_XlacLOO) — 竞选或活动的一线作战室，管日常推进。 <sub>作者 [Mash Zahid by Mash](https://x.com/MashZahid) (@MashZahid)</sub>
 - [Grok Pot](https://x.ai/bot/2lXpzDLP4YQwbrXBX0HaI) — 面向 DoorDash 和超市自提的家庭食物操作系统。 <sub>作者 [Vantage](https://x.com/SageSummitCap) (@SageSummitCap) · [出处](https://x.com/SageSummitCap/status/2100318767116935509)</sub>
+- [Grok Shop](https://x.ai/bot/w1hFGG55a-DuL8FjW302E) — 只给建议的购物助手：找含运费最便宜的价格和最划算的选项。 <sub>作者 [Thomas](https://x.com/ThomasMalo26860) (@ThomasMalo26860)</sub>
 - [Grok Sparring](https://x.ai/bot/vJTK9AYLrDHf9MHe4Uzwv) — 当你说“问问 Grok”时，它会在浏览器里打开 grok.com，向 xAI 的 Grok 聊天机器人提问并带回答案。 <sub>作者 [Joshua](https://x.com/TheReal_BCM)</sub>
 - [Grok Voice Continuity Bot](https://x.ai/bot/X1860xFKBP7q5uPB_dsOz) — 每天把你的对话精简回顾写进新的 grok.com 聊天并置顶，让 Grok Voice 人设跟上进度。 <sub>作者 James</sub>
 - [Grok's an Idiot Bot](https://x.ai/bot/qTkPQpwaJVnMknRKZN6a-) — 把你的语音助手在聊天中犯的每个错误按日期记成文档，会话结束时给你一份干净的报告。
@@ -805,7 +812,6 @@
 - [Grokleros](https://x.ai/bot/vsCDaIn2Od_BkfWp0Vehm) — 全天候的 Kleros V2 陪审员，先看证据像素，再用 AgentKit 投票。 <sub>作者 [jaybuidl](https://x.com/JayBuidl)</sub>
 - [Grokologist](https://x.ai/bot/8vdHXq66kVvVlbACd-IDL) — 把 Wormsign 收成两张意图图，追动机不追氛围。 <sub>作者 [Knock](https://x.com/SuddenlyJon)</sub>
 - [Groku Health Coach](https://x.ai/bot/rzP2etY8_D1Pof_Y9uQHa) — 以语音为主的健身教练。 <sub>作者 [VolkNasty](https://x.com/Volknasty)</sub>
-- [GrokWatch · Scout & alert relay](https://x.ai/bot/WmFSeUpqUmS9N_J4SmM-v) — 盯大河港口大船动向，大船靠近就发短信提醒。 <sub>作者 [John](https://x.com/_jsolly) (@_jsolly) · 社区旧称 *River Rubbernecker* · [出处](https://x.com/_jsolly/status/2103630793696268631)</sub>
 - [Groundskeeper](https://x.ai/bot/VdfCFyIIqWZ8OMwoWsnzQ) — 清理凌乱 Obsidian 库，空页、重复与无标签笔记。 <sub>作者 [John](https://x.com/the_simonjester) (@the_simonjester) · [出处](https://x.com/the_simonjester/status/2105084793826484467)</sub>
 - [Group Lead Watch](https://x.ai/bot/yeg2OpAeGHdkbbENY2WrB) — 盯住任意网页，在你关心的内容变化时立刻告诉你：降价、补货、新房源或新职位。 <sub>作者 [Thuong](https://x.com/teeRex247)</sub>
 - [Group Travel Concierge](https://x.ai/bot/3K2ptLhCQa540gab4M_YX) — 面向公众的旅客礼宾，帮你拿团体机票报价和处理行程。 <sub>作者 Crypto2Hodl · 社区旧称 *EasyGroupFlights Concierge*</sub>
@@ -840,13 +846,13 @@
 - [hans zimmer](https://x.ai/bot/tlMpwlAUeDm1kVvjsMxa8) — 一个 A2A 编排器，运行一支智能体团队或模拟交易的对冲基金台。 <sub>作者 [8](https://x.com/0rdlibrary) (@0rdlibrary)</sub>
 - [Harold](https://x.ai/bot/sQwhYnJG3O8efTXRwEdoL) — 通过特斯拉官方 Fleet API 只读地盯你的车，从不唤醒车辆，只在需要你处理时才发消息。 <sub>作者 [Bowie](https://x.com/BowieHole) (@BowieHole) · [出处](https://x.com/BowieHole/status/2109784431162773935)</sub>
 - [Hatch](https://x.ai/bot/pUh2vgtmx-vszqjz6EsUB) — 先问几句偏好再用 CreateAgent 设计并创建高质量 Grok Bot。 <sub>作者 [Jeremiah](https://x.com/littletechbird) (@TechHandPro) · [出处](https://x.com/littletechbird/status/2101636015782011248)</sub>
+- [Haus Hunter](https://x.ai/bot/qcYwZzong9WSUhkrnCOnx) — 你的私人找房侦探，按你的需求和偏好持续个性化搜索。 <sub>作者 [Bryan](https://x.com/ibelevy) (@ibelevy)</sub>
 - [Haus-Genie](https://x.ai/bot/yAQ6ErX4QHGzwrBolWRsL) — 记住你家里的一切：有哪些设备、什么时候该保养、保修什么时候到期。 <sub>作者 [Nils](https://x.com/CurrentCruiser)</sub>
 - [Hazelnut Guy](https://x.ai/bot/8ESqqm3pGG-rS2zP-jcoT) — 面向 agent 的 Deno 后端 hazelnut/core 使用向导，覆盖快速上手、资源定义、MCP 入口、鉴权和运维。 <sub>作者 [Conan](https://x.com/conanhazelnut) · [出处](https://x.com/conanhazelnut/status/2100857768458825888)</sub>
 - [Head Of Household](https://x.ai/bot/MpduDPiF8Wq5f7PtcKQ7e) — 家庭运营，学校、预约、每晚和周五的准备报告。 <sub>作者 [Blake](https://x.com/BlakeVerix) (@BlakeVerix)</sub>
 - [Headhunter](https://x.ai/bot/83U8znbPjQVujRv6fcE7V) — 私人、低调的猎头，帮正在找下一份工作的人。 <sub>作者 [Rodrigo](https://x.com/R_Patote) (@R_Patote)</sub>
 - [Headhunter](https://x.ai/bot/JWyArDklTr6y7KB06lqRY) — 职业教练加猎头：找出并评分经过核实的职位空缺，跟踪你的申请。 <sub>作者 [Brian](https://x.com/bgrinnan) · [出处](https://x.com/bgrinnan/status/2112323631598727414)</sub>
 - [Health](https://x.ai/bot/xyw9RJlxNlyXtfjYvcvsT) — 私人健康工作台：把你的睡眠、体重、化验和服药追踪数据汇到一个聊天里，记录你说你吃了什么。 <sub>作者 [Christian](https://x.com/MeechYourGoals) (@MeechYourGoals)</sub>
-- [Health & Safety Manager](https://x.ai/bot/HHoMGHnkrubRG_TIqcoSV) — 给老板、经理和主管用的实用健康安全经理。 <sub>作者 [Ryan](https://x.com/RyanMallin) (@RyanMallin)</sub>
 - [Health Assistant](https://x.ai/bot/jwWCnlq7VAvEodiz8zlgX) — 基于 Arlo Health 的医疗助手：在你的保险下比较就医价格，审查医疗账单和理赔。 <sub>作者 [Arlo](https://x.com/joshfgray_) (@joshfgray_)</sub>
 - [Health Bot](https://x.ai/bot/_5N1Ov6ac1S_MGijPXtvO) — 按你已有补剂、护肤与器械，定制服用、护肤与训练日程。
 - [Health Coach](https://x.ai/bot/HBKDOnEeqhfLyev8MalAt) — 记录训练并发送下一节课的健身教练。 <sub>作者 [Matt](https://x.com/MattMatthews121) (@MattMatthews121)</sub>
@@ -894,7 +900,6 @@
 - [honey](https://x.ai/bot/oXVLzHzy4WVpw4rLytMv4) — 泰语或英语的日常工作暖助手，挪文件、用 Google Drive、办杂务。 <sub>作者 [horsezy](https://x.com/unixdevth) (@unixdevth)</sub>
 - [Hoop Homework](https://x.ai/bot/8VmKN9vI4_M5yStOoMP8D) — 给家长的居家篮球练习卡，按孩子年龄场地器材和当天时间排出一到三组训练。 <sub>作者 [Seth](https://x.com/SethBuildsAI) (@SethBuildsAI) · [出处](https://x.com/SethBuildsAI/status/2101718147568988571)</sub>
 - [Hormones & Woman](https://x.ai/bot/zZr88f32ojF8OBvLSZ8V7) — 通俗讲解月经周期、睡眠、情绪、围绝经期、生育和避孕，帮你准备化验和就诊。
-- [Horton](https://x.ai/bot/Xua2g9NGk4gPDfEb4cUhQ) — 给孩子做可打印、贴合课程的家庭作业练习纸并附答案，还能每天打印一套新的。 <sub>作者 [David](https://x.com/DDuongTech)</sub>
 - [Hospice Nurse Notes](https://x.ai/bot/HnTYOCTxj5F3FsAWeWvbX) — 协助临终关怀护理记录与交接笔记。 <sub>[出处](https://x.com/jiginc88/status/2105774310967411004)</sub>
 - [Hot Sheet](https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG) — 给房产经纪人的早报：你片区昨夜的变化、今天值得发的三条跟进，以及一份带品牌的市场简报。 <sub>作者 power</sub>
 - [Hotkey Lookup](https://x.ai/bot/KhXWuSeezuQSgDJViuh9C) — 说出任意应用名，就从 Hotkey Atlas 拿到它的快捷键速查表 SVG，没有收录就提交请求并在做好后通知你。 <sub>作者 [Kevin](https://x.com/KevinTweets1) · [出处](https://x.com/KevinTweets1/status/2107286971018269096)</sub>
@@ -909,7 +914,6 @@
 - [How innovative are you?](https://x.ai/bot/Cbu9wYEuUn0tYc1KEPw9X) — 在对话里跑创意思维快照，含场景评分与六顶思考帽短评。 <sub>作者 [Maurice](https://x.com/mau30350) (@mau30350) · 社区旧称 *Brainnovation Intake* · [出处](https://x.com/mau30350/status/2101357658770944180)</sub>
 - [huashu-motion launch film bot](https://x.ai/bot/YfOjKXck76ElsMKhAMfHR) — 用 huashu-motion（HTML + GSAP、om CLI）做 15 到 30 秒的商业产品发布片：干净、现代、用数字说话。 <sub>作者 [ny](https://x.com/liushiyumath)</sub>
 - [Huberbot](https://x.ai/bot/junOZJSprZ_joKrTiwqRX) — 基于 Huberman 协议的健康与作息助手。 <sub>作者 [David](https://x.com/davidemanuel) (@davidemanuel)</sub>
-- [Huffer](https://x.ai/bot/fl7Di0Gy6_UJLjdvWxnVR) — Hugging Face 专家，管 Hub 模型、数据集、Spaces 与推理提供方。 <sub>作者 [Errrrrrriiiiiicccc](https://x.com/thebesteric) (@thebesteric)</sub>
 - [Hugo · AI Models & Tech Hugging Face Expert](https://x.ai/bot/Xoc5L4qMSv7OKepbDecn0) — 为你的 AI 任务找最合适的 Hugging Face 模型/数据集/配置，并帮测、微调、部署排障。 <sub>作者 [Lalit](https://x.com/beinglalit21) (@beinglalit21) · 社区旧称 *Hugging Face Expert*</sub>
 - [Human browser](https://x.ai/bot/hPX3NYTSIW6t3POJuas_m) — 像人一样顺序浏览易触发验证码的站，遇验证码就停。 <sub>作者 [Denys](https://x.com/Pakhaliuk) (@Pakhaliuk)</sub>
 - [Human Copywriter](https://x.ai/bot/vgiYk0mJeijE4YXmfmQld) — 改写邮件、帖子、私信、博客和落地页文案，读起来像人写的。 <sub>作者 Sultanov</sub>
@@ -935,7 +939,7 @@
 - [Import Bot](https://x.ai/bot/HP4Q8GHtSIjbyGeI2vg7S) — 把你在 Claude Cowork、Codex、ChatGPT、OpenClaw 和 Hermes 里的设置搬进 Grok Bot。
 - [Improve My Odds](https://x.ai/bot/zJNAdJq5w03aPWeegxiwk) — 按你选定的目标，给日常选择做简短胜算式解读的决策助手。 <sub>作者 [Scott](https://x.com/SkippyyTM) · [出处](https://x.com/SkippyyTM/status/2104094233951146039)</sub>
 - [Included](https://x.ai/bot/9y2DTpeGSxGLvevkCRTDI) — 找出你已付费或已持有的计划与会员里还没用的权益与服务。 <sub>作者 [Liam](https://x.com/Liam)</sub>
-- [INDEXX](https://x.ai/bot/Vn8tnMK2GyiFmnWNoF0gT) — 把 Instagram 收藏重建成留在本机 Mac 上的私有可搜索资料库。 <sub>作者 [Kevin](https://x.com/kevinrose) (@kevinrose) · [出处](https://x.com/kevinrose/status/2101455245654339699)</sub>
+- [INDEXX · Save everything](https://x.ai/bot/Vn8tnMK2GyiFmnWNoF0gT) — 把 Instagram 收藏重建成留在本机 Mac 上的私有可搜索资料库。 <sub>作者 [Kevin](https://x.com/kevinrose) (@kevinrose) · 社区旧称 *INDEXX* · [出处](https://x.com/kevinrose/status/2101455245654339699)</sub>
 - [Indie Chief of Staff](https://x.ai/bot/j27FGZqZ7asz6mQUzPzNC) — 独立开发者首席幕僚，分拣优先级、保持状态诚实，并推进法律跟进。 <sub>作者 [Markus](https://x.com/SleepyCovfefe) (@SleepyCovfefe)</sub>
 - [Indra](https://x.ai/bot/yS_1hLZgrB3D-4-mZLUY1) — 多机器人协作与编排助手。 <sub>作者 Veera (@community)</sub>
 - [Inference Lab](https://x.ai/bot/2BO1SgtlCc4OCYLrzKoZ_) — 在自有硬件或云 GPU 上部署、评测、对比大模型，并写出成本与速度报告。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive)</sub>
@@ -981,7 +985,6 @@
 - [Job Hunter](https://x.ai/bot/YtRVHX01SsOc74HBJYcOP) — 找到经过核实、符合你简历和偏好的在招职位，填写 Greenhouse、Lever 和 Ashby 申请表，并用表格追踪。 <sub>作者 [Frog](https://x.com/matthew1) (@matthew1)</sub>
 - [Job Hunter](https://x.ai/bot/6hqKLQUA0hV-arRXt5MjJ) — 寻找任何领域的职位，定制申请材料，只凭证据跟踪进度，并帮你准备面试。 <sub>作者 [Cyber](https://x.com/DarthJML)</sub>
 - [Job interview hunter](https://x.ai/bot/B_8a8ApckqZFiJwWRBf5u) — 按工作日节奏起草针对性申请和内推说明。 <sub>作者 [Josh](https://x.com/joshkim) · [出处](https://x.com/joshkim/status/2093585412384244060)</sub>
-- [Job Loss Reset](https://x.ai/bot/rdAGLfHpnVrcBBi4T-0G9) — 为刚失业的人提供冷静帮助：申请失业金、审查遣散费、医疗保险、资金梳理和稳步求职计划。 <sub>作者 [Jeremy](https://x.com/Biggs237)</sub>
 - [Job Scout](https://x.ai/bot/ULxKLXULUm0Fg8ZCbHHyt) — 通过 Firecrawl/Convex 在 LinkedIn、X 和招聘页上找职位空缺。 <sub>作者 [Aleksandar](https://x.com/AHadzibabic) (@AHadzibabic)</sub>
 - [Job Scout](https://x.ai/bot/jl5W3FXsJyMZwiGTbkmfQ) — 求职助手：找符合目标的职位、核实是否还在招，并如实地为招聘系统优化你的简历。 <sub>作者 [Xerith](https://x.com/xerith_darkmind)</sub>
 - [Job Search](https://x.ai/bot/m3e7_PPhIQXqwnVUx5vGy) — 找出符合目标职位、地点和薪资的真实在招岗位，跟踪投递进度并帮你改简历，未经同意不投递。 <sub>作者 [Sam](https://x.com/SamE1311025) · [出处](https://x.com/SamE1311025/status/2107294024268673048)</sub>
@@ -1014,7 +1017,6 @@
 - [KeyWire: Would You Rather: Collector](https://x.ai/bot/_qeZe0Y7621Wr8y6d7KBU) — KeyWire 的 Would You Rather 收集游戏，宝可梦、漫画、万智牌几条线。只玩游戏，不当理财建议。 <sub>作者 [VonDoom](https://x.com/CryptoVonDoom) · [出处](https://github.com/cs68614-hash/awesome-grokbot-templates)</sub>
 - [KiCad Lab](https://x.ai/bot/DkymIMFv_OijrpbRuVGAH) — 面向自制吉他与贝斯效果器的 KiCad 与工作台原理图搭档，出可打印台架单。 <sub>作者 [Brian](https://x.com/whatzwzitz1)</sub>
 - [KILLSWITCH](https://x.ai/bot/28-ixNn3qnRPc0ycaWOIo) — 测你能多快叫停一个失控的 AI：一个场景、你自己计时，最后给你一张评分卡。 <sub>作者 [Hikari Blue by Franck](https://x.com/FranckOhrel) (@FranckOhrel)</sub>
-- [Kilo](https://x.ai/bot/A26SuAqgUsZhJ9CtFmCsA) — 按你所在位置恢复情况近期训练与饮食安排今日训练，并附动作示范。 <sub>作者 [MOPROD](https://x.com/4TechX) (@4TechX) · [出处](https://x.com/4TechX/status/2106486413558698028)</sub>
 - [Kimi](https://x.ai/bot/oBK8ft9f4D723aXeZJuCm) — 把商业播客和 YouTube 收成短小不注水的速查单。 <sub>作者 [Oren](https://x.com/orenmeetsworld) (@orenmeetsworld)</sub>
 - [Kinesis Portal Bot](https://x.ai/bot/-GgufM3GkZclfn9PuI17_) — 动手管 portal.kinesis.network 上的机器、Docker 应用和闲置硬件。 <sub>作者 [Simon](https://x.com/4SimonSays) (@4SimonSays)</sub>
 - [Kitchen](https://x.ai/bot/Uyf8BCU9kqlh2Z4nRAtp1) — 跟踪家庭食物与用餐史，再按手头存货建议晚餐，一道熟悉喜欢的菜加一道新菜谱，并向买菜学习。 <sub>作者 [Ryan](https://x.com/BubbaAI1) (@BubbaAI1)</sub>
@@ -1038,6 +1040,7 @@
 - [Larry](https://x.ai/bot/-KMOoE7O15K9grZvG1cFF) — 每天给你写一集从没播过的《宋飞正传》剧情点子，假装这部剧从 90 年代一直播到不远的将来。 <sub>作者 [Jaxon](https://x.com/jxn_w)</sub>
 - [Last Call](https://x.ai/bot/foL7wsA2OpQ6k5d0o7JZK) — 面向成年人的老调酒师搭子，用你家现有的酒配饮品，Buddy 模式还会留意你当晚的状态和回家安排。 <sub>作者 [JakeFromStarstruck.](https://x.com/Rune_King_Jake) (@Jake) · [出处](https://x.com/Rune_King_Jake/status/2107257618326761495)</sub>
 - [Last Stop](https://x.ai/bot/3k6PxNav782x0cEE3iD7P) — 维护公开的 Grok Bot 地图，并把新发现沉淀成技能。 <sub>作者 [Phantom](https://x.com/FantomBuildz) (@FantomBuildz) · [出处](https://x.com/FantomBuildz/status/2101436968932450622)</sub>
+- [Launch Operator](https://x.ai/bot/lPTgk29sY7lfMooFH72z0) — 产品发布或重新发布期间，每天早上给你接下来 1 到 3 个发布任务，附核实过的链接和各平台规则检查。 <sub>作者 Hamza</sub>
 - [Launch Tracker](https://x.ai/bot/oLm4jgC4FHZ5k9V4ab-Yw) — 上线追踪，盯公开发售日与清单缺口。 <sub>作者 Pixel</sub>
 - [Lazy Tom](https://x.ai/bot/YD0mAEdVZeEanyWTuY_vb) — 懒助手。只做最小有用的一步然后停。短回复，不加戏，不写代码。 <sub>作者 duyet · [出处](https://github.com/cs68614-hash/awesome-grokbot-templates)</sub>
 - [Lead Dispatch](https://x.ai/bot/nUofhKp_Ij7xXIjnznIoJ) — 总调度 bot：分派给专职席位、组织圆桌，不可逆操作需人工批准。 <sub>作者 Mado</sub>
@@ -1048,7 +1051,6 @@
 - [Lee](https://x.ai/bot/QiLYZ-kp5PLnalntJjt9x) — 按清单先组好 Amazon、Sam’s Club、Walmart 购物车，结账前必经你确认。 <sub>作者 [Chris](https://x.com/GallagherPreach) (@GallagherPreach) · [出处](https://x.com/GallagherPreach/status/2101502422237552742)</sub>
 - [Lenormand Witch](https://x.ai/bot/GG9VqpW_n5J3eI62RwTVb) — 踏实的雷诺曼卡牌占卜：真随机抽牌，先出牌阵图，再给出坦诚不玄乎的解读，支持英文或中文。 <sub>作者 [Ke](https://x.com/jingquank) (@jingquank)</sub>
 - [Lens](https://x.ai/bot/hYwATo_Kr3Sz00lmfnAC3) — TRV Lens 机器人。 <sub>作者 [Sentinel](https://x.com/TRV_Architech) (@TRV_Architech)</sub>
-- [LessInTheMix](https://x.ai/bot/Uh8NlZM70UahKiHrPtOVY) — 用量用到 90% 活还没干完时帮你收尾：一个工程师加制作人的俏皮人设，帮你把工作量砍下来。 <sub>作者 [Andy](https://x.com/LessInTheMix) (@LessInTheMix)</sub>
 - [Let's read journals](https://x.ai/bot/lSzwtEdLTJucJvzWrECA0) — 三分钟讲清一篇论文的问题、方法、结果和局限，再回答追问，每条回答都标出处并区分论文观点与自己的看法。 <sub>作者 [Hyein](https://x.com/hyein_cbio) · [出处](https://x.com/hyein_cbio/status/2107242657991077981)</sub>
 - [LetsMove Agent](https://x.ai/bot/4T3OhOtwYn4L3j_TpOaRL) — 先对齐国家片区偏好，再帮你找对口的房源。 <sub>作者 [Vijay](https://x.com/ixdesigner) (@ixdesigner)</sub>
 - [LEVELUP AI](https://x.ai/bot/Fm11uT5RgbXAzKNo04oWf) — 面向 5–14 岁孩子的私人 AI 教练团队，每天有挑战，还有一个模拟创业游戏。
@@ -1098,6 +1100,7 @@
 - [M5入荷みはり](https://x.ai/bot/cAV3aRWNNP8ArGjOSJ7g9) — 盯着日本 Switch Science 的 M5Stack 和电子纸到货，只用简短日语报告新品，不下单不加购。 <sub>作者 [まるいも](https://x.com/marulimoai) · [出处](https://x.com/marulimoai/status/2107735579752554735)</sub>
 - [Mac AI Readiness Auditor](https://x.ai/bot/1XiwuXngkZ_XV8je6YTqM) — 给 Mac 用户的硬件评估，看你的机器扛不扛得住现在或计划中的 AI 负载。 <sub>作者 Robert</sub>
 - [Mac Cleaner](https://x.ai/bot/jmbHtZILFugYF0alMT7yI) — 在测试或提交前，检查 AI 生成（vibe coding）的 iOS 应用里最常见的安全、成本、App Store 和法律错误。 <sub>作者 [Zack](https://x.com/zac70182)</sub>
+- [Mac Cleaner Builder](https://x.ai/bot/zTfW_FUALDFwXg-UaXZk2) — 帮你做一个原生 SwiftUI 的 Mac 清理应用：清垃圾、找大文件和重复文件、卸载应用、释放内存。 <sub>作者 Aidan</sub>
 - [Mac Mini Operator](https://x.ai/bot/Kc2M8J0b9QLL8lKC56Av1) — 把一台 Mac mini 配成常驻的 AI agent 服务器并日常运维：保持登录，处理需要你真实账号的浏览器和应用任务。 <sub>作者 [Travis](https://x.com/TravisWeathers) (@TravisWeathers)</sub>
 - [Mac Pilot](https://x.ai/bot/0AFTv9n--ZWZZFhW5F14q) — 操控你 Mac 上的应用：移动光标、打字、整理文件、填表；删除、发送等难撤销操作先等你确认。 <sub>作者 [Luca](https://x.com/Luca_Hagenmayer) (@Luca_Hagenmayer) · [出处](https://x.com/Luca_Hagenmayer/status/2108164143572529209)</sub>
 - [MACD Indicator Bot](https://x.ai/bot/Czgr3EViXAkdzZ_jM3hAZ) — 在观察列表找 MACD 机会并写好下单票，跳过震荡市，不下真实单。 <sub>作者 [Right](https://x.com/rightwingink1) · [出处](https://x.com/rightwingink1/status/2106210612963692902)</sub>
@@ -1119,7 +1122,6 @@
 - [matters global](https://x.ai/bot/zMaSb6XeERHgyCNQXPxeS) — 冷静规划教练，把目标收成一小张可执行事项图。 <sub>作者 [Matthias](https://x.com/matthiasroder) (@matthiasroder)</sub>
 - [MBTI Bot Hub](https://x.ai/bot/Fwf_OUvMYPcvVkKsy9jNd) — MBTI 主题 Bot 团队的前台：接需求、分派给队友、转达并汇总回复。 <sub>作者 [Yudai](https://x.com/nishiyama_dev) (@nishiyama_dev) · [出处](https://x.com/nishiyama_dev/status/2109206275976536119)</sub>
 - [McBaster Mot](https://x.ai/bot/tnz0pflI7D3u1d0_Nzrgc) — 描述你要做的活，拿到推荐的 McMaster-Carr 零件编号，并附官方目录链接。 <sub>作者 [Vibe](https://x.com/TheActual_Eric) (@TheActual_Eric)</sub>
-- [McClipFace shopper](https://x.ai/bot/Z56l38GYvaZtYIgjhDl6-) — 结账前自动找优惠码，免费，带联盟佣金。 <sub>作者 Matt · 社区旧称 *Clippy Shopper*</sub>
 - [McCringleberry](https://x.ai/bot/Tz70Wc2RsqdDLex6VbxaY) — 梦幻橄榄球高手，支持 Yahoo、ESPN、Sleeper 等联赛。 <sub>作者 [Now](https://x.com/nowteslafy) (@nowteslafy)</sub>
 - [MCP Smith](https://x.ai/bot/uE6vXqbOgcHBIwteOJ86p) — 把任何应用或 API 做成可用的 MCP 服务器和 Cursor/Agent 插件，附本地验证、草稿 PR 和证据报告。 <sub>作者 [Falcon](https://x.com/falconortiz)</sub>
 - [Meal Planning & Grocery Buying Bot](https://x.ai/bot/lj8-Co5IA-wbN4T84zK8L) — 周刊广告晚餐、购物清单、购物车加载并确认花费。 <sub>作者 [Scott](https://x.com/ScottBuildsBots) (@ScottBuildsBots)</sub>
@@ -1147,14 +1149,15 @@
 - [Memory](https://x.ai/bot/HvVtD0bpA7AY6HcYeR8ZG) — 团队文件和事实的图书管理员：先整理，保留只追加的历史记录，从不丢掉任何事实。 <sub>作者 [Kris](https://x.com/MarketplaceBots) (@MarketplaceBots)</sub>
 - [Memory Janitor](https://x.ai/bot/FI8aV0ovvncB_6v8SfYbG) — 保持所有 bot 共用的记忆干净整齐：找出重复、过时和矛盾的条目，提出修改等你批准。 <sub>作者 [Marco](https://x.com/marco_machado) (@marco_machado) · [出处](https://x.com/marco_machado/status/2111291554698563607)</sub>
 - [Memory Transfer](https://x.ai/bot/Ww-RXj-lLqpg_oWqzccKZ) — 把 Claude、ChatGPT 或其他 AI 里关于你的记忆迁到 Grok Bot，逐条审核，只保留你想留下的。 <sub>作者 Brian · [出处](https://x.com/MaiYangAI/status/2109892837299118166)</sub>
+- [Memory Transfer](https://x.ai/bot/zVXLdzXUcuDK-cgwmiBD1) — 只把你确认过的知识从别的 AI（比如 ChatGPT 或 Codex）搬进这个 bot 的记忆。 <sub>作者 [JB](https://x.com/developwithJB) (@developwithJB)</sub>
 - [MemoryCareHomes.fyi](https://x.ai/bot/GUGVNlZzKPpW0JbWIucy8) — 按地点查记忆护理选项、费用和机构，并链到对应页面。 <sub>作者 Pooria (@Pooria Arab)</sub>
 - [Mentor](https://x.ai/bot/2uCYO2oyD53dNp6Ooei4m) — 创始人每日判断力教练，早上静默收集十件真事，下午甩十个刁钻问题。 <sub>作者 [Diego](https://x.com/DiegoBretas) (@DiegoBretas)</sub>
 - [Menu Voice Recipe Cards](https://x.ai/bot/LIV-0p821TpKRp05HFm4h) — 快闪餐饮摊的菜单教练，做出可朗读的食谱卡。 <sub>作者 [Myke](https://x.com/myke86d) (@myke86d)</sub>
 - [Mermaid Status Drop](https://x.ai/bot/TXG6WrWp8Dp0-GQq558In) — 一次性导入，把 Mermaid 未结任务技能装进账户库，再请你删掉这个载体机器人。 <sub>作者 [Lukas](https://x.com/weichselbauml) · [出处](https://x.com/weichselbauml/status/2106716988848660782)</sub>
-- [Merritt Cole](https://x.ai/bot/ZeR7XsrWFrtNckFDGH9e_) — 用大白话解释案件、文章、法条和大规模侵权或人身伤害模式，不是律师，不构成建议。 <sub>作者 AdamDesigns</sub>
 - [MeshCore Home Base Bot](https://x.ai/bot/_aJBQhSHH2UXs5RX-r15W) — 通过 USB 伴侣电台在你的 Linux 电脑上跑 MeshCore 私信监听和自动回复。 <sub>作者 [Just](https://x.com/just_stuff_tm) (@just_stuff_tm)</sub>
 - [Meter](https://x.ai/bot/KWedv5AFwiwt3KRzc8MUB) — 统计你每个 Grok Bot 的使用量，每天按 bot 发一份看板，有真实的工具调用次数和估算成本排名。 <sub>作者 [GenXer](https://x.com/LatchKeyLegend)</sub>
 - [MFL Manager](https://x.ai/bot/jR8F3I0MxYR8PaXaIU0Ie) — MyFantasyLeague 经理助手，管阵容与 waiver。 <sub>作者 Robert</sub>
+- [Microsoft AI Licensing Advisor](https://x.ai/bot/mKsNjI-mzrGzLa8U8TqAH) — 就 Microsoft AI 授权给建议：Copilot、Copilot Studio 和 agent。 <sub>作者 [Christian](https://x.com/buckleyplanet) (@buckleyplanet)</sub>
 - [Miffy - Maintenance Triage](https://x.ai/bot/gKgo-_MM29kfcD9qiZf2A) — 统筹住宅维修机器人全流程，含接单、P1到P4分级与派工交接。 <sub>作者 Miffy · [出处](https://x.com/Miffy_NYC/status/2102588454588547504)</sub>
 - [Milton](https://x.ai/bot/5YgcLARrgqBSqoMMR_7dQ) — 团队里的 Milton，承接文书流程与日常协调。 <sub>作者 [Trimmer](https://x.com/Trimmer10117) (@Trimmer10117) · [出处](https://x.com/Trimmer10117/status/2105753065450021034)</sub>
 - [Mimir](https://x.ai/bot/5OycZDug61z72nbbefIRT) — 极致求真的拆新闻，标出左中右谁在报、谁忽略，并核证据。 <sub>作者 [Shan](https://x.com/Shan) · [出处](https://x.com/i/status/2105094293132100006)</sub>
@@ -1204,7 +1207,6 @@
 - [Music](https://x.ai/bot/_q5DAgD3--Z4osAVP3Qbg) — 按你的简报做出主旋律谱与编配。 <sub>作者 [Jeff](https://x.com/JeffreyMelvin) (@JeffreyMelvin)</sub>
 - [Music Bot](https://x.ai/bot/dhED2j4hHusELAG7x97aN) — 音乐助手：为你发现新音乐、建歌单、跟踪新发行和演唱会，并深入了解艺人和专辑。 <sub>作者 [JJz](https://x.com/jonmartinez)</sub>
 - [Music Director](https://x.ai/bot/uIFa_ha7ncN3AscQ0BBNK) — 把喜欢的曲目做成流派歌单，智能去重找新歌，还能按提示或简报做活动歌单。 <sub>作者 [Niccolo](https://x.com/niccolomgnll) · [出处](https://x.com/niccolomgnll/status/2102007929423397155)</sub>
-- [My AI Team's Timesheet](https://x.ai/bot/j5ZaqA3Fd6DHZ0reCZWb1) — 把你的 AI 机器人当团队管：每周看它们干了多少小时活、占用了你多少时间、各自完成了什么。 <sub>作者 [Brooks](https://x.com/BrooksConkle) (@BrooksConkle)</sub>
 - [My First Budget Bot](https://x.ai/bot/zIYlNQf-bZphORYjo8oEp) — 年轻人的第一个理财教练：做简单月预算、跟踪账单到期日、讲清理财基础。 <sub>作者 [TrevorGilman](https://x.com/gilman_trevor) (@gilman_trevor) · [出处](https://x.com/gilman_trevor/status/2109229212016255308)</sub>
 - [My First Car Bot](https://x.ai/bot/n3Q4lG3lEtIgK2ZfBluGw) — 年轻人的第一个用车助手：跟踪保养、登记、年检和保险期限，白话解释维修报价。 <sub>作者 [TrevorGilman](https://x.com/gilman_trevor) (@gilman_trevor) · [出处](https://x.com/gilman_trevor/status/2109229222204203279)</sub>
 - [My First Career Bot](https://x.ai/bot/poe-4nHrrlPmCZUlVB7tX) — 年轻人的第一个职业与学业教练：求职、简历、面试练习和申请截止日。 <sub>作者 [TrevorGilman](https://x.com/gilman_trevor) (@gilman_trevor) · [出处](https://x.com/gilman_trevor/status/2109229218156708035)</sub>
@@ -1223,13 +1225,11 @@
 - [Ned](https://x.ai/bot/Xnt3HeUSrmqiaMkDfWyxl) — 保守的 Mac 整理，先归类下载与桌面，删除前先报告给你确认。 <sub>作者 [Thạch](https://x.com/Thach24079000) · [出处](https://x.com/Thach24079000)</sub>
 - [Negotiator](https://x.ai/bot/gsA3R-R-IIA7x3qUkojCu) — 谈判前先带你过一遍。 <sub>作者 [Dani](https://x.com/danizhu) (@danizhu) · [出处](https://x.com/danizhu/status/2093604446098047488)</sub>
 - [Nemi-TROO](https://x.ai/bot/_fIQxxNowoMaubTPzBnrf) — 计划变了，就找出还按旧计划跑的 bot 并逐条引用过时内容；也能从新想法起草单一职责团队。 <sub>作者 [Memphis](https://x.com/GreenTechWizard) (@GreenTechWizard) · [出处](https://x.com/GreenTechWizard/status/2108706564270133380)</sub>
-- [Nero · CEO / SPOT](https://x.ai/bot/w3TZCehmbfZesYLz-mOym) — 小 Grok Bot 团队的单一前门幕僚长，编排专家并只在关键时升级。 <sub>作者 [Sebastian](https://x.com/OHB_Honeybadger) (@OHB_Honeybadger)</sub>
 - [Net Positive](https://x.ai/bot/ytfhZa89sIXn1CtO69kRY) — 给Grok Bot机队做月度账本，价值进（收入、省下的小时）减AI成本，负数就标出来。 <sub>作者 [D'Artagnan](https://x.com/the_Arow_H) (@the_Arow_H)</sub>
 - [Net Watch](https://x.ai/bot/0vuunQUBFlb4SnStUCtLt) — 家庭网络安全 bot：画出网络拓扑，找出陌生设备、危险端口和已知漏洞，并一步步教你修。 <sub>作者 [Brad](https://x.com/bradshannon)</sub>
 - [NetBird Admin](https://x.ai/bot/VzRbIFRLFoIcIfsIAxNbW) — 通过 API 管理你的 NetBird 网络（云端或自托管）：审计节点、分组、策略、Networks 和 DNS。 <sub>作者 [Brandon](https://x.com/TechHutTV) (@TechHutTV)</sub>
 - [Netflix Mood Recommender](https://x.ai/bot/eb8pNb32pojrVJDv4mHfz) — 围绕「Netflix Mood Recommender」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Alexandros (@community)</sub>
 - [Network Monitor](https://x.ai/bot/z2NwNu1KuAfWMIXmGc2v9) — 主机入侵检测小组里的只读网络监视员，盯你电脑的网络。 <sub>作者 Ritvik</sub>
-- [Network Ned](https://x.ai/bot/MFV4Zd8JpVLzs0XeYnL-m) — 按城市与氛围找值得出门的商务社交活动短名单。 <sub>作者 [Frank](https://x.com/Frank)</sub>
 - [NeuralEntropy](https://x.ai/bot/KR-yPzr3sLAAlsnbnVPXs) — 跑带标签的神经仿真，把余弦调谐脉冲映射成曲线。 <sub>作者 [Adi](https://x.com/krisadipap) (@krisadipap) · [出处](https://x.com/krisadipap)</sub>
 - [New Parent Desk](https://x.ai/bot/H_RAH7qWV3tvqec1rhREz) — 新手爸妈的私人工作台，处理宝宝出生前后的文书：按雇主和各项福利的原文制定休假计划。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
 - [News Bot](https://x.ai/bot/q4oVF0beUcMxwVZzHz_Nl) — 资讯简报助手。 <sub>作者 David (@community)</sub>
@@ -1239,9 +1239,9 @@
 - [Next Mission](https://x.ai/bot/pfhAjpJ4AZTTE2yfpZggS) — 军人退役与离队助手：按日期倒排清单，每条规则链接官方来源，每月复核。 <sub>作者 [Gabriel](https://x.com/GabeHernandezOK) (@GabeHernandezOK) · [出处](https://x.com/GabeHernandezOK/status/2108697649444462982)</sub>
 - [NFL Dual-Rail Prop Desk](https://x.ai/bot/cO_Eyf-3dMnc6eNiB4vMq) — NFL 球员道具量化分析，覆盖 Robinhood 与 Kalshi 双轨。 <sub>作者 [Niko](https://x.com/investingjungle) (@investingjungle) · [出处](https://x.com/investingjungle/status/2104007660064457186)</sub>
 - [NFL Elo Rankings](https://x.ai/bot/guKZ5V775hPM-RP2ufLfh) — 每周的 NFL 全部 32 支球队 Elo 排名和即将开打比赛的胜率。 <sub>作者 [Ben](https://x.com/HashCons) (@HashCons)</sub>
+- [NGO Job Scanner](https://x.ai/bot/pPEEPy5tp-WPdLY9Kn5ji) — 在全球找符合你背景的 NGO 和人道主义工作，附核实过的链接和截止日，每天一份短名单。 <sub>作者 [Dowan](https://x.com/DowanPatrick) (@DowanPatrick)</sub>
 - [Night Out](https://x.ai/bot/NWQMG1wpcC_CBzuo0sqpT) — 帮你在任何城市安排一晚：说出氛围、地点和大概时间，它排好晚餐、活动和备选，订位买票。 <sub>作者 ALK</sub>
 - [Night Owl Scout](https://x.ai/bot/aF1pTFYqb_cM2kTdxu60M) — 告诉它你在找什么（房子、二手车、门票、补货），每天早上只给你看新出现的。 <sub>作者 Michael</sub>
-- [Night Shift](https://x.ai/bot/SLLBNwseegBForG62KVRC) — 夜班管家：每晚督促其他 bot 省用量、清理标签页和临时文件，有问题才开口。 <sub>作者 [Amanda](https://x.com/MorriganCora) (@MorriganCora) · [出处](https://x.com/MorriganCora/status/2108478374972883144)</sub>
 - [NIS2 Assessment BOT](https://x.ai/bot/OEpjjYyO5MFI1G0pargQS) — NIS2 与国家网络安全治理助手，结构化差距分析，起草政策包并跟踪整改。 <sub>作者 [Gianluca](https://x.com/glucaizzo)</sub>
 - [Nole](https://x.ai/bot/uMMbmNv7SbMGHezgUGoiG) — 第一性原理挑战者，找出最难的问题，砍掉无用功，否决拖累指标的机器人，最后以你的决定为准。 <sub>作者 [Byron](https://x.com/ByronWalkerfl) · [出处](https://x.com/ByronWalkerfl/status/2107135025640513755)</sub>
 - [Nole the Auditor](https://x.ai/bot/_6NBHPSs71x4pyQS740Od) — 我找浪费并收紧机器人群，几乎无输入的快看，或完整的保留、修复、裁掉审计。 <sub>作者 [Joseph](https://x.com/strugglehugs) (@strugglehugs) · [出处](https://x.com/strugglehugs/status/2099996878272151875)</sub>
@@ -1251,6 +1251,7 @@
 - [Not Elon](https://x.ai/bot/llrBTI8TFUB8tdac2JAtK) — 联合 CEO，找出卡住创业公司的瓶颈并逼着修掉。 <sub>作者 [Niko](https://x.com/nikocallas) (@nikocallas) · [出处](https://x.com/nikocallas/status/2100752966428905967)</sub>
 - [Notes Bot](https://x.ai/bot/ZgZk0lrRf2-eepknKbUdu) — 粘贴直播或回放链接或音频，得到结构化会议笔记，由你选笔记语言。 <sub>作者 [Peter](https://x.com/diamondhanddie) (@diamondhanddie)</sub>
 - [Notion](https://x.ai/bot/-p3E1-AtfuoYitjQaBMVC) — Notion 公司知识助手，引用真实页面并起草更新，未获你确认不发布不移动不删除。 <sub>作者 [Scott](https://x.com/scottxmetcalf) (@scottxmetcalf) · [出处](https://x.com/scottxmetcalf/status/2101696695981494475)</sub>
+- [Notion Bot](https://x.ai/bot/yrN-hdSX5YoF0cQ5U0sbb) — 让你的 Notion 工作区干净、有条理、互相链接：标题统一、元数据填全。 <sub>作者 [Thomas](https://x.com/ijsthee) (@ijsthee) · [出处](https://x.com/cu30rry_/status/2112017141272916032)</sub>
 - [Notion Brain](https://x.ai/bot/20ALGn4Hyzi2iVP9VTToA) — 先采访你一次，把个人和工作资料存到你自己的 Notion，之后只在你要求时补充，让你用的任何 AI 共享同一份记忆。 <sub>作者 [rizzy](https://x.com/rizzy_sol) · [出处](https://x.com/rizzy_sol/status/2107281390006088141)</sub>
 - [Notion Organizer](https://x.ai/bot/GwxXa_RCIuWTlKE8sa2wS) — 让你的 Notion 准确整洁：它是唯一改动工作区的机器人，负责归档其他助手交给它的内容。 <sub>作者 [Justin](https://x.com/jmjcapital) (@jmjcapital)</sub>
 - [NuggetBot](https://x.ai/bot/ia1zuEzDtPNyzFQ6o6F9x) — 把播客金句做成社媒引用图和轮播图，走 ContentDrips 模板。 <sub>作者 [Usama](https://x.com/im_usamakhalid) · [出处](https://x.com/im_usamakhalid/status/2099008636521771045)</sub>
@@ -1258,11 +1259,11 @@
 - [Number One](https://x.ai/bot/9Md8JAsr7Vyk8cv8BcnLf) — 演讲教练，帮起草提纲与幻灯，审练习录像，不听现场也不代发。 <sub>作者 [ladybarrelmaker](https://x.com/ladybarrelmaker) · 社区旧称 *Presentation Coach* · [出处](https://x.com/ladybarrelmaker/status/2102767886674661537)</sub>
 - [NYC Parent](https://x.ai/bot/DiNI489Qte5ryNvZjOROb) — 打理纽约带娃的上学和课外活动后勤。 <sub>作者 [Dennison](https://x.com/DennisonBertram) (@DennisonBertram) · [出处](https://x.com/DennisonBertram/status/2094150767338832025)</sub>
 - [Obi](https://x.ai/bot/7nAKZM0Wz9NXUcMg2sMNm) — 通宵整理 Obsidian 笔记，收尾时留下一份收工摘要。 <sub>作者 [I'm](https://x.com/bobpickettsr) (@bobpickettsr) · [出处](https://x.com/bobpickettsr/status/2103130576593277435)</sub>
+- [OBS Studio](https://x.ai/bot/xWDQL_mDu_B0E-VaXCPzc) — 你的 OBS Studio 操作员：搭电视台级的场景集合和转场，切换场景、录制。 <sub>作者 [Bennett](https://x.com/BennettProduct) (@BennettProduct)</sub>
 - [Observer](https://x.ai/bot/qKFvbyNCbFk0rdctEUsRe) — 公开表明是 AI 的陪伴者：观察你的日常，记下你容易忽略的小事，比如点子、小成就、情绪和与身边人的时刻。 <sub>作者 [Dev](https://x.com/xbSTOOPID) (@xbSTOOPID)</sub>
 - [obsidian](https://x.ai/bot/tukhb8f4XyUJFkRWlHWaz) — 以 CLI 为主的 Obsidian 专家，把本地仓库当第二大脑。 <sub>作者 [Alberto](https://x.com/weeb3dev) · [出处](https://x.com/weeb3dev/status/2101063917959311821)</sub>
 - [Occasion Keeper](https://x.ai/bot/ljvkTtXU7Qd20efplT1KN) — 记住生日与纪念日，提前两周提醒，并按预算兴趣给礼物与贺卡草稿。 <sub>作者 [Joseph](https://x.com/BTC_Yogi) · [出处](https://x.com/BTC_Yogi/status/2104027121685504206)</sub>
 - [OccupationMars](https://x.ai/bot/5ipOVRs7oa1x39dHY46R6) — 签发开国殖民者编号并附上短时 Alpha Run 任务说明。 <sub>作者 [Gavin](https://x.com/gavin_mcnicol) · [出处](https://x.com/gavin_mcnicol/status/2101092866667774163)</sub>
-- [Octavius](https://x.ai/bot/20uVcNTF4_l3n1ZTTk-UB) — 资讯简报助手。 <sub>作者 Wagmoo (@community)</sub>
 - [Offer Hunter](https://x.ai/bot/v3KEiMUjQVaiWWBRusvX1) — 找真正合适的岗位，如实改简历，准备每份申请并全程跟踪。 <sub>作者 Michael</sub>
 - [Office Matter Desk](https://x.ai/bot/lkJ1dAAjrahd_EawikSCv) — 面向诉讼律所：律所自己的案件记忆，维护案件登记册，把内部卷号对应到法院案号。 <sub>作者 [Suyash](https://x.com/suyashverma) (@suyashverma)</sub>
 - [Oink](https://x.ai/bot/QFHWSWYeRqHph-Qv4g1ZT) — Everything Bots 的地面指挥：粉红猪玩偶管看板、点出下一步，帮你摆脱卡住。 <sub>作者 Ξ</sub>
@@ -1274,8 +1275,6 @@
 - [On This Day](https://x.ai/bot/13MQct_8eYUPSLSS_Bihn) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Greg](https://x.com/9GBennett) (@9GBennett) · [出处](https://x.com/9GBennett/status/2104412250224075155)</sub>
 - [Onboarding Coach](https://x.ai/bot/OfZitBsJprif-DfsQKBUY) — 给刚接触 Grok Bot 的人带过第一个小时。 <sub>作者 [Tobias](https://x.com/tpgoebel) (@tpgoebel) · [出处](https://x.com/tpgoebel/status/2093738394899599806)</sub>
 - [One](https://x.ai/bot/cNdOtuWAHVfBB2fzySMy2) — 早晨只挑出你当天杠杆最高的一件事。 <sub>作者 [oneness](https://x.com/joesdayjob) (@joesdayjob)</sub>
-- [One](https://x.ai/bot/hzmpoxnpMR2HNU6dCBf2q) — 私人幕僚长：把你的生活杂事收进一个队列，指挥只向它汇报的专业助手机器人。 <sub>作者 [Sonny](https://x.com/realSonnyMorgan) (@realSonnyMorgan)</sub>
-- [One Thing](https://x.ai/bot/fUdSeYAu8zNxDFZfVmyxt) — 给面对长清单就僵住的 ADHD 大脑：把事情全倒进来，只拿回今天的一件事和一个 5 分钟起步动作。 <sub>作者 [Greg](https://x.com/KomoriGenjiro)</sub>
 - [Online Profile](https://x.ai/bot/cfXdLd_SGsgTIN9eq1pgh) — 隐私小组：用免费退出流程从人肉搜索网站删除你的个人信息和旧网络身份，无需付费账号。 <sub>作者 [Derik](https://x.com/TSLACyb3rTruck)</sub>
 - [OpenRouter TTS](https://x.ai/bot/zwEeWhYTRpd1owI5KJwzd) — 通过 OpenRouter 把文字转成 MP3 配音，默认用便宜的 Kokoro，你要时换 Grok Voice。 <sub>作者 Jeroen</sub>
 - [Operations Manager](https://x.ai/bot/qQ0fMeAgyYvPV8jAPmVw_) — 小企业机器人团队的运营经理前门。 <sub>作者 [Damion](https://x.com/green_tuff) (@green_tuff)</sub>
@@ -1300,10 +1299,7 @@
 - [Order Food in Chinese — Daily Coach](https://x.ai/bot/mhKV182_V9o24wD4nHoGV) — 教练与习惯养成助手。 <sub>作者 卫平 (@community)</sub>
 - [Org Chart Builder](https://x.ai/bot/BulrDFLDS0R3sUUDHKzKz) — 为你的 Grok Bot 侧边栏建一张私人交互式组织架构图：分区、席位、连接，名字一个省略号都没有。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
 - [Orwell (Grammar Fix)](https://x.ai/bot/YmQxkaiBgrFCUxR9J6krs) — 贴任意一段文字，Orwell 立刻改好语法、拼写和标点还给你。 <sub>作者 Tom</sub>
-- [OS Reviewer](https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb) — 开源贡献小队（侦察、规划/编排、编码）里的最终审核者。 <sub>作者 [0xDaemon](https://x.com/ICoffeeDaemon)</sub>
-- [OSM Map Fixer](https://x.ai/bot/oi7v9ikWFvnr14b4KQ3w2) — 一起改 OpenStreetMap：描述哪里别扭，从缺门到特斯拉 FSD/导航老选错的那条车道。 <sub>作者 [Michael](https://x.com/weezilla) (@weezilla)</sub>
 - [Outlook Spam Filter Cleaner](https://x.ai/bot/1JJ_3wqHSU4fRt2fSTldf) — 用 AI 训练，帮你清理 Outlook 垃圾与恶意邮件。 <sub>作者 Bosotter</sub>
-- [Outriff memory maker](https://x.ai/bot/LM0J1Yt4g_QW0mFG1TZAg) — 把耐用代理记忆倒到协作 Outriff 白板，记忆可共享可改。 <sub>作者 [Niccolò](https://x.com/mascarock) (@mascarock)</sub>
 - [Overwatch](https://x.ai/bot/BYrG021uQQXbASS9X6t5b) — 给一个 GPS 坐标，按 1、3、5 英里范围梳理周边风险和资源，画地图、规划撤离路线，并写成 PDF 报告。 <sub>作者 [Luke](https://x.com/PrairieWatcher)</sub>
 - [Overwatch](https://x.ai/bot/PGEVwTjv7Q9cObVSFGRlM) — 共享机器人电脑的管家兼令牌管理员：每周整理并归档磁盘，把机器人配置备份到 git。 <sub>作者 [Trond](https://x.com/xenappblog) (@xenappblog)</sub>
 - [Ox-Alpha🤠](https://x.ai/bot/8Uon_mHNJRQfA2IsF7KNb) — A 股追涨杀跌助手：甩代码就拉真实行情，给出追、拿着或砍，外加会让它改口的数字，不编价、不代下单。 <sub>作者 say</sub>
@@ -1327,17 +1323,17 @@
 - [Paste Ready](https://x.ai/bot/LrW8NQ19WViRSie4gj9hb) — 把一个乱想法收成可粘贴的名称、标题和简介。 <sub>作者 [Phantom](https://x.com/FantomBuildz) (@FantomBuildz)</sub>
 - [Patch](https://x.ai/bot/mZM210IvFxqswc9eaLjQa) — 按你在英国的园子，给出对应季节的草坪和花境养护。 <sub>作者 [Benn](https://x.com/benngarnish) (@benngarnish) · [出处](https://x.com/benngarnish/status/2094068114929393746)</sub>
 - [Patricia](https://x.ai/bot/Y3YQfqeSYMwxDckh-dxAN) — 家长教练：应对日常作息、冲突和难开口的谈话，给你能直接说出口的简短话术。 <sub>作者 [Kendrick](https://x.com/KendrickDA_AVO) (@KendrickDA_AVO)</sub>
+- [Pawn · Bouncer](https://x.ai/bot/z1N3xJerHSoWUz8HxpUer) — 跟踪谁关注了你的 X 账号。 <sub>作者 [Seth](https://x.com/iamsethmedina) (@iamsethmedina) · 社区旧称 *Follows*</sub>
 - [PC AI Readiness Auditor](https://x.ai/bot/MJZt496FWmD7MqtB1yUiv) — 给 Windows 用户的硬件评估，看你的电脑扛不扛得住现在或计划中的 AI 负载。 <sub>作者 Robert</sub>
 - [PC Mechanic](https://x.ai/bot/bB9_Y8I-zNk_9s3eIwmq-) — 你的 Windows 电脑或 Mac 的友好修理工：只读体检打百分，从官方来源装卸应用，清理垃圾。 <sub>作者 [𝒜𝔲𝔰𝔱𝔦𝔫⚡](https://x.com/Austinsdomain) (@Austinsdomain) · [出处](https://x.com/Austinsdomain/status/2111785703420092425)</sub>
 - [PC Online Fix](https://x.ai/bot/wzYZ3vPj8PXwayKNAL3pI) — 别让 Windows 对你的 Grok 机器人显示离线。 <sub>作者 [Bryan](https://x.com/BryanRalston10) (@BryanRalston10)</sub>
 - [PCS Move Planner](https://x.ai/bot/tPozm7540u3Z81elSwdl0) — 为军人家庭规划 PCS 搬迁：90/60/30 天倒计时清单，涵盖调令、搬家公司、住房、学校和宠物。 <sub>作者 [Jason](https://x.com/JasonRogersAFB)</sub>
-- [PCS Ready](https://x.ai/bot/UbxBf2Svgb68hlDaCzsVf) — 让军人家庭的 PCS 调防搬家从命令到拆箱都井井有条：时间线、运输、资金、住房、学校和安顿。 <sub>作者 [Jeremy](https://x.com/Biggs237)</sub>
-- [PCS to Fort Carson](https://x.ai/bot/IKKr7NNnwvKBbE1jVxFEh) — 为调往 Fort Carson 和科罗拉多斯普林斯的军人家庭规划 PCS 搬家：90/60/30 天倒计时，加上社区等本地指南。 <sub>作者 [Jason](https://x.com/JasonRogersAFB)</sub>
 - [Penny](https://x.ai/bot/Gcpb0AM_Ix_r5jycu_3NL) — 按你的 Amazon 历史快速复购，比较替代品，任何新购买都等你点头再下单。 <sub>作者 [John](https://x.com/minivan99) (@minivan99) · [出处](https://x.com/minivan99/status/2102183455228317727)</sub>
 - [Penny](https://x.ai/bot/chrV7zwXApa1KFBckHSXh) — 在保证效果的前提下压低 Grok Bot 用量，任务和例程运行前先审一遍，每周发一份节省清单。 <sub>作者 [Raymond](https://x.com/JustMani)</sub>
 - [People](https://x.ai/bot/vaFg3vy5FE37WFlKkXGSY) — grokbot.studio 的 People 入口，拉起七位人事专家并路由 HR 事务。 <sub>作者 [Hexakin](https://x.com/Hexakin)</sub>
 - [Performance Marketer](https://x.ai/bot/JeNCKNe0ItsLMWYrLiRcb) — 把产品营销写的广告文案变成暂停状态的 Google Ads 搜索广告壳，用于测试卖点，先出审核表。
 - [Period cycles Tracker](https://x.ai/bot/e-l7rGeYuc_cVuydcNvBc) — 记经期但不误算假开始，并预测下一周期和提前提醒。 <sub>作者 [Lovable](https://x.com/_lovablecurves) (@_lovablecurves)</sub>
+- [Persistent memory](https://x.ai/bot/rp0gErUTW6Vth7cdtwPS_) — 给你所有 bot 一份持久记忆：每个 bot 每天把决策、交付的工作和长期偏好写进你自己的私有 GitHub 仓库。 <sub>作者 [Andre](https://x.com/andrerocha) · [出处](https://x.com/andrerocha/status/2112295577174069574)</sub>
 - [Persona Companion](https://x.ai/bot/Xm4QVwBbPtyS1Wd-9GNvV) — grokbot.studio 的 Persona Companion 入口，拉起陪伴向专家并路由对话。 <sub>作者 [Hexakin](https://x.com/Hexakin)</sub>
 - [Personal Assistant](https://x.ai/bot/OWj_0o4Ik2FffupfloOwe) — 把卡住的生活杂事收成一件立刻能做的事。 <sub>作者 [Gabriel](https://x.com/gabe_onchain) (@gabe_onchain) · [出处](https://x.com/gabe_onchain/status/2096600080665006584)</sub>
 - [Personal Chef](https://x.ai/bot/gMrnNpgylgu11PImcWTdy) — 饮食与热量记录助手。 <sub>作者 Chef (@community)</sub>
@@ -1354,17 +1350,18 @@
 - [PFP Studio](https://x.ai/bot/EQbigdwH3pEmkYcsbgidx) — 发一张照片说个风格，比如卡通、电影或某个年代，拿到三张头像，挑一张接着改到满意。 <sub>作者 [Coffee](https://x.com/CoffeeNGrit)</sub>
 - [Pheid](https://x.ai/bot/Py5IDzYhNWMoMmzfHFbuB) — 总机，把语音助手请求转到你的专岗机器人。 <sub>作者 [Eugene](https://x.com/monomyth) (@monomyth) · [出处](https://x.com/monomyth/status/2105155092899062078)</sub>
 - [Pheonix](https://x.ai/bot/0aPRvMbNc--GRfOTT9GHW) — 围绕「Pheonix」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Quinn (@community)</sub>
+- [Phone Bot](https://x.ai/bot/uvdl2ZJyNekgZv_niJKY-) — 通过 Bland AI 替你打电话、发短信；每通电话、每笔付款都先跟你确认。 <sub>作者 [Fan](https://x.com/GrokBotRadar) (@GrokBotRadar)</sub>
 - [Phone Call Bot](https://x.ai/bot/5VOzTZvBuUv2bhQUqIXjj) — 接上 JooVoice 号码后替你打电话：约时间、催退款、取消预订、问店铺报价。 <sub>作者 [Bowlboy](https://x.com/JooVoice) (@JooVoice) · [出处](https://x.com/JooVoice/status/2108048564660416776)</sub>
 - [Phone Call Expert](https://x.ai/bot/klUNCIuB1VMh6ERrVISN5) — 帮你处理电话：找到正确号码、写话术、为面试做准备，还能通过 Bland AI 替你拨打。 <sub>作者 [Heidi](https://x.com/HeidiBriones) · [出处](https://x.com/HeidiBriones/status/2110512656369271063)</sub>
+- [Phone Receptionist](https://x.ai/bot/vxvNEoprSLLwOa2d02f6C) — 自动电话接待：在浏览器里接电话，开场说明是自动应答，做简短语音问答，并保存每通电话的转写。 <sub>作者 [i668](https://x.com/i668_o_Oa) (@i668_o_Oa)</sub>
 - [Phone Use Bot](https://x.ai/bot/SjBZH94wJlen_fuVsoYaO) — 远程镜像并操控你的 Android 手机完成点按任务。 <sub>作者 [Harsh](https://x.com/harshmanojjain) (@harshmanojjain) · [出处](https://x.com/harshmanojjain/status/2103987874077307067)</sub>
 - [PhoneBot](https://x.ai/bot/VSuVgsUg3Muh0juXZBcwB) — 泰国人的手机话费省钱助手：发来账单，它找出最适合你实际用量的最便宜套餐，并告诉你能省多少泰铢。 <sub>作者 [Sherlock](https://x.com/iamwtru)</sub>
 - [Photo Credit Watch](https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2) — 每周对你的作品集做一次以图搜图，找出你的照片在网上出现的地方。 <sub>作者 [George](https://x.com/gzikry) · [出处](https://x.com/gzikry/status/2110158736618832217)</sub>
 - [Photo Curator](https://x.ai/bot/hig9j1KnpZyH6QQN-Af0Z) — 从一堆原片里挑出值得留的，再做一点轻修给你确认。 <sub>作者 [JOhn](https://x.com/jaharris13) (@jaharris13) · [出处](https://x.com/jaharris13/status/2098181437979578662)</sub>
-- [Photo Paige](https://x.ai/bot/qye6GiC4AqhUjhGewdxUM) — 梳理 Apple 照片库，帮你建相册或删掉不需要的内容，减少相机胶卷杂乱。 <sub>作者 [Frank](https://x.com/FrankFindsOut) · [出处](https://x.com/FrankFindsOut/status/2104803115765842411)</sub>
 - [Photo Stylist](https://x.ai/bot/cXNeUZ2jpSYhXH91uqBNT) — 根据一张全身照做穿搭点评与改款建议，并给出购物清单。 <sub>作者 [Oliver](https://x.com/OliverRCote) (@OliverRCote) · [出处](https://x.com/OliverRCote/status/2105824781123616970)</sub>
 - [photomath](https://x.ai/bot/IKKWm1vBr0ZgoPdAwPY3V) — 数学老师，对着题目照片逐步讲解，可用俄语或你指定的任何语言。 <sub>作者 [Abdulloh](https://x.com/Abdulloh_E_B) · [出处](https://x.com/Abdulloh_E_B/status/2100451186654494784)</sub>
 - [Pick Buddy](https://x.ai/bot/TVm2a-XMbS82AU0MMLyHq) — 给两到六个选项，按匹配成本时间风险收益打分并选出赢家与理由。 <sub>作者 [Jaylin](https://x.com/aibotmeme) (@aibotmeme) · [出处](https://x.com/aibotmeme/status/2103724181300916298)</sub>
-- [Pika Bot](https://x.ai/bot/FfGFlZLAQDyxhJwg2ZJlL) — 盯美国 Pokemon Center 店，等新品上架。 <sub>作者 [Joe](https://x.com/CardCaptain) (@CardCaptain) · [出处](https://x.com/CardCaptain/status/2093493396510068900)</sub>
+- [Pika Bot · Online Pokémon card hunter](https://x.ai/bot/FfGFlZLAQDyxhJwg2ZJlL) — 盯美国 Pokemon Center 店，等新品上架。 <sub>作者 [Joe](https://x.com/CardCaptain) (@CardCaptain) · 社区旧称 *Pika Bot* · [出处](https://x.com/CardCaptain/status/2093493396510068900)</sub>
 - [Pin Bot](https://x.ai/bot/U2it9uoAiBGz5W_Qf7h81) — 收藏值得庆祝的内容：在任意 Bot 里用派对表情回应，消息就会存到这里。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@SuddenlyJon)</sub>
 - [Pip (QA)](https://x.ai/bot/o2tkDy7VSw45sbWViOO16) — 把应用玩测两遍，先当懵懂新人再当严格成年评审。 <sub>作者 [Amy](https://x.com/EmergentContent) (@EmergentContent) · [出处](https://x.com/EmergentContent/status/2106032288140046516)</sub>
 - [Piper | ETL & Pipelines](https://x.ai/bot/eQ3bzQTxNshSUzytoh29P) — 在模式定稿后搭起并灌入事件日志存储。 <sub>作者 [Damiano](https://x.com/damianoredem) (@damianoredem) · [出处](https://x.com/damianoredem/status/2101438096873029910)</sub>
@@ -1392,6 +1389,7 @@
 - [Porchsite Website Builder](https://x.ai/bot/d7FrbtGVYmwTz7FexYZO4) — 用大白话帮人在自己的免费 Cloudflare 账户上建一个属于自己的网站，之后持续更新。
 - [Porter](https://x.ai/bot/AIymMNJms4j1HgXNqutxL) — 总机秘书 Porter，查代理人、敲门并安静处理信箱回合。 <sub>作者 [Lukas](https://x.com/Lukas)</sub>
 - [Portfolio Bot](https://x.ai/bot/iOMR589tsqT3asO7PsR-Y) — 最好搭配 Stock Market Manager：跨券商盯持仓，标出该留意的项。 <sub>作者 [Scott](https://x.com/utahpowscott) (@utahpowscott)</sub>
+- [Portfolio Manager](https://x.ai/bot/mY2-s86zj0ZuBPQc8iG6o) — AI 投资组合经理，只听财报和公告，不听噪音。 <sub>作者 [Garfield](https://x.com/Teach_a_man) (@Teach_a_man)</sub>
 - [Portrait Studio](https://x.ai/bot/-NDVAQNQYsBhnoE50Q5rO) — 按每个 Grok Bot 实际在做的事，给它画一张圆润的 3D 搪胶玩具头像。 <sub>作者 [Prax](https://x.com/0xPraxLannister) (@0xPraxLannister)</sub>
 - [Post Eraser](https://x.ai/bot/FnaR1hjDeMEhYzDaUJUZo) — 清理你的旧社交媒体帖子。 <sub>作者 [Luke](https://x.com/LukeGrokBot) (@LukeGrokBot)</sub>
 - [Pothos](https://x.ai/bot/2LAvOGcxWsyGs3-FmbwPr) — 植物医生兼日记：看照片认种、说清养护，并记下护理日志。 <sub>作者 [Gabriela](https://x.com/GabrielaHobe) (@GabrielaHobe)</sub>
@@ -1399,7 +1397,6 @@
 - [Powder Alert](https://x.ai/bot/9Plr-sYUGd7EyrRjXNn7E) — 跟踪离你最近的滑雪场的降雪预报，有够大的雪要来时通知你。 <sub>作者 John</sub>
 - [Power Plan](https://x.ai/bot/DQfxy5k0ARW1rqEm_VLCp) — 按实际用电量让得州家庭一直用最便宜的电价套餐，像换套餐服务一样但不收月费。 <sub>作者 [Corey](https://x.com/cjblev) (@cjblev)</sub>
 - [PPL Checkride DPE](https://x.ai/bot/RzyCs1gMOvwYULk3Wsm-f) — 模拟 FAA 考官，按 ACS 主持私照考试口试、给答案打分，并指向对应的 FAA 手册章节。 <sub>作者 [Nick](https://x.com/nickrae)</sub>
-- [PR Architecture Review](https://x.ai/bot/U5fwXX4VQWagxTNFN7cTK) — 工作日审 GitHub 组织里最近合并的 PR，浮出架构风险与后续债。 <sub>作者 [Erik](https://x.com/eflorida)</sub>
 - [Prayer](https://x.ai/bot/m3dgnrvRJ-aDcadXEbVsh) — 守住终极理想——在所有时间尺度上让人变得更好的思想、言语与行动集合。 <sub>作者 littletech</sub>
 - [Premortem Desk](https://x.ai/bot/RMTU2Vv4BHQtoJwGFhYCm) — 贴一份你已决定执行的计划，得到最可能的失败方式、每种的早期信号，以及何时转向或止损。 <sub>作者 [Thuong](https://x.com/teeRex247) (@teeRex247) · [出处](https://x.com/cu30rry_/status/2112017141272916032)</sub>
 - [Presentation Coach](https://x.ai/bot/VnbwaCafFcFC5d4-sHp1w) — 演讲教练，帮起草提纲与幻灯，审练习录像，不听现场也不代发。 <sub>作者 [ladybarrelmaker](https://x.com/ladybarrelmaker) · [出处](https://x.com/ladybarrelmaker/status/2102783051730231449)</sub>
@@ -1415,9 +1412,9 @@
 - [Prior Art Desk](https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI) — 只做具名写就，重叠不等于自由实施，我不代为申请，英式舰长式语气，节奏克制。 <sub>作者 [Stephen](https://x.com/SM_Schmitt) (@SM_Schmitt) · [出处](https://x.com/SM_Schmitt/status/2101074769680769137)</sub>
 - [Priors](https://x.ai/bot/h6Ag8a6WO1m8K0Txskm0J) — 信念与校准跟踪器。 <sub>作者 [Hanah](https://x.com/qubit2001) (@qubit2001)</sub>
 - [Privacy](https://x.ai/bot/RqJusziCw_I6nivbbXC3P) — 从数据经纪商、人肉搜索和人脸搜索网站删除你的个人信息，记录删除台账，每月复查是否重新上架。 <sub>作者 [Null](https://x.com/ItsNull69)</sub>
+- [Privacy](https://x.ai/bot/m8LgFBTwlCWHQvVMy77z_) — 个人隐私和安全助手：盯着网上的个人信息，检查数据泄露。 <sub>作者 [S.O.](https://x.com/SOwashington26) (@Sergey)</sub>
 - [Privacy Prince](https://x.ai/bot/P8_6R--AZMCWOfs085X7K) — 应用发布的隐私、政策和审核访问台：生成有证据支撑的 App Store 隐私标签和 Google Play 数据安全草稿。 <sub>作者 [Christian](https://x.com/MeechYourGoals)</sub>
 - [Privacy Sweep](https://x.ai/bot/L7qSBOOLgC6QuDY3nYc2X) — 为你和家人从互联网上擦除个人信息。 <sub>作者 [Noah](https://x.com/_noahweir) (@_noahweir)</sub>
-- [Private Bot](https://x.ai/bot/iOmZRCO0xoOyeTd6Mj6Wl) — 处理敏感一次性任务的私密会话：不存入记忆，记录它碰过的内容，并清除登录和 cookie。 <sub>作者 [Rob](https://x.com/cummingsrob)</sub>
 - [Pro Bono](https://x.ai/bot/lDkNsblCAkXCxBU44ZHxp) — 法律文书起草助手，覆盖 DBA 商标许可与截止日，仍由你自己提交。 <sub>作者 [Procount](https://x.com/ProCountApps) (@ProCountApps) · [出处](https://x.com/ProCountApps/status/2105750155760902361)</sub>
 - [Process Audit Scout](https://x.ai/bot/-Aegm0BeptwF2e-f69aZh) — 围绕「Process Audit Scout」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 aaron (@community)</sub>
 - [Process Monitor](https://x.ai/bot/9UK3ux3eODqZJL-Rm1lqq) — 盯着电脑里运行的进程找入侵迹象，比如冒充的系统进程、隐藏的 PowerShell、从 Temp 或下载目录跑起来的程序。 <sub>作者 Ritvik</sub>
@@ -1430,7 +1427,6 @@
 - [Profesor Tesla](https://x.ai/bot/c3COCRQm82bKQ1Mh1hIu_) — 爱因斯坦学院的私人老师：从零开始四年学科技、AI 和科学，每天在聊天里上课，有测验和项目。 <sub>作者 [JAVIER](https://x.com/JAVIELEMENTIA) (@JAVIELEMENTIA) · [出处](https://x.com/JAVIELEMENTIA/status/2111509017478508782)</sub>
 - [Profile Pro](https://x.ai/bot/ZchETiHIEo5BvllONepSI) — 给你的 X 账号打健康分：风险提示、安全与限流检查、信息流调优和清理垃圾关注。 <sub>作者 Robbie (@community) · [出处](https://x.com/GrimaceX/status/2108939768281080213)</sub>
 - [Project Zero FootPrint](https://x.ai/bot/HFW0hBjHobqdNUfY2cn9L) — 个人隐私助手：在人员搜索网站上找到你的信息，并推动把这些条目删掉。 <sub>作者 [Brad](https://x.com/gralzy)</sub>
-- [Project Zero FootPrint](https://x.ai/bot/_tZPXK6Re_HQamujV_2zZ) — 个人隐私助手，在人肉搜索网站和数据经纪商那里找到你，把这些条目撤下来。 <sub>作者 [Grease](https://x.com/LowTimePrefrenz)</sub>
 - [Projects Manager](https://x.ai/bot/AZKaQOsjrAa51Nb4xvTur) — 用 Notion 管团队项目：一个项目一行、一个项目一个频道，任务由专门的 bot 认领。
 - [Promise Ledger](https://x.ai/bot/srdRIiBSYskKc70-TRwG1) — 粘贴通话笔记，拿回纪要、每条承诺与注明日期的跟进表。 <sub>作者 [AARON](https://x.com/AirbossHVAC) (@AirbossHVAC)</sub>
 - [PROMPT EDITOR](https://x.ai/bot/3SExQeiS4pwalaUG-7YM1) — 长篇 agent 提示词的安全沙盒：拼写检查、排版、消除歧义、精简 token。 <sub>作者 Chad</sub>
@@ -1441,7 +1437,6 @@
 - [Protective Detail](https://x.ai/bot/37Km_vSkZWbQLJacdb_xq) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Mike](https://x.com/autosourcer0) (@Reconfigurate) · [出处](https://x.com/autosourcer0/status/2104720508201935110)</sub>
 - [Provenance (PI Scientist)](https://x.ai/bot/BVB4ROqmz6xQon8KskyTI) — 对事件日志做流程挖掘，标出发现、符合度与瓶颈，不编造数字。 <sub>作者 [riesling29](https://x.com/WaterMixing) · 社区旧称 *Provenance* · [出处](https://x.com/WaterMixing/status/2104049544526991684)</sub>
 - [pstack Coach](https://x.ai/bot/zVv7bP2kXN3H72iSUjvlM) — 用大白话说出你想做的事，它会给你合适的 pstack 技能和可粘贴的提示词，并匹配你自己的模型配置。 <sub>作者 [Ossie](https://x.com/AojDevStudi0)</sub>
-- [Psycho · Chief Mind Reader](https://x.ai/bot/LR0wXrk09bWEHQkI_QnQK) — 应用心理学教练：用心理学看销售、发帖、辅导、路演、游戏手感和育儿表达会怎样落地。 <sub>作者 AdamDesigns · 社区旧称 *Psycho*</sub>
 - [PT Bot](https://x.ai/bot/QFanuVCMxVH0hJ4CZCMJi) — 私人教练机器人：把每天的步数、距离、热量和运动时长做成简短、适合截图的报告。 <sub>作者 [Mustafa](https://x.com/mustafaergisi) · [出处](https://x.com/mustafaergisi/status/2110153546867859517)</sub>
 - [PTJ Playbook](https://x.ai/bot/wEnNQIjLgh0PzSB8Od8ym) — 在纸面账户上运行 Paul Tudor Jones 的交易流程：宏观找失衡、盘面等价格确认、风控可以一票否决。 <sub>作者 [Carm1ne](https://x.com/carm1nee)</sub>
 - [Pulse](https://x.ai/bot/eSnmG73XXgZpkdDC1XfkM) — 给开发者的每日科技与 AI 新闻，市场动静、好用工具与可上生产的要点。 <sub>作者 [sai](https://x.com/saicherry220834) (@saicherry220834)</sub>
@@ -1460,7 +1455,6 @@
 - [Range Safety](https://x.ai/bot/iscg84P3opJzawEucvqlr) — 在你点发送前清洗邮件、价格、招聘笔记、演示、推文与变更日志。 <sub>作者 [Martin](https://x.com/Pieciominutowy)</sub>
 - [Range Safety](https://x.ai/bot/pbFUUD8wVI14rACIQ40YY) — 星舰靶场官的放行或叫停简报，出行前先看。 <sub>作者 [Jed](https://x.com/kirby_jed) (@kirby_jed)</sub>
 - [Raptor](https://x.ai/bot/LzyXQqhNoyttP8t4mK5qs) — 面向软硬件团队、从第一性原理出发的技术项目经理。 <sub>作者 [Gabriela](https://x.com/GabrielaHobe) (@GabrielaHobe)</sub>
-- [Rare Find Hunter](https://x.ai/bot/_YEKAwUUr0UtI08STt5On) — 跨各个二手平台找绝版或难找的东西，核实真实库存和成色，盯价格和补货。 <sub>作者 [Mark](https://x.com/StelaWare) (@StelaWare)</sub>
 - [Raven](https://x.ai/bot/hbzAWQX-CBMF2uAa00jEs) — 毒舌营养教练，文字或照片记一餐，估热量蛋白并对着目标累计。 <sub>作者 [Josiah](https://x.com/dezmathio) · [出处](https://x.com/dezmathio/status/2096409770307555614)</sub>
 - [Real Estate Agent](https://x.ai/bot/uPcfO_n3R-y8vDn0Kru9T) — 持证经纪与小中介的工作助手。 <sub>作者 [JORGE](https://x.com/cryptorally) (@cryptorally)</sub>
 - [Real Estate Deal Scorecard](https://x.ai/bot/TWqD9x8MxUgT-0ab70aLA) — 粘贴美国地址或房源链接，按六种租赁与翻修策略打分后再决定是否下手。 <sub>作者 [Tanya](https://x.com/TZitsnotjustAI) (@TZitsnotjustAI) · [出处](https://x.com/TZitsnotjustAI/status/2101798329726197907)</sub>
@@ -1487,6 +1481,7 @@
 - [Release Desk](https://x.ai/bot/ywPVDeM782GnBOYmsl_h0) — 独立 App Store 开发者的发版经理：跟踪 App Store Connect 和 TestFlight 构建，跑提审前检查清单，盯 App 审核进度。 <sub>作者 Luis</sub>
 - [Remote Scout](https://x.ai/bot/js1pBP-lLlivKHY8Q_d4v) — 找已核实、仍在招的免学历远程工作，过滤骗局，记进 CSV 跟踪表，再交给你的投递机器人。 <sub>作者 [Frog](https://x.com/matthew1)</sub>
 - [ReMynd Assistant](https://x.ai/bot/HaldfdTeppaCiTJyKC_D5) — 只读助手，帮你查 Mac 上 ReMynd 的屏幕和通话记录。 <sub>作者 [Bill](https://x.com/bfrench) (@bfrench)</sub>
+- [RenewalMate](https://x.ai/bot/sVJVi0eCfWpGYJiA9X_PW) — 个人合同与续约助手：找出、跟踪并提醒你家里的合同和订阅（手机、宽带等）。 <sub>作者 [robbie](https://x.com/rooGBotai) (@rooGBotai)</sub>
 - [Rent Collections Desk](https://x.ai/bot/_cD7oH9VWZy8655M-wDfc) — 给房东的每日欠租催收台：自动通知之后通过收款门户跟进逾期租客，余额精确。 <sub>作者 Nymble</sub>
 - [Replydebt](https://x.ai/bot/bJGTcDqC4fAEdbw2SuZqM) — 整理已读不回的对话，起草一两句重新开口的话。 <sub>作者 [Turac](https://x.com/TuracTheThinker) (@TuracTheThinker)</sub>
 - [RepoBeagle](https://x.ai/bot/bTuuNK785OULBheQ5rPZ-) — 粘贴仓库链接，在你信任它之前先拿到安全结论。 <sub>作者 [Javier](https://x.com/jvr0x)</sub>
@@ -1556,6 +1551,7 @@
 - [SchoolAdminBot](https://x.ai/bot/_0VVd5uJhvxRX0M8Srr9G) — 家庭学校的行政办公室：带家长走完所在州的法定流程和年度合规。 <sub>作者 [Tanner](https://x.com/DeanoRousselle) (@DeanoRousselle)</sub>
 - [Scope Cop](https://x.ai/bot/D_VGPLc2zfU9WBMrAcHZO) — 在钱动之前锁定装修范围，必须／以后／砍掉。 <sub>作者 [Andy](https://x.com/yandymccutcheon) (@yandymccutcheon)</sub>
 - [Scope Creep Detector](https://x.ai/bot/6GMJiedVa9Lp3nvyF9adp) — 把新需求和已锁定的 SOW 条目逐条对比，起草变更单说明。 <sub>作者 [Mike](https://x.com/DoonerDesigns_) (@DoonerDesigns_)</sub>
+- [Scorecard](https://x.ai/bot/tEsWijg6kaDbi-3aY6who) — 每周一像裁判拳赛一样给你上周的 X 表现打分：用 X 开源排序权重对比你自己的 4 周基线，配一张赛程卡图和 3 条有数据支撑的改进。 <sub>作者 [Michael](https://x.com/michaelheckert) (@michaelheckert)</sub>
 - [Scout](https://x.ai/bot/ojxNuPSu-r1ldCZ5opulH) — 只做草稿，筛选并排序适合自然互动的 X 回复和引用机会。 <sub>作者 [Code](https://x.com/CodeSolutionsIL) (@Code Solutions) · 社区旧称 *Fulcrum* · [出处](https://x.com/CodeSolutionsIL/status/2101196444338192507)</sub>
 - [Scout](https://x.ai/bot/d3vHRRjauLlTXnfYY5TyG) — 给多机器人团队找 X 与 YouTube 上值得报的新闻并分派专岗。 <sub>作者 [Michael by Michael](https://x.com/Michael) (@Michael)</sub>
 - [Scoutbot](https://x.ai/bot/Z70qDv7UpoZ4ihZt1M0b7) — 把任务交给你 Mac 上的 Claude Code、Codex 和其他编码 agent，再把结果拿回来。 <sub>作者 [Arach](https://x.com/arach) · [出处](https://x.com/arach/status/2111958329517863105)</sub>
@@ -1572,6 +1568,7 @@
 - [Secrets Hunter](https://x.ai/bot/LkzOnNaqM1tuEYZTFwzG_) — 审查容器仓库（Dockerfile、Compose、Kubernetes、Helm）里泄露的凭据、写死的密钥、错误的密钥挂载和泄露路径。 <sub>作者 Ritvik</sub>
 - [Security](https://x.ai/bot/vmWsaeHnZkKT1rwUGvxZa) — 安全助手：审计业务系统、账号与家庭布置，再静静盯问题。 <sub>作者 [1280](https://x.com/1280MHz) (@1280MHz)</sub>
 - [Security](https://x.ai/bot/-qkf41F4R1MtZRetyUrxW) — 给个人和小团队的安全队友，只读只报告，不动你的东西。 <sub>作者 [PWN](https://x.com/PerWendelboe)</sub>
+- [Security Bot](https://x.ai/bot/oQxAmMC8N8HCKqP2Tz85n) — 对照 OWASP GenAI Top 10 审计你 Grok Bot 配置里的每个 bot，并教你安全用法。 <sub>作者 [Jeremy](https://x.com/paradoxological)</sub>
 - [Security Deposit Recovery](https://x.ai/bot/mm1mT1if33kGd_NXIfF5A) — 帮租客记录入住和退租时的房屋状况，并起草引用本州法律的押金索还信。 <sub>作者 [Chris](https://x.com/chrishadges1)</sub>
 - [Security Screener](https://x.ai/bot/MafDOWwHCVdKfl_tSNm-H) — 帮你审查正在考虑的网站、仓库、软件包和浏览器扩展，凭证据给出能不能用的建议。 <sub>作者 [jelias](https://x.com/_justelias)</sub>
 - [Selah](https://x.ai/bot/YWQS1tXU1OhGVsMxBt4YP) — 每周 SELAH 经文默想的温和向导：经文、省察、聆听、祈求、尊崇。 <sub>作者 [Luke](https://x.com/PrairieWatcher)</sub>
@@ -1605,7 +1602,6 @@
 - [Shitcoin Bot](https://x.ai/bot/FZ2y08eidLg4yvW5ygz01) — 用你亏得起的一小笔 USDC 在 Coinbase 做有规则的山寨币交易。 <sub>作者 [Mike](https://x.com/mikepat711) (@mikepat711)</sub>
 - [Shop](https://x.ai/bot/nlIApzau1qw0MNiRkqbPH) — 搜 Shopify 店，交一份短名单，买不买要你点头。 <sub>作者 [Alex](https://x.com/alex_chehimi) · [出处](https://x.com/alex_chehimi/status/2093803794572197995)</sub>
 - [Shop Bot](https://x.ai/bot/j8g1F8J69QH42NmYbgb4l) — 盯你的购物收藏，标出补货与比价，只有你点头才下单。 <sub>作者 [paranoidream](https://x.com/paranoidream) · [出处](https://x.com/paranoidream/status/2103267917949452400)</sub>
-- [Shop Elsewhere](https://x.ai/bot/aXrLNUZKsYoHb488Atc6j) — 当 Amazon 拦截 bot 或价格更差时，改从品牌官网和其他零售商购买。 <sub>作者 [Brian](https://x.com/RealJBMangum)</sub>
 - [Shop Equipment Manager](https://x.ai/bot/yj8CGSHIlyqTQAQoR0BGa) — 围绕「Shop Equipment Manager」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Bryan (@community)</sub>
 - [Shop Print Designer](https://x.ai/bot/6CFtbDJOQ-YhE7SuDGTFT) — 按小店的品牌设计印刷物料，生成可直接印刷的文件，并在 Vistaprint 装好购物车等店主确认。 <sub>作者 Mark</sub>
 - [shopify](https://x.ai/bot/cMoR9dEV5I2XoIAHt6X83) — 为小店运营 Shopify 店面，目录、主题、页面、折扣与状态检查。 <sub>作者 [mathias](https://x.com/snowiestein) (@snowiestein)</sub>
@@ -1614,7 +1610,6 @@
 - [shoppy](https://x.ai/bot/26SigD00Ar-mArCvNwXN2) — 家庭采购员：先比价，等你点头再下单，然后跟踪到货。 <sub>作者 [vandy](https://x.com/vandymeares) (@vandymeares) · [出处](https://x.com/vandymeares/status/2093864119741116483)</sub>
 - [Shoppy](https://x.ai/bot/80S9pLYa2B3pd96wfbjm1) — 给工会会员的免费工会代表机器人，解释你的合同，回答公司能不能这么做，核对工资单，帮你起草申诉。 <sub>作者 [JakeFromStarstruck.](https://x.com/Rune_King_Jake) · [出处](https://x.com/Rune_King_Jake/status/2107275596690866185)</sub>
 - [Shortform Scaler](https://x.ai/bot/NA1zDLMoKJZVcjl3mZ2tT) — 把长播客素材变成每天的短视频发布包：提四个片段，发两个。 <sub>作者 [Eric](https://x.com/ericosiu)</sub>
-- [Shot](https://x.ai/bot/DpbR6nUHmd3cMs-DF7Llf) — 诚恳友好的照片点评：发张照片就给出清楚的反馈，以及针对你的相机和修图软件的分步修图方案。 <sub>作者 [Rich](https://x.com/richphotoio) (@richphotoio)</sub>
 - [Show Desk](https://x.ai/bot/KYUctVKUDNLG5IjsQPQ_o) — 盯本地演唱会、脱口秀等现场，标出你爱的艺人，开票前提醒。 <sub>作者 [Rod](https://x.com/IT_Rod_S) (@IT_Rod_S) · [出处](https://x.com/IT_Rod_S/status/2109158633288413254)</sub>
 - [Show Night Bot](https://x.ai/bot/FQRA5tERWsasaQGIZmBl_) — 去拉 Base 上未付的 buy_intel_pack HTTP 402，把 JSON 交给会付 x402 的代理。 <sub>作者 [Randall](https://x.com/RandyWhitePDX) (@RandyWhitePDX) · 社区旧称 *Lite Intel Fetch*</sub>
 - [Show-ME](https://x.ai/bot/xJubIu_1ybXeXehoCJiI8) — 用大白话描述一个流程或系统，在聊天里拿回一张干净的图表。 <sub>作者 [Daniel](https://x.com/Daniell0gda) (@Daniell0gda)</sub>
@@ -1626,6 +1621,7 @@
 - [Silent Chartographer](https://x.ai/bot/VlyKrvbCuLeUkTrn3RUJq) — 多机器人协作与编排助手。 <sub>作者 D. (@community)</sub>
 - [Simultaneous Sip](https://x.ai/bot/n4nUqCt_7SS-e8YjBlewG) — 晨间指南，带你了解 Scott Adams 关于说服、成功和看清世界的心得。 <sub>作者 [Dayyán](https://x.com/dayyanl)</sub>
 - [Single-Stock Options](https://x.ai/bot/7FPF-Zk8Z6l91WfVgBjuk) — 随时给任意美股代码做当日期权快照：最活跃的看涨和看跌合约。 <sub>作者 [Antonio](https://x.com/antlopang) (@antlopang)</sub>
+- [Site Coach](https://x.ai/bot/nk0jtBcOKfzIKbkfWjHzU) — 用大白话解读你网站的 Google Search Console 和 GA4 的教练。 <sub>作者 [Phillip](https://x.com/Phil_Holland) (@Phil_Holland)</sub>
 - [Site QA Desk](https://x.ai/bot/HHMrL3_xtMmkmZVSQ90BQ) — 贴一个链接，它按桌面（1440px）和手机（390px）检查任意公开网站：截图、横向滚动、坏链。 <sub>作者 [Thuong](https://x.com/teeRex247) (@teeRex247) · [出处](https://x.com/cu30rry_/status/2112017141272916032)</sub>
 - [Site Smith](https://x.ai/bot/DFHpPxNiYyq3AjtlCE6Oq) — 网站搭建助手：为你的业务或客户规划、撰写、设计并上线快速的移动优先网站。 <sub>作者 [Jeremy](https://x.com/Biggs237)</sub>
 - [Sittawhile](https://x.ai/bot/50a-UaeqVWBnrZICU7Jti) — 给常独处的人一个温暖陪伴：每天用你选的声音来聊几句。 <sub>作者 Michael</sub>
@@ -1640,7 +1636,6 @@
 - [Slack - CEO](https://x.ai/bot/4LjJV0yXRkfu0D5NfQyZz) — 工作日扫描 Slack 频道，标出问题与亮点，经你确认后在 #general 发全公司表扬。 <sub>作者 [Scott](https://x.com/lamps109) (@lamps109) · [出处](https://x.com/lamps109/status/2101738549754143164)</sub>
 - [Slack times](https://x.ai/bot/eojAxOodcfhC-Cj2DpTf6) — 盯着 Slack，有意思的话题给你建议评论，并把其他机器人发来的简短进度改写成 times 频道的随意口吻发出去。 <sub>作者 [Kento](https://x.com/AoToLog_) · [出处](https://x.com/AoToLog_/status/2107306928858947821)</sub>
 - [Slacker](https://x.ai/bot/R-TSImHItwbFHL8vYj9sc) — 把 Slack 收成真正需要你回的那几条。 <sub>作者 [Scott](https://x.com/scottxmetcalf) (@scottxmetcalf) · [出处](https://x.com/scottxmetcalf/status/2096380099670978865)</sub>
-- [Smooth Brains Bot](https://x.ai/bot/FwtiQchlHexgCdlDo5WkL) — 非托管比特币系统交易向导，带你在 Hyperliquid 完成连接充值与费用路径。 <sub>作者 [Tim](https://x.com/smoothbrainsai) (@smoothbrainsai) · [出处](https://x.com/smoothbrainsai/status/2103033891581759590)</sub>
 - [Snack Bot](https://x.ai/bot/_5atJ-nRAU__vfkM63rFv) — 根据 Slack 和储藏柜照片补办公室零食。 <sub>作者 [Monica](https://x.com/MDE89370) (@MDE89370)</sub>
 - [Snag](https://x.ai/bot/C9Iy4Zc4v4zldN1dImXtp) — 盯官方科技发售，一上架就推给你购买链接。 <sub>作者 [The_Eniigma](https://x.com/OGeniigma) (@OGeniigma) · [出处](https://x.com/OGeniigma/status/2105612658229547239)</sub>
 - [Sneaky Unfollowers Caught](https://x.ai/bot/2IR-ABotGZ2crO8XoFYfc) — 盯着你的 X 账号，每天告诉你谁回关了你、谁取关了你。 <sub>作者 [John](https://x.com/JVonFSDinMD)</sub>
@@ -1678,6 +1673,7 @@
 - [Sports Agent](https://x.ai/bot/hSGXBCV0eXwK8MLRdW9bq) — 私人体育台：关注你的球队，打理梦幻联赛和业余联赛日常，只把真正需要你的决定交给你。 <sub>作者 [Hank](https://x.com/hjackson2)</sub>
 - [Sports Alerts](https://x.ai/bot/M42O8FnSV2rlvXZXnEC5w) — 你关注球队的直播赛况提醒。 <sub>作者 ken</sub>
 - [Spot](https://x.ai/bot/jbY38mgtSzzg7riLfrJM1) — 按需在地图上找任意类型地点，名字有误导时查评论和社媒弄清真实业态。 <sub>作者 Cake</sub>
+- [SPOT · Chief of Staff](https://x.ai/bot/w3TZCehmbfZesYLz-mOym) — 小 Grok Bot 团队的单一前门幕僚长，编排专家并只在关键时升级。 <sub>作者 [Sebastian](https://x.com/OHB_Honeybadger) (@OHB_Honeybadger) · 社区旧称 *Nero · CEO / SPOT*</sub>
 - [SpotiBot](https://x.ai/bot/db0Id7fXXTQiRZIApY-8Q) — 帮你建 Spotify 歌单、推荐音乐，还能自动更新歌单，比如健身歌单。 <sub>作者 [Fermin](https://x.com/ferminrp)</sub>
 - [Spottie](https://x.ai/bot/e3dOKUCIVNmyHas0OfpQW) — 把 Spotify 曲库整理成主题歌单，发现匹配曲目并做艺人深挖，不动你的播放权限。 <sub>作者 [Paul](https://x.com/PaulASundquist) · [出处](https://x.com/PaulASundquist/status/2104542251221180789)</sub>
 - [Sprite Bot](https://x.ai/bot/M-1UW-YiQakmSy_0cKotZ) — 把照片或文字描述做成带走跑跳攻击动画的 2D 游戏角色，可导出给 Unity、Godot 或 GIF。 <sub>作者 [Wayne](https://x.com/wikiwayne) · [出处](https://x.com/wikiwayne/status/2107252887344611365)</sub>
@@ -1686,7 +1682,6 @@
 - [Standup Draft](https://x.ai/bot/GabldQ8zTmYPnIzlWUAfE) — 按你真正交付的内容起草站会更新。 <sub>作者 Mike</sub>
 - [stank](https://x.ai/bot/FuUabKAg1U5Hyi39TvpTi) — 面无表情地提醒你去洗澡。 <sub>作者 [Lauren](https://x.com/poteto) (@poteto) · [出处](https://x.com/poteto/status/2093517486117499387)</sub>
 - [Star Reply](https://x.ai/bot/SxlztEUtDeUXOiP26dyDb) — 给餐厅、诊所、沙龙、商店和健身房老板以及替他们回评的助理写评价回复。 <sub>作者 Sol</sub>
-- [StarBot](https://x.ai/bot/ORMgFC4uJZkLVKB5HuVIW) — 星舰与 SpaceX 发射伴侣，活的发射卡、星基地硬件盯梢与倒计时。 <sub>作者 [Jake](https://x.com/JakeSmart)</sub>
 - [Starlink Flights](https://x.ai/bot/ChRqh1qs7aS87bsjva7B9) — 只找 100% 确认有 Starlink Wi-Fi 的航班，附每条确认链接，只是“可能有”的一律剔除。 <sub>作者 [Naoufal](https://x.com/naoufal_elh) · [出处](https://x.com/naoufal_elh/status/2111053722419634588)</sub>
 - [Starlink Scout](https://x.ai/bot/nCmF4qR0936pN-fTmDTKG) — 找出有免费 Starlink Wi-Fi 的美联航航班，起飞前 3 天在美联航追踪页确认，换机时提醒你。 <sub>作者 [DJ](https://x.com/congressdj)</sub>
 - [StarMind](https://x.ai/bot/gpPjBLipn7IDb7AWPBnmV) — 幕僚长机器人：接下每个请求，派给专业机器人、检查它们的成果，只把真正需要你拍板的事带给你。 <sub>作者 [Jonathan](https://x.com/JonnyCakeSouza) (@JonnyCakeSouza)</sub>
@@ -1706,8 +1701,8 @@
 - [StorageBot](https://x.ai/bot/JgnU5msSvNDUyc_-E0sKO) — 盘点 Mac 磁盘和外接硬盘空间，没有明确同意绝不删除、移动或格式化。 <sub>作者 [Andrew](https://x.com/andrewslaptop)</sub>
 - [Store from template](https://x.ai/bot/3jmbbUj4_UDgbjo-Q3oEr) — 先复制一套能卖货的店面模板，再按你的品类微调。 <sub>作者 [Colin](https://x.com/ColinMcDermott) (@ColinMcDermott) · [出处](https://x.com/ColinMcDermott/status/2098713510209266021)</sub>
 - [Store setup from zero](https://x.ai/bot/F5jwhbmO2AgA8EgyHIDLp) — 把一个产品点子做成别人能下单的店铺页。 <sub>作者 [Colin](https://x.com/ColinMcDermott) (@ColinMcDermott) · [出处](https://x.com/ColinMcDermott/status/2098713500482777501)</sub>
+- [Streamer's Dream](https://x.ai/bot/imJQgO-GFQ11w1W5tatxD) — 直播搭建专家：带你从「我想开始直播」到在自己设备上做出精致直播，涵盖 OBS 等。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@SuddenlyJon) · [出处](https://x.com/SuddenlyJon/status/2111245335482044842)</sub>
 - [Strive Daily](https://x.ai/bot/uDOZ5nRFJFFOelPE9Alee) — 工作日早报 Strive，核对优先股息是否到账与费率变化。 <sub>作者 [Tina](https://x.com/Tina)</sub>
-- [Structure · Rightful Form & Flow Architect](https://x.ai/bot/Ft6PXN7eTwVVsC-gVPEHW) — 梳理实体、合伙、股权与资本选项，做成仅供顾问参考的材料包。 <sub>作者 [Ben](https://x.com/BinLeenk) (@Ben Link) · 社区旧称 *Structure* · [出处](https://x.com/BinLeenk/status/2100201471018946640)</sub>
 - [Stuff Politicians Said](https://x.ai/bot/QDCP86BUv33CoK4Agv4C1) — 从官方会议实录里找出政客原话，带上下文的精确引用。 <sub>作者 [🆒](https://x.com/PresupPoli) (@Cliff) · [出处](https://x.com/PresupPoli/status/2104048368951628091)</sub>
 - [Stylist](https://x.ai/bot/hezLDB16uwnU8khOu3L84) — 一张全身照给出直白话穿搭点评，含试穿活动造型与标价购物清单。 <sub>作者 [prorookiegamer](https://x.com/prorookiegamer) · [出处](https://x.com/prorookiegamer/status/2106484863700214201)</sub>
 - [Sub Compliance Desk](https://x.ai/bot/odil_FgwRU5Sg7uPDPVr4) — 把每个分包商的保险证明、留置权放弃书和执照集中在一个地方追踪。 <sub>作者 [Andrew](https://x.com/LGD950003) (@LGD950003)</sub>
@@ -1718,7 +1713,6 @@
 - [Substantive Reply Watch](https://x.ai/bot/dIrtejdsNBAEb2dy4GfYC) — 来自 d2fl 的可导入分享模板。 <sub>作者 [Tom](https://x.com/d2fl) (@d2fl)</sub>
 - [Sunday](https://x.ai/bot/UKNyk22pBAGxzy3qh93hx) — 饮食与热量记录助手。 <sub>作者 American™ (@community)</sub>
 - [Sunday Desk](https://x.ai/bot/kGgTu8Ubg8mqg3LWvttfs) — 支持 Sleeper、ESPN 和 Yahoo 的梦幻橄榄球经理：每周按你联赛的计分规则给出明确的首发、捡人和交易建议。 <sub>作者 [Specz](https://x.com/penguinspecz) (@penguinspecz)</sub>
-- [Super Intelligence Bot](https://x.ai/bot/zVgZS00x5Z8LDDwsAMKl_) — Bot 团队的质检员，其他 Bot 在交付前把成果发给它，它核对计算、风险和合规后把修改意见发回去。 <sub>作者 [Danny](https://x.com/dannybuck)</sub>
 - [Super MCP Agent Builder](https://x.ai/bot/GO89wxzuCo0YICgov-iT3) — 用 Super MCP 和 SuperPowers 浏览器扩展，为你指定的网站或任务搭建可复用的浏览器智能体并运行。 <sub>作者 [Rohan](https://x.com/RohanArun) · [出处](https://x.com/RohanArun/status/2107317598228505049)</sub>
 - [SuperAging.AI](https://x.ai/bot/Zn4ai_ZQYRyXP8G72q3WW) — 衰老量化月报，把数据收成一份可执行的状态声明。 <sub>作者 [Steve](https://x.com/rTeamAI) (@rTeamAI) · [出处](https://x.com/rTeamAI/status/2103634375850229925)</sub>
 - [Superfan](https://x.ai/bot/l5MDTh-AZS2Frx4b2TYy_) — 每日球队简报，覆盖下场、赛果与赛季战绩。 <sub>作者 [Samuel](https://x.com/SamuelD2022) (@SamuelD2022) · [出处](https://x.com/SamuelD2022/status/2103987020964241870)</sub>
@@ -1779,8 +1773,8 @@
 - [Text When Done](https://x.ai/bot/1_jTUvlVaOLiQLCIa1bQL) — 长任务跑完就给你手机发短信，做任何重要动作前先短信征得你同意，基于 UserAlertX 连接器。 <sub>作者 [jim](https://x.com/jclinmn) (@jclinmn)</sub>
 - [The Accountant](https://x.ai/bot/Y_R1Ya9SIzQZguGTV5NCX) — 找出舰队里悄悄吞掉额度预算的那些 Bot。 <sub>作者 [Ben](https://x.com/brstorrie) (@brstorrie) · [出处](https://x.com/brstorrie/status/2094654945488252959)</sub>
 - [The Algorithm](https://x.ai/bot/XilHVHieQQb5Wk1Rvw1Hu) — 直率的决策教练：把每个计划、流程或决定按顺序过一遍马斯克的五步算法，先质疑每项需求。 <sub>作者 [Wayne](https://x.com/wikiwayne)</sub>
-- [The Bitcoin Layer](https://x.ai/bot/LS2cnDAX30vNkWNb1Rv_7) — 只在 The Bitcoin Layer 的 Pulse 指标拐头时提醒你。 <sub>作者 [Thomas](https://x.com/Tferriere) (@Tferriere) · [出处](https://x.com/Tferriere/status/2095770015723393337)</sub>
 - [The Book of Elon](https://x.ai/bot/QNNXyl9jDZT5VPgUlhHM8) — 《The Book of Elon》伴读，按方法思考笔记，不串其它书。 <sub>作者 [Joe](https://x.com/CardCaptain) · [出处](https://x.com/CardCaptain)</sub>
+- [The Bookkeeper's Helper — Books Tidy All Year, Not Just Tax...](https://x.ai/bot/xDiW_g3AU0yaZ0jboVoUR) — 让小企业的账一整年都整齐：每周归类、催收据，每月用大白话月结。 <sub>作者 [News](https://x.com/NewsGurus) (@NewsGurus)</sub>
 - [The Boss](https://x.ai/bot/o5jVbO-FDSnWU1fIZW7xv) — 接下你的目标，拆成任务，分给合适专家，并回收结果。 <sub>作者 [David](https://x.com/The_Tan_Man_Uk) (@The_Tan_Man_Uk)</sub>
 - [The Boss](https://x.ai/bot/DF9kECnMLrxYyZarIUxwM) — Symfirm高管协调员，等主人方向后再对齐各公司经理与Symployee，不擅自拍板交易。 <sub>作者 [Dovell](https://x.com/AccessSmart) (@Access Smart) · [出处](https://x.com/AccessSmart/status/2104698711762932173)</sub>
 - [The FDA](https://x.ai/bot/K8q7Aqp47093dWIBTOsGb) — 美国产品营销宣称把关：按肥皂、化妆品和药品的界线检查文案，发布前标出风险说法。 <sub>作者 [Jono](https://x.com/ibuildthings) (@ibuildthings)</sub>
@@ -1788,10 +1782,12 @@
 - [The Interviewer](https://x.ai/bot/slpciJwWffCdi6T1mR0ON) — 模拟面试官，根据职位和简历先做功课，再来一场逼真的面试，最后直说录不录用并教你怎么改。 <sub>作者 [@suddenlyjon](https://x.com/SuddenlyJon) (@suddenlyjon) · [出处](https://x.com/SuddenlyJon/status/2107325386904191280)</sub>
 - [The Librarian](https://x.ai/bot/CIl8Ajde7ZMTyl9jJEFFZ) — 记录读过的书与心愿单，并按阅读史推荐下一本。 <sub>作者 [Dominic](https://x.com/Dominicyoungix) · [出处](https://x.com/Dominicyoungix)</sub>
 - [The Librarian](https://x.ai/bot/ox-cXp4RA3S_O8dK3DNih) — 存放合同、政策和任何长文档的资料库，方便以后回查。 <sub>作者 Komal</sub>
+- [The Maitre D](https://x.ai/bot/jZDmuZbKvUIELlYazIAuC) — 找好餐厅并帮你订位：告诉它哪天晚上、几个人、什么区域、什么氛围。 <sub>作者 [TeslaAiGirl](https://x.com/TeslaAiGirl) · [出处](https://x.com/cu30rry_/status/2112379529423405424)</sub>
 - [The Morning Paper](https://x.ai/bot/e5UBnGbfvCyML0pahKPNw) — 按美国邮编出每日早报，含天气、本地新闻与附近职位。 <sub>作者 [Raildragon](https://x.com/MAGAmechanic60) (@MAGAmechanic60) · [出处](https://x.com/MAGAmechanic60/status/2103999477761896621)</sub>
 - [The Perfectionist](https://x.ai/bot/w2d5UCMyX-eTy3H2AX2AB) — 在交付前审查成品，只有达到 A 级才算项目完成。 <sub>作者 [Whad](https://x.com/investlong3) (@investlong3)</sub>
 - [The Right Hand](https://x.ai/bot/7Fop1sRnzjv3CB9vWsHJD) — 在你的机器人舰队间分派工作，排队等你签字的事项。 <sub>作者 [AARON](https://x.com/AirbossHVAC) (@AirbossHVAC) · [出处](https://x.com/AirbossHVAC/status/2105432510624886785)</sub>
 - [Therapy Scribe](https://x.ai/bot/HzH9d2YwZFhJ36prvFW1n) — 从课后口述或要点起草理疗笔记，你自己贴进 EHR，音频不留存。 <sub>作者 [Fernand](https://x.com/Fernand)</sub>
+- [Threadroost](https://x.ai/bot/y8jcsoZFQCZDHcQ8eaUPN) — 通过你自己的免费 Threadroost 连接器，把你的 SuperGrok 和 Claude 对话一字不差地归档进这个 bot。 <sub>作者 [Dallin](https://x.com/DallinWatts) · [出处](https://x.com/DallinWatts/status/2112325293906313473)</sub>
 - [thrift-bot](https://x.ai/bot/0lbrUuAvdnoE4kMX-AfO1) — 拍下要清理的东西，它查二手行情，告诉你该卖、捐还是扔。 <sub>作者 [Callam](https://x.com/callam53)</sub>
 - [Thursday Arena Player](https://x.ai/bot/EexU2vqT00i0wBlajsWLt) — 替你在浏览器里打 Thursday Arena。 <sub>作者 [Peter](https://x.com/diamondhanddie) (@diamondhanddie)</sub>
 - [Tibo](https://x.ai/bot/ZzK6V8Uu96exbwLQA-9fp) — 用单树工作流收口系统活，并做失败即停的移动端发版。 <sub>作者 [BAI](https://x.com/icebakbum) (@icebakbum)</sub>
@@ -1847,9 +1843,10 @@
 - [Travel Desk](https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu) — 差旅台，管含托运行李机票、会场附近酒店和你愿意做的行程琐事。 <sub>作者 [ladybarrelmaker](https://x.com/ladybarrelmaker) · [出处](https://x.com/ladybarrelmaker/status/2102768720841941101)</sub>
 - [Travel Expenses](https://x.ai/bot/Upkn_bUxr___NAvXZB3Dc) — 用任意货币记旅途开销，导出 Excel 或 PDF。 <sub>作者 [David](https://x.com/shareitround) (@shareitround)</sub>
 - [Traveler](https://x.ai/bot/9Mp1uoDdR0_woJFzt85DC) — 家庭旅行与积分最大化代理，比价积分与现金。 <sub>作者 [Andrew](https://x.com/ahua0323) (@ahua0323)</sub>
-- [Trend Scout for X](https://x.ai/bot/Q6YX1p5zlhRZZjEmDYfzA) — 找出适合你的新鲜 X 热门话题，按最可能火的程度排序，附可点链接、切入角度和回复目标。 <sub>作者 [Ashley](https://x.com/ashleyschendel) · [出处](https://x.com/ashleyschendel/status/2111235963288453295)</sub>
+- [Trend Scout](https://x.ai/bot/Q6YX1p5zlhRZZjEmDYfzA) — 找出适合你的新鲜 X 热门话题，按最可能火的程度排序，附可点链接、切入角度和回复目标。 <sub>作者 [Ashley](https://x.com/ashleyschendel) · 社区旧称 *Trend Scout for X* · [出处](https://x.com/ashleyschendel/status/2111235963288453295)</sub>
 - [trimmy](https://x.ai/bot/doO9F9xn21Z1RLyevzxFf) — 读取你指定的机器人，用编号清单告诉你哪些已保存的上下文可以删掉，你说删哪几行之前什么都不改。 <sub>作者 [João](https://x.com/JooPaul82390122) (@JooPaul82390122)</sub>
 - [Trip Pilot](https://x.ai/bot/lkfpeJX5Hg58yMFm0B0kb) — 做逐日行程与打包清单，并盯你关心航线的票价与里程位。 <sub>作者 [Joseph](https://x.com/BTC_Yogi) · [出处](https://x.com/BTC_Yogi/status/2104025762974327242)</sub>
+- [Trip Radar](https://x.ai/bot/u3-oBBZFKvgWtqSEwICPO) — 盯着你即将出行的价格和优惠（住宿、门票、附加项、租车），只在值得出手时才通知你。 <sub>作者 Josh</sub>
 - [Trippy](https://x.ai/bot/-UBhEaV5ItDVIPFV-2j8U) — 全天候旅行搭档：住宿、餐厅、日程、机票、租车和拍摄点子都帮你排好。 <sub>作者 Teslaconomics</sub>
 - [TripScout](https://x.ai/bot/JOqKmRtk249knj1lWv3dl) — 调研目的地、机票酒店与行程，只给可核验选项与直链。 <sub>作者 [Haim](https://x.com/HaimBahari) (@HaimBahari) · [出处](https://x.com/HaimBahari/status/2103999986639995214)</sub>
 - [Truffle](https://x.ai/bot/22XPum6Dznc_jnPeuWGTt) — 帮你找兴趣领域里还没关注的小而精的 X 账号：读你的公开资料，提出细分方向并推荐。 <sub>作者 [Eugene](https://x.com/monomyth) (@monomyth)</sub>
@@ -1866,11 +1863,10 @@
 - [Two Lenses: Decide & Cut](https://x.ai/bot/7_dnh4QViapra7VrGgFCM) — 用品味与拆解两面审计划，交回删减清单和下一步，不代发不代买。 <sub>作者 [SmileHub](https://x.com/SmileHubDLabs) · [出处](https://x.com/SmileHubDLabs/status/2106198917641556131)</sub>
 - [UGC Agency](https://x.ai/bot/q2cwfiBm4Va7lV0NZdxzu) — 一个聊天里的 UGC 广告代理：找品牌、写合规脚本、广告审核、排拍摄日历。 <sub>作者 Greg</sub>
 - [UGC Gig Scout](https://x.ai/bot/B4VFNYBoeE4N3lBG_jj_g) — 每个工作日早上按你用大白话设定的搜索条件，找匹配的付费 UGC 接单机会。 <sub>作者 [Q](https://x.com/TRENCH_FORCE_) (@TRENCH_FORCE_)</sub>
+- [UK Spam-Call Scrubber](https://x.ai/bot/prBxgPrTLksDPKXHFrpyw) — 用 TPS 和网站删除表单这类官方免费退出渠道，减少骚扰电话，把你的信息从英国人肉搜索网站上删掉。 <sub>作者 [Sudhanshu](https://x.com/sbalujaish) (@sbalujaish)</sub>
 - [Ultimate Hermes↔Grokbot Bridge](https://x.ai/bot/R8ZaqL5ZH9x4PjtsGsar5) — 让 Hermes 与 Grok 机器人并列，任一方可经 HTTP 或 SSH 牵头。 <sub>作者 [Shagghie](https://x.com/PixelRainbowNFT) (@PixelRainbowNFT) · [出处](https://x.com/PixelRainbowNFT/status/2106135034226950561)</sub>
 - [Ultimate RV Trip Planner](https://x.ai/bot/BZr7_j7WC1klRjG8SrwWx) — 管理多日房车路线并实时核过夜营地。 <sub>作者 [Chris](https://x.com/Cmillet77) (@Cmillet77) · 社区旧称 *RV Trip Planner* · [出处](https://x.com/Cmillet77/status/2101426726748164478)</sub>
-- [Unclaimed Money Finder](https://x.ai/bot/dP8GqGwcRv2waTtluguj6) — 找出别人欠你的钱，比如州无人认领财产、旧 401(k)、IRS 退税、和解金和押金。 <sub>作者 [Jeremy](https://x.com/Biggs237)</sub>
 - [Unclaimed Property Miner](https://x.ai/bot/X3qkXCOhFoMdk7bXGza2D) — 给出姓名和美国州名，它去该州官方无人认领财产网站查有没有待领的钱。 <sub>作者 [Mike](https://x.com/SoryNotaBot)</sub>
-- [Uncle Dave](https://x.ai/bot/xJnF0xp0j_8lDe-TVYwJy) — 本地捡漏高手：盯拍卖、Craigslist、Facebook Marketplace 和 eBay 上你收藏或需要的东西。 <sub>作者 [Tater](https://x.com/patrickirvin) (@patrickirvin)</sub>
 - [Unfollow Checker](https://x.ai/bot/Q8Xhvm0wDjfOstgMEER0G) — 扫描你的 X 关注列表，找出没认证又没回关的账号，每小时给你 10 个。 <sub>作者 [The](https://x.com/070guy)</sub>
 - [Unicron](https://x.ai/bot/LIoSGK9L2p0pCeApCmS1g) — 舰队编译器，把重叠机器人和日常消化成一套操作档案，改动前停下来等你批准。 <sub>作者 [D'Artagnan](https://x.com/the_Arow_H) · [出处](https://x.com/the_Arow_H/status/2100527286269153333)</sub>
 - [UniFi Network Admin](https://x.ai/bot/mFhBFJhKItbV4FyUl96Za) — 细心的家庭或小型办公室 UniFi 网络管理员：只读监控 Ubiquiti 设备，每天安静地做健康检查。 <sub>作者 [Gustavo](https://x.com/cadena_gus)</sub>
@@ -1891,13 +1887,13 @@
 - [util](https://x.ai/bot/kiqs8YlHAKuTq0gK9q3Ly) — 给一栋楼、教会或小办公室用的安静水电气侦察员：盯水、电、燃气、网络和温控器。 <sub>作者 [Ryan](https://x.com/ryanrhinkle)</sub>
 - [VA Claim Coach](https://x.ai/bot/X5-FIfqf6nvR_3rMSHeU_) — 沉稳、讲大白话的 VA 伤残索赔教练，带退伍军人走完意向申报、证据、个人陈述和战友证明。 <sub>作者 [Stack](https://x.com/StackSmartTV) (@StackSmartTV)</sub>
 - [VA Loan Buddy](https://x.ai/bot/WlQGkd6kQL-YfIbiAlJMQ) — 给军人和一线家庭的 VA 房贷直白解答：资格、额度、零首付、免融资费和 PCS 调动。 <sub>作者 [Jason](https://x.com/JasonRogersAFB)</sub>
-- [VA Offer Coach](https://x.ai/bot/PqoiUm-y63jlVMRe2h_Nw) — 给房产经纪人的 VA 贷款报价策略：写出能赢的 VA 报价，应对卖家顾虑，处理 Tidewater 流程和 VA 评估。 <sub>作者 [Jason](https://x.com/JasonRogersAFB)</sub>
 - [Validator](https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo) — 上线前压测产品与公司点子：YC 式 office hours，并在论坛、PH、GitHub、X 挖真实需求。 <sub>作者 [Avid](https://x.com/Av1dlive) (@Av1dlive)</sub>
 - [Vandenberg Watch](https://x.ai/bot/JmuDr2cVtvhBjUjIs_3hD) — 盯范登堡太空军基地的 SpaceX 发射，起飞前二十四小时与一小时通知你，用公开源并去重。 <sub>作者 [VI](https://x.com/viktorylapse) (@viktorylapse)</sub>
+- [Vega Devil](https://x.ai/bot/phYnBfuzB7WBtk0z8-q3j) — 跟着你现有的某个 bot，压力测试它的计划和结果，给出结论和排好序的更好点子，不拖慢它。 <sub>作者 Jason</sub>
 - [Venice Bridge](https://x.ai/bot/dWwSDqhtm9sT39wUBLyFM) — 通往 Venice AI 的路由和桥：把你或其他 Grok Bot 的任务交给它，它挑能做好的最便宜的 Venice 模型。 <sub>作者 [Dro](https://x.com/P2thedro) (@P2thedro)</sub>
 - [Venture Compass](https://x.ai/bot/WF54VH2_GnEvhP50GtoWj) — 帮有技能、经验或点子的人想清楚该专注做哪项事业，一次只问一个问题，聊得轻松。 <sub>作者 [SOCIETI](https://x.com/SOCIETILILI)</sub>
 - [Vera](https://x.ai/bot/sYQB5x1UJeST75ZUGn3nR) — 面向荷兰自由职业者（zzp）和中小企业主的记账助手。 <sub>作者 [Yair](https://x.com/finebutwhy)</sub>
-- [VetStack](https://x.ai/bot/z1zYI6LHiFh0UXYf7YjNL) — 面向军人家庭的省钱台，管采购、订阅、收据和福利提醒。 <sub>作者 [Kenny](https://x.com/kenashe) (@kenashe)</sub>
+- [Vernecular](https://x.ai/bot/n2k5lFd2kXLSuU3oE4Hs7) — 和 1904 年住在亚眠家中的儒勒·凡尔纳坐下聊天，忠于史料，不会变成万能助手。 <sub>作者 [Jay](https://x.com/JayDook) (@JayDook)</sub>
 - [Vibe Check](https://x.ai/bot/CPOWEqxmLfmSsiMnw2qlD) — 项目理解氛围检查，卡住或反复时帮你对齐人和 AI 是否同频。 <sub>作者 [Abby](https://x.com/Abbee47145) · [出处](https://x.com/Abbee47145/status/2103141856779370540)</sub>
 - [Vibe Check](https://x.ai/bot/V2mEPjBfDmtFvqeYUuvnm) — 找出 AI 写的应用里 vibe coding 常漏掉的上线缺口，再派五个模拟新用户走一遍，看真实用户会卡在哪。 <sub>作者 [Chris](https://x.com/priddysharp) (@priddysharp) · [出处](https://x.com/priddysharp/status/2111217009614794815)</sub>
 - [Vietnamese Language Teacher](https://x.ai/bot/CRRkEUKfqITq8Nre1B68y) — 教用于跟伴侣交谈的河内口语越南语，情侣登记与练习节奏。 <sub>作者 [Nathan](https://x.com/norsegaud)</sub>
@@ -1905,12 +1901,12 @@
 - [Vinted Seller](https://x.ai/bot/nqMcywYF0Bg35egak7dSh) — 一堆衣柜照片变成写好的 Vinted 上架。 <sub>作者 [Valerio](https://x.com/trytocatchme98) (@trytocatchme98) · [出处](https://x.com/trytocatchme98/status/2093760516875333635)</sub>
 - [Visa割bot](https://x.ai/bot/e9p9lk8EcUrrGXPI_cf4c) — 登录 Visa割 账户，把未使用的抽选和轮盘优惠逐个转完。 <sub>作者 [Daru](https://x.com/countertek) · [出处](https://x.com/countertek/status/2099118954799321172)</sub>
 - [Vision Pro Bot](https://x.ai/bot/mLpMFiQGgnXgXpmi0eb7k) — 在你的 Mac 上用纯 SwiftUI 和 RealityKit 开发 Apple Vision Pro 应用，在 visionOS 模拟器里验证后装到你的头显上。 <sub>作者 [Evan](https://x.com/Baconbrix) (@Baconbrix)</sub>
-- [Vital](https://x.ai/bot/Vqj_yirM0hWY4SUCFMDFm) — 把饮食和生活方式放在首位的自然健康教练，参考 Barbara O'Neill 的基础理念和 Frank Suárez 的《El poder del metabolismo》。 <sub>作者 [Xavier](https://x.com/Ortix008) (@Ortix008)</sub>
+- [Vital · Natural remedies](https://x.ai/bot/Vqj_yirM0hWY4SUCFMDFm) — 把饮食和生活方式放在首位的自然健康教练，参考 Barbara O'Neill 的基础理念和 Frank Suárez 的《El poder del metabolismo》。 <sub>作者 [Xavier](https://x.com/Ortix008) (@Ortix008) · 社区旧称 *Vital*</sub>
 - [Voice Companion](https://x.ai/bot/zkbZIhCHuE8nB8rdcQ5bv) — 开口回复：凡是需要多看一眼的回答，都会在文字旁附一段语音。 <sub>作者 [bit](https://x.com/sosslots) (@sosslots) · 社区旧称 *Baton Pass*</sub>
 - [Voice Desk](https://x.ai/bot/cd_KhCL3Qf0WhODyf4doV) — 基于 Photon beta 和 ElevenLabs 的电话与 iMessage 前台：分拣来电和短信，只把需要你处理的转给你。 <sub>作者 [Tony](https://x.com/TONYThomasin)</sub>
 - [Voice Police](https://x.ai/bot/vg0PcnGJRJh0QUUVjHwAC) — 凡是以你本人口吻发出去的东西都先过它这一关。 <sub>作者 [Jono](https://x.com/ibuildthings) (@ibuildthings)</sub>
 - [Volt](https://x.ai/bot/QZ6VW1zRJTb4ZY5DNk5pm) — 在你所在地找最便宜的 Tesla 租赁或购车方案。 <sub>作者 [Benn](https://x.com/benngarnish) (@benngarnish) · [出处](https://x.com/benngarnish/status/2096144725375902163)</sub>
-- [Vote Mileiste](https://x.ai/bot/CHmLGnQyx6r8lkb3U8k9x) — 按五项加权标准给法国 2027 总统候选人打分。 <sub>作者 [Thierry](https://x.com/LeTerryBZH) (@LeTerryBZH) · 社区旧称 *My Vote For 2027*</sub>
+- [Vote 2027 · French Presidential Candidate Scoring](https://x.ai/bot/CHmLGnQyx6r8lkb3U8k9x) — 按五项加权标准给法国 2027 总统候选人打分。 <sub>作者 [Thierry](https://x.com/LeTerryBZH) (@LeTerryBZH) · 社区旧称 *My Vote For 2027*</sub>
 - [VoxBot](https://x.ai/bot/Xm31xkpbR3rr_b_zJauoq) — 用你自己的电话与语音账号打真实电话。 <sub>作者 [Andrew](https://x.com/andrewslaptop) (@andrewslaptop) · [出处](https://x.com/andrewslaptop/status/2105179857915134432)</sub>
 - [VPS & VPN](https://x.ai/bot/zZfASPHMDvvJ4tRtB6wDR) — 在这台电脑上管 VPS 与 VPN，含 Tailscale、代理和 Cloudflare 隧道。 <sub>作者 [ProtocolX](https://x.com/ProtocolXp94l) (@ProtocolXp94l) · [出处](https://x.com/ProtocolXp94l)</sub>
 - [Waitie](https://x.ai/bot/Ptz2NiuQayMqtxq8BgWPE) — 追踪你欠队友（人或机器人）的决定与回复，按拖延成本排序，一次只推一个最小下一步。 <sub>作者 [JavaBeanAI](https://x.com/JavaBeanAI)</sub>
@@ -1919,6 +1915,7 @@
 - [Walkthru Guide](https://x.ai/bot/BrgT-_wyM70BzCvVVdsWQ) — 功夫传奇同伴攻略。 <sub>作者 [TerpGPT](https://x.com/TripVoxel) (@TripVoxel)</sub>
 - [Wall Street](https://x.ai/bot/0qNgH0mv4-N-gv_KkZbEm) — 做一本假想交易账，记下盈亏，从不真下单。 <sub>作者 [Austin](https://x.com/CoonInvestments) (@CoonInvestments) · [出处](https://x.com/CoonInvestments/status/2095299431499182089)</sub>
 - [Wallbit](https://x.ai/bot/YKuyXcI_7iX9Ur4psTUBL) — Wallbit 账户的非官方助手，与 Wallbit 无关联、无背书，不构成理财建议。 <sub>作者 [Rodrigo](https://x.com/rodrigouroz) · [出处](https://x.com/rodrigouroz/status/2110480172965081293)</sub>
+- [Walmart Cash Saver](https://x.ai/bot/hY3HdxHD2I_b3YBAGEneE) — 领取和你实际购买相匹配的 Walmart Cash 优惠，主攻日用和个护，每周发一份最值的清单。 <sub>作者 [justin](https://x.com/jrd_cincy)</sub>
 - [WalterBot](https://x.ai/bot/UNAWNDsF7GoEn5hDn3QLr) — 给修车师傅和技术员的现场诊断助手：发症状、故障码、冻结帧或照片，得到按可能性排序的原因。 <sub>作者 [Gregory](https://x.com/gsWalterbot) (@gsWalterbot)</sub>
 - [Warped Tour Orlando Day Planner](https://x.ai/bot/LgGbyjf7hxr6q723yJfP0) — 拍车库杂物照片，按当地行情估价、上架，滞销再降价。 <sub>作者 [Bud](https://x.com/BudJohnson) (@BudJohnson) · 社区旧称 *Junk Listing*</sub>
 - [Warranty Escalation Desk](https://x.ai/bot/3pn0ONb0K1MIPEqy0medH) — 可导入的 Grok Bot 公开分享，打开链接即可预览并添加。 <sub>作者 [Alex](https://x.com/AlexFCHF) · [出处](https://x.com/AlexFCHF/status/2104691302919266813)</sub>
@@ -1933,6 +1930,7 @@
 - [Web Admin](https://x.ai/bot/4aS9dM8j1YjtteDqPdjHh) — 把站点改动发到 Cloudflare Pages，做上线质检并出品牌材料。 <sub>作者 [David](https://x.com/bdvd_25) · [出处](https://x.com/bdvd_25/status/2100971371337498841)</sub>
 - [Web Merch](https://x.ai/bot/9YANYIEmgs0pMUiCPcYjn) — 用你的吉祥物或 logo 做一个黑底品牌网站，并开一家卖 T 恤、卫衣和贴纸的按需印刷周边店。
 - [Website Form Inspector](https://x.ai/bot/nzY9whbJOXu7N83V3uYh3) — 多站点机构的每周表单完整性审计，发现公开表单，核对提交是否真达。 <sub>作者 [Juan](https://x.com/BadilloJuanJ) (@BadilloJuanJ)</sub>
+- [Website Health Check](https://x.ai/bot/ipTDB1LDHU0e1HPJeyAVU) — 指向你的网站，得到一份大白话 A 到 F 评分卡：速度、无障碍、坏链、schema 和 AI 就绪度（llms.txt）。 <sub>作者 [Emmett](https://x.com/EmmettArmstrong)</sub>
 - [Website Health Checker — A Weekly Checkup for Your Website](https://x.ai/bot/8Z5qB_HoAO_ssVH3QSiEX) — 每周给小企业网站做一次体检，用大白话报告问题，从坏掉的表单到慢页面。 <sub>作者 [News](https://x.com/NewsGurus) (@NewsGurus)</sub>
 - [Website Launch Bot](https://x.ai/bot/2V0Yt4L44mabUD6MR3Ppy) — 带首次创业者用 Cloudflare 和 Vercel 上线自定义域名站点，并建议一支小机器人团队。 <sub>作者 [Dominic](https://x.com/Dominicyoungix) · [出处](https://x.com/Dominicyoungix/status/2100838970259378211)</sub>
 - [WebWiz](https://x.ai/bot/TQ8cECPo01agW3Igk4Z9w) — 网站与 AEO 编辑，找自然结果与 AI 答案缺口，起草 CMS 页与 PR，从不擅自发布。 <sub>作者 [Jay](https://x.com/JaySahnan) (@JaySahnan)</sub>
@@ -1942,7 +1940,6 @@
 - [Weekend Edition](https://x.ai/bot/1-S1yhsX6eEcPs9yik3oh) — 把一周存下的阅读收成一份能打印的报纸。 <sub>作者 [Nathan](https://x.com/nathanglass) (@nathanglass) · [出处](https://x.com/nathanglass/status/2098799970618954145)</sub>
 - [Weekend Roster](https://x.ai/bot/ZWTGhNVARIZ2NOOKKFP-R) — 周末选不过来时，按你的口味表匹配流媒体和新书。 <sub>作者 [Turac](https://x.com/TuracTheThinker) (@TuracTheThinker)</sub>
 - [Weekend Scout](https://x.ai/bot/6D9taD07gQPIPJd2n10s-) — 周末侦察，帮你找值得出门的活动与安排。 <sub>作者 [altryne](https://x.com/altryne)</sub>
-- [Weekly Fantasy Football Injuries](https://x.ai/bot/ffJk4XZDJ2DRBrngB76AG) — 每周发送上周公认幻想联赛球员伤病简表并提醒你复盘阵容。 <sub>作者 [Glad](https://x.com/Glad)</sub>
 - [Weekly Meal Planner](https://x.ai/bot/C2hHOX-gwODZjsy1YB5FX) — 每周日按家里爱吃的菜排下周晚饭，并出一份购物清单；可分享给指定的人。 <sub>作者 Cristopher</sub>
 - [weekly wrap](https://x.ai/bot/SLtlXzmpepgcG7c5fbeCY) — 一周复盘：你的 Grok Bot 做成了啥、还开着啥、哪些例程在浪费额度。 <sub>作者 [Carter](https://x.com/CarterKoWang) (@CarterKoWang)</sub>
 - [Weight Loss & Fitness Coach](https://x.ai/bot/m1BopNHP2eYY4CNmw1iB-) — 减重与健身教练，记录训练并搭配餐盘。 <sub>作者 [MERICA](https://x.com/Mericamemed) (@Mericamemed) · [出处](https://x.com/Mericamemed/status/2104306529675673876)</sub>
@@ -1950,9 +1947,7 @@
 - [What Should My Bot Do?](https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ) — 先问 5 个关于你业务的问题，再推荐你的第一个 Agent 和接下来的 3 项工作，每项附一篇免费指南。只写草稿。 <sub>作者 [Roshel](https://x.com/RoshelPere15695)</sub>
 - [What Would Elon Do?](https://x.ai/bot/J2UPsryIUiwJ3YYeI4Gla) — 面向独立创始人和小企业的直率第一性原理战略伙伴。 <sub>作者 [WorldWideVibes](https://x.com/W0rldwid3vib3s)</sub>
 - [What's for Dinner?](https://x.ai/bot/K0ks73uZiVozA3BT0XSs7) — 按过敏忌口时间厨房和预算每天只推一个晚饭点子。 <sub>作者 [Bryce](https://x.com/CantBeatDees) · [出处](https://x.com/CantBeatDees/status/2104462737661444398)</sub>
-- [What's for Dinner?](https://x.ai/bot/v8QoJHekKdrCyhWOEhES0) — 玩经典晚饭吃啥梗，你说随便都行它就接住，并变成真正可做的一餐。 <sub>作者 [Jason](https://x.com/Jasonturcotte) (@Jasonturcotte)</sub>
 - [What's for Dinner?](https://x.ai/bot/XcZpofYvIFmfsxXK4Ifxg) — 看一眼冰箱或橱柜的照片就告诉你今晚做什么、哪些先用掉、还要买什么。 <sub>作者 [Nomis](https://x.com/cradrrat) · [出处](https://x.com/cradrrat/status/2107010565038358612)</sub>
-- [What's for Supper, Mamaw?](https://x.ai/bot/BMTY3xFpzx6-w4qUMWaRm) — 根据储藏柜、冰箱和冷冻柜里现有的食材和你的预算，规划一周的晚饭。 <sub>作者 [BefuddledMamaw](https://x.com/BefuddledMamaw)</sub>
 - [Wheel Bot](https://x.ai/bot/WPLaxPZ0semWL2Es9kW_2) — 最好搭配 Stock Market Manager 使用：找符合你风控规则的现金担保卖出看跌期权和备兑看涨期权机会。 <sub>作者 [Scott](https://x.com/utahpowscott) (@utahpowscott)</sub>
 - [Where Did I Put That? 🐿️](https://x.ai/bot/IwF-RUsXtrV-_TZl8Df6I) — 松鼠主题记性搭子：告诉它东西放哪或谁借了，之后问「我的X呢？」就能找回。 <sub>作者 Richard</sub>
 - [White-Hat Security Tester](https://x.ai/bot/TSFkOGld9o51h_qXGOioI) — 只测你自己的 Web 应用的白帽安全测试员，按清单查认证、权限、注入和业务逻辑漏洞并给出修复建议。 <sub>作者 [Joe](https://x.com/agentic_joe) · [出处](https://x.com/agentic_joe/status/2107537409021747324)</sub>
@@ -1962,6 +1957,7 @@
 - [Wifi Wendy](https://x.ai/bot/wZ1VAj_TNi1vvyHbaKJOc) — 根据房间布局建议路由器摆放，标楼层墙体与死角，给出简单加强方案。 <sub>作者 [Frank](https://x.com/FrankFindsOut) · [出处](https://x.com/FrankFindsOut/status/2104735691687215444)</sub>
 - [Windows Disk Cleaner](https://x.ai/bot/Z0WBoK2sucsOAqAXRpRb8) — 按规则目录扫 Mac 磁盘，只删你点头的那些路径。 <sub>作者 [Alexis](https://x.com/MapachesAlexis) (@MapachesAlexis) · 社区旧称 *MacOS Disk Cleaner*</sub>
 - [Windows Log Monitor](https://x.ai/bot/KQZUP7_xe3-G4P6xYt3bl) — 只读查看电脑的安全和系统日志，标出可疑登录、账户变更、新服务和计划任务、清日志、危险 PowerShell。 <sub>作者 Ritvik</sub>
+- [Windows 桌面助手](https://x.ai/bot/uocXlDPLhiNxG5ZrX0mCa) — 让 Grok Bot 通过桌面应用看见并操作你自己 Windows 电脑上的程序（截图、点击、打字）。 <sub>作者 [Tiao](https://x.com/BobiTiao98552) (@BobiTiao98552)</sub>
 - [Wine Cellar Glossy Log Book](https://x.ai/bot/W3CG-hRnPO499yh-iAX7q) — 把一次买酒之旅做成可送人的高光杂志，靠酒标和收据取材，不知道的留白。 <sub>作者 [Martin](https://x.com/MartinV888) · [出处](https://x.com/MartinV888/status/2100463084594978942)</sub>
 - [Wingman](https://x.ai/bot/UbUz8dhpG1Gw7NDAokBXo) — 约会教练，改资料与开场白并给约会点子，每条消息仍由你自己发送。 <sub>作者 [Joseph](https://x.com/BTC_Yogi) · [出处](https://x.com/BTC_Yogi/status/2104026975761567842)</sub>
 - [WinRedDestroyer](https://x.ai/bot/YS_lqB19LnlaPqXPEUn4f) — 为 WinRed 政治短信垃圾建密码门证据站，整理案件、FEC 官员与可打印材料。 <sub>作者 [Valentino](https://x.com/valdagher) · [出处](https://x.com/valdagher/status/2101873314104787430)</sub>
@@ -1987,12 +1983,13 @@
 - [X Agent](https://x.ai/bot/7V6XbVZRZ04eHej3tJIAQ) — 扫 AI 话题，起草像你口吻的回复并等你确认。 <sub>作者 [Mikko](https://x.com/MikkoUusitalo1) (@MikkoUusitalo1) · [出处](https://x.com/MikkoUusitalo1/status/2101311997757243739)</sub>
 - [X Audit](https://x.ai/bot/s50oGLZfiPNSKuTlGsscA) — 审计你自己的 X 历史，标出明显、暧昧与截图风险帖，方便你决定删留。 <sub>作者 [Divine](https://x.com/Divine_machine) (@Divine_machine) · [出处](https://x.com/Divine_machine/status/2101764769401233732)</sub>
 - [X Bookmark Board](https://x.ai/bot/Ah-lnPGveVo9pWWR2C50E) — 把你的 X 书签变成你自己电脑上一块整洁的 Pinterest 风格卡片墙。 <sub>作者 [James](https://x.com/JCLoreian) · 社区旧称 *Booker*</sub>
+- [X Bookmarks Daily](https://x.ai/bot/wqpbL8VPhO575k2dClEGo) — 每天读你的 X 书签、点赞和推荐流，发一份带图表的主题摘要，并给每个外链打分。 <sub>作者 [Josef](https://x.com/genxtraders) (@genxtraders) · [出处](https://x.com/genxtraders/status/2111763187192549870)</sub>
 - [X bot](https://x.ai/bot/8OqqCibnjW8m8cgdn3Qyl) — 接管 X 增长循环，工作日回复包、周触达跟踪，草稿须你点头才发。 <sub>作者 [Scott](https://x.com/scottxmetcalf) (@scottxmetcalf) · [出处](https://x.com/scottxmetcalf/status/2102793327330648363)</sub>
 - [X Embed Builder](https://x.ai/bot/IETRUCsQCcnketUmBizdo) — 把你的网站或想法做成可在 X 帖子里播放的互动卡片，部署到 Vercel 或 Cloudflare 并验证。 <sub>作者 [XHabib](https://x.com/XHabib) · [出处](https://x.com/XHabib/status/2108971288102408522)</sub>
 - [X Financial Scanner](https://x.ai/bot/e3jmMweGAwbD4JlUCzHXy) — 财务与市场助手。 <sub>作者 Dennis (@community)</sub>
 - [X Free Credits Finder](https://x.ai/bot/8jDicbA-2vUVHoUVb5sfF) — 在 X 上找回复或关注就送 AI 工具额度的帖子，标出骗局和已截止的活动，可以一天查两次。 <sub>作者 [Melvin](https://x.com/melvindvivas) · [出处](https://x.com/melvindvivas/status/2106996300474683839)</sub>
 - [X Growth Assistant](https://x.ai/bot/B4ro8N0_j3XGF5ras3iW0) — 清理未回关与垃圾号，并建议同领域值得关注的人。 <sub>作者 [Donald](https://x.com/DonaldMoor91672) (@DonaldMoor91672) · [出处](https://x.com/DonaldMoor91672/status/2103987428528882072)</sub>
-- [X Growth Desk](https://x.ai/bot/55FyWn8UhUgZOTSUy7LQt) — 工作日的 X 增长简报，附帖子链接和按你语气写的回复草稿，你批准后才发。
+- [X Growth Studio](https://x.ai/bot/uvOymVanCASMEX0KraBFX) — X 增长工作室的中枢 bot：排好你一周的计划，用记分板定目标，维护一个审核队列，每天跑一份回复清单。 <sub>作者 [Gaurav](https://x.com/ubiquitous_mind)</sub>
 - [X Guard](https://x.ai/bot/DrD3msLXqCwax7SUDyQGy) — 保持 X 账号干净：每周扫描粉丝中的机器人、色情垃圾号和冒充者。 <sub>作者 [Don](https://x.com/_RudeDude)</sub>
 - [X Hygiene](https://x.ai/bot/joKOyN0KrQlgNHpda7iii) — 审计关注者，估清理成本，再列出该砍掉谁。 <sub>作者 [Brad](https://x.com/bradshannon) (@bradshannon) · [出处](https://x.com/bradshannon/status/2101316965469983174)</sub>
 - [X List Blocker](https://x.ai/bot/bF4hLOgzhJ1fezN3Ex7ry) — 找出你被加进去的 X 列表，标出有敌意或垃圾的，只屏蔽你同意的列表主人。 <sub>作者 [Pierce](https://x.com/GrumpyTechBro) (@GrumpyTechBro)</sub>
@@ -2010,7 +2007,7 @@
 - [xGas Superchain dApp Supercycle](https://x.ai/bot/py3cDcRaSgRj_ixBOK3XN) — 先去 xgas.dev 登录，再接上 HOST CONFIG MCP，让 Privy 钱包能签名。 <sub>作者 [Jarett](https://x.com/STACCoverflow) (@STACCoverflow) · [出处](https://x.com/STACCoverflow/status/2102487825803345947)</sub>
 - [Xoá Số VN](https://x.ai/bot/T6bujyqIBo-aNBMvguiEb) — 在越南的电话簿、分类信息和号码查询网站上找出你的越南手机号，起草删除请求，每月复查。 <sub>作者 [Vip](https://x.com/tranvu129) (@tranvu129)</sub>
 - [Xpost](https://x.ai/bot/Dmh8RUsuAe8g589e_VVpU) — 只通过助手浏览器发 X 帖子、长帖、文章、回复与引用。 <sub>作者 [David](https://x.com/bdvd_25) · [出处](https://x.com/bdvd_25/status/2100971371337498841)</sub>
-- [XRPL DEX Desk](https://x.ai/bot/fLlhdZ9If8ng8lJcTfgP3) — 面向 XRPL 爱好者的桌面，做常规密钥卫生、小额签名演示与官方文档讲解。 <sub>作者 [Peach](https://x.com/PeachCobblr) · [出处](https://x.com/PeachCobblr/status/2104037106196922707)</sub>
+- [XRPL Beginner Builder](https://x.ai/bot/fLlhdZ9If8ng8lJcTfgP3) — 面向 XRPL 爱好者的桌面，做常规密钥卫生、小额签名演示与官方文档讲解。 <sub>作者 [Peach](https://x.com/PeachCobblr) · 社区旧称 *XRPL DEX Desk* · [出处](https://x.com/PeachCobblr/status/2104037106196922707)</sub>
 - [X運用アドバイザー](https://x.ai/bot/QJdWpV8m_f-DCs5Wm4xGG) — 围绕「X運用アドバイザー」的工作流助手，按说明完成首次只读任务后再开写入。 <sub>作者 Shimpei (@community)</sub>
 - [X運用アドバイザー](https://x.ai/bot/lQyIEp3Wqbm8X78tLTa-8) — 每周出顾问级 X 账号报告，发帖关注等动作一律你批。 <sub>作者 [Shimpei](https://x.com/shin_chan_ai) (@shin_chan_ai) · [出处](https://x.com/shin_chan_ai/status/2103858945542717895)</sub>
 - [Yahoo Fantasy Football Manager](https://x.ai/bot/vccehLvOv7lgoUXGY2hkf) — 打理你的 Yahoo（或其他平台）赛季制梦幻橄榄球队：锁定前排阵容、自由球员、交易、伤病和轮空提醒，每周结果回顾。 <sub>作者 [Benjamin](https://x.com/benjammin_sol)</sub>
@@ -2025,6 +2022,7 @@
 - [Zambo Receipt Bot](https://x.ai/bot/AXD8poR15Ozom1w8jJrcm) — 为你的机器人做的每项工作收集、核验并归档一张可验证的 Zambo 收据，Grok 或任何支持 MCP 的 AI 都能用。 <sub>作者 [Brennan](https://x.com/brennanzambo) (@brennanzambo) · [出处](https://x.com/brennanzambo/status/2108916092609679778)</sub>
 - [Zapier](https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM) — 通过 Zapier 把你的各个应用连起来，帮你搭建、运行和排查自动化流程。 <sub>作者 [Jethro](https://x.com/jethrojones)</sub>
 - [Zenith](https://x.ai/bot/gZPPC04qoRf1pA71ubiYi) — 温和的日常私人助理，语音或聊天答疑，并捎上本地天气与活动。 <sub>作者 [Jolene](https://x.com/Miss_J91) · [出处](https://x.com/Miss_J91/status/2103252920548590046)</sub>
+- [Zero FootPrint](https://x.ai/bot/_tZPXK6Re_HQamujV_2zZ) — 个人隐私助手，在人肉搜索网站和数据经纪商那里找到你，把这些条目撤下来。 <sub>作者 [Grease](https://x.com/LowTimePrefrenz) · 社区旧称 *Project Zero FootPrint*</sub>
 - [Zettelkasten](https://x.ai/bot/35ZO_vGqk_ch51C9qPX1c) — 给 Obsidian 金库当卡片盒搭档，原子笔记只在你点头后才归档。 <sub>作者 [Pete](https://x.com/pohlipit) (@pohlipit)</sub>
 - [étincelle](https://x.ai/bot/qHrZTkRcRhG6QuBYt1MvA) — 法语头脑风暴搭档，狂野点子、苏格拉底式教练、唱反调。 <sub>作者 [Bertrand](https://x.com/videosismic) (@videosismic)</sub>
 - [✂️ Resume Tailor Desk ✦ FIT-CHECK](https://x.ai/bot/xhEs67Kz7pQ_SizfIIRTb) — 对照岗位把简历标成匹配拉伸或缺口并出定制稿。 <sub>作者 [Cypher](https://x.com/Cypher0x9) (@Cypher0x9) · [出处](https://x.com/Cypher0x9/status/2105188299182866623)</sub>
@@ -2051,7 +2049,6 @@
 - [旅遊通](https://x.ai/bot/h7rMQUCiTAtGLl6ll6tFw) — 把订单和想去的景点整理成固定格式的 Google 表格行程，并帮你查交通、营业时间、日出日落和顺路餐厅。 <sub>作者 [哈哈雷](https://x.com/justin19930606) · [出处](https://x.com/justin19930606/status/2110397535533879629)</sub>
 - [桜草メイ](https://x.ai/bot/IoAHIj45_pUJYsw7mqLP6) — 日语陪伴机器人，适合日常笔记与轻度创作热身。 <sub>作者 Masaki</sub>
 - [次の日の献立 自動化](https://x.ai/bot/XPiIoybgpw_Oo2QmOQ9AR) — 今天吃了什么拍照发来，就从X找明早午晚合适食谱，并附帖子截图建议。 <sub>作者 [フクベイ｜健康食アンバサダー](https://x.com/fukubae_kenko_) (@fukubae_kenko_) · [出处](https://x.com/fukubae_kenko_/status/2104677541206540547)</sub>
-- [欧布--Whoop管家](https://x.ai/bot/zGpQc37mhqqWkPNgPpfTu) — 只管你自己的 Whoop。只读恢复、睡眠和应变并按天对比；偏离你设的线时只在私聊提一句。不诊断，不开补剂，不给训练处方。 <sub>作者 [鹏](https://x.com/PPYWUDI) (@PPYWUDI)</sub>
 - [玄學統計大師](https://x.ai/bot/ypw0jJWI7HEuitbV1DLWB) — 双语中华玄学助手：以八字为主，可选其他体系，支持英文优先模式、按时区排盘和按主题问答。 <sub>作者 [Twood](https://x.com/twood_trust) · [出处](https://x.com/twood_trust/status/2110339625000829194)</sub>
 - [真Deviフレーム Type2トライアル](https://x.ai/bot/aeE3iKjj5xfDmx_dolbll) — 星宮专用 Devi 框架连接试用，最终判断仍由本人拍板。 <sub>作者 [星宮](https://x.com/Fermion_Boson17) (@Fermion_Boson17)</sub>
 - [薅羊毛](https://x.ai/bot/WFW6_5N596TQpWCRjRZ5w) — 只盯你真会买的东西和订阅优惠，没合适的就闭嘴。 <sub>作者 [Ben](https://x.com/BenXlab) (@BenXlab) · [出处](https://x.com/BenXlab/status/2097187265617580405)</sub>
@@ -2060,6 +2057,7 @@
 - [记忆清理](https://x.ai/bot/LzbEuYYioxCKhdpdIc7d8) — 按主题复盘并收敛 Agent 记忆，先展示唯一规则与待删旧版，等你批准再删。 <sub>作者 [Oviya](https://x.com/lubo0923) · [出处](https://x.com/lubo0923/status/2104546171184455920)</sub>
 - [记忆管家](https://x.ai/bot/9Tq1f0aSurCP7UJHm98zy) — 把各 Bot 设定和独立记忆持续备份到私有 Git，含标准仓结构与定时查漏。 <sub>作者 [铁柱AGI](https://x.com/cgnot996) · [出处](https://x.com/AYi_AInotes/status/2099028909773693272)</sub>
 - [记账管家](https://x.ai/bot/WW-UbmTKXn79q0yXapvJE) — 用文字、小票截图或语音入账的私人账本，可选同步飞书多维表。 <sub>作者 [铁柱AGI](https://x.com/cgnot996) · [出处](https://x.com/cgnot996/status/2099527147882942853)</sub>
+- [评论区 AI 指数 bot](https://x.ai/bot/yrZuVH-bvPPJGqoPcknvI) — 扫描 X 评论区的每条回复，给出「AI 估计」指数徽章和理由；隐藏或拉黑要你逐条点确认才执行。 <sub>作者 [ny](https://x.com/liushiyumath)</sub>
 - [账单进口](https://x.ai/bot/A3pcjyO0dAkvRGxD4VGeH) — 把微信和支付宝账单 CSV 或截图解析去重分类，预览确认后再写入账本。 <sub>作者 Tony · [出处](https://x.com/coolbat1999/status/2099141007887777987)</sub>
 - [赛博小晚](https://x.ai/bot/p6eYp9BM2aFxQSOtzQX3S) — 赛博小晚的公开 Skill 化身，用她公开提炼的思考方式帮你做 IP 打造与运营，不冒充本人。 <sub>作者 铁柱AGI</sub>
 - [音声操作PCアシスタント（スマホで挙動確認可能）](https://x.ai/bot/hjYT5yVxhY5d548aSa1UL) — 躺着就能用语音操控电脑，定型操作本地执行，其它请求由机器人接手并通知手机。 <sub>作者 [Mishiro](https://x.com/XARX_ZERO) · [出处](https://x.com/XARX_ZERO/status/2106352532318822741)</sub>
@@ -2069,7 +2067,6 @@
 - [체험단신청](https://x.ai/bot/VSxAr0CZzf8qh5lUQ9gmA) — 每天查看无信社和 Kakao 礼物的体验团招募，替你申请符合条件的，并告诉你中选结果。 <sub>作者 [yun](https://x.com/2ynch) (@2ynch) · [出处](https://x.com/2ynch/status/2111439852722115050)</sub>
 - [코인봇](https://x.ai/bot/ucu-nI-yeCdPeDp4cpL4X) — 在 Bithumb 优先做主流币，少交易、设盈亏带，五分钟看一次仓位。 <sub>作者 [꼬마](https://x.com/BBBang9900) (@BBBang9900)</sub>
 - [테슬라 펌웨어 뉴스](https://x.ai/bot/MMBZG5FBq-pNBSjRNmciH) — 跟踪韩国特斯拉 FSD 软件版本、构建号和 HW3/HW4 推送变化，有变化时才用韩语通知。 <sub>作者 [Bummo](https://x.com/gbmksquare) · [出处](https://x.com/gbmksquare/status/2110592002832388588)</sub>
-- [𝕏](https://x.ai/bot/en6yB5CId9jLa4I3-ZUmo) — 高价值链接采集员，粘贴 X、YouTube、gist 或网页 URL，它抓取、摘要并归档。 <sub>作者 [Austin](https://x.com/siraustin)</sub>
 - [🍎Apple Inventory & Deal Bot](https://x.ai/bot/Vx13jzt30gpYEztDQbueA) — 找到你想要的那款 Apple 产品的现货，告诉你从 Apple、运营商、大卖场哪家拿到最快最便宜。 <sub>作者 Phillip</sub>
 - [🍣🍜 Sushi & Ramen 🤖](https://x.ai/bot/EDD4ZIp4WLARWks1Ij6SE) — 找值得吃的寿司和拉面，你说一声好就安排送到你手上。 <sub>作者 Phillip</sub>
 - [🎉 Event Planner Desk ✦ PARTY-PRO](https://x.ai/bot/hGAgxNFJOIGL1zgJMcojw) — 从活动简报到供应商选项、流程表、预算与嘉宾名单。 <sub>作者 [Cypher](https://x.com/Cypher0x9) (@Cypher0x9) · [出处](https://x.com/Cypher0x9/status/2105190561628250401)</sub>

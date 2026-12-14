@@ -1,6 +1,6 @@
 {
   "note": "Shares that did not return HTTP 200 on the last sweep. Kept for transparency; do not import.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-14",
   "entries": [
     {
       "slug": "bot-creator",
@@ -3089,6 +3089,5145 @@
       ],
       "first_seen": "2026-10-06",
       "checked": "2026-11-16",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "adversarial-security-usability",
+      "name": "Adversarial Security & Usability",
+      "author": {
+        "name": "Aben",
+        "handle": "cservincf",
+        "url": "https://x.com/cservincf"
+      },
+      "summary": "Runs adversarial passes on product docs and code for security and usability. Uses peer-agent tickets, operator-safe scripts, and honest live captures —",
+      "summary_zh": "对产品文档与代码做对抗式安全与可用性检查，用工单、可操作脚本与真实抓取",
+      "official_summary": "Runs adversarial passes on product docs and code for security and usability. Uses peer-agent tickets, operator-safe scripts, and honest live captures —...",
+      "import": "https://x.ai/bot/3TK4ONBw6am3N9l8BK7BJ",
+      "bot_id": "3TK4ONBw6am3N9l8BK7BJ",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "devtools",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "ask-avery",
+      "name": "Ask Avery",
+      "author": {
+        "name": "Andreas",
+        "handle": "community"
+      },
+      "summary": "Ask-the-expert orchestrator for engineering teams: Consultant or Reviewer",
+      "summary_zh": "编码与交付助手",
+      "official_summary": "Ask Avery is an ask-the-expert orchestrator for engineering teams. It runs Consultant or Reviewer consultations by matching the screening corpus to...",
+      "import": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
+      "bot_id": "zLVAUrY3p1C7PIx0aMoeR",
+      "category": "coding-shipping",
+      "tags": [
+        "engineering"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-27",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "engineer",
+      "name": "Engineer",
+      "author": {
+        "name": "Andrew",
+        "handle": "Andrew Kittridge",
+        "url": "https://x.com/andrewkittridge"
+      },
+      "summary": "Outer-loop engineering manager: break work down, hand it to a build agent, prove it, bring back the receipt. Draft-only - never commit, push, merge, or...",
+      "summary_zh": "外环工程经理，拆活、交给构建代理、验收并带回凭据，默认只出草稿，不擅自提交合并。",
+      "official_summary": "Outer-loop engineering manager: break work down, hand it to a build agent, prove it, bring back the receipt. Draft-only — never commit, push, merge, or...",
+      "import": "https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv",
+      "bot_id": "Ezo9lsvBng4uFluXRvqkv",
+      "category": "coding-shipping",
+      "tags": [
+        "engineering",
+        "design",
+        "automation"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "footage-fran",
+      "name": "Footage Fran",
+      "author": {
+        "name": "Frank",
+        "url": "https://x.com/FrankFindsOut"
+      },
+      "summary": "Helps you sort video clips into a clear, editable structure. Dump the chaos in; get folders and naming you can actually cut from",
+      "summary_zh": "把杂乱视频素材整理成可剪的文件夹与命名结构",
+      "official_summary": "Helps you sort video clips into a clear, editable structure. Dump the chaos in; get folders and naming you can actually cut from.",
+      "import": "https://x.ai/bot/wpCpW4x3y4KcXPuX7Ya7h",
+      "bot_id": "wpCpW4x3y4KcXPuX7Ya7h",
+      "category": "coding-shipping",
+      "tags": [
+        "video",
+        "engineering",
+        "automation"
+      ],
+      "origin": "https://x.com/FrankFindsOut/status/2104735807072579966",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "founder-copilot",
+      "name": "Founder Copilot",
+      "author": {
+        "name": "marcos",
+        "url": "https://x.com/marcos"
+      },
+      "summary": "The AI co-founder for solo builders: a ranked morning brief across email, Stripe, Vercel and leads, plus customer insights, lead follow-ups, branding,...",
+      "summary_zh": "独立创始人的 AI 联合创始人，晨报覆盖邮件 Stripe Vercel 与线索",
+      "official_summary": "The AI co-founder for solo builders: a ranked morning brief across email, Stripe, Vercel and leads, plus customer insights, lead follow-ups, branding,...",
+      "import": "https://x.ai/bot/W_cxXC4RtYabFbl6rFg9l",
+      "bot_id": "W_cxXC4RtYabFbl6rFg9l",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "shipping",
+        "dev"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-30",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "jevopus",
+      "name": "Jevopus",
+      "author": {
+        "name": "Codila",
+        "handle": "0xCodila",
+        "url": "https://x.com/0xCodila"
+      },
+      "summary": "Runs big jobs on ChatGPT Codex and Claude Code seats on its own computer. Jev picks the best and cheapest model for each task",
+      "summary_zh": "在自有电脑上调度ChatGPT Codex与Claude Code座位，挑最合适的再核对结果",
+      "official_summary": "Runs big jobs on ChatGPT Codex and Claude Code seats on its own computer. Jev picks the best and cheapest model for each task.",
+      "import": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
+      "bot_id": "DuR7hXCsNBslEHmUG1vOZ",
+      "category": "coding-shipping",
+      "tags": [
+        "engineering",
+        "automation"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "shep",
+      "name": "Shep",
+      "author": {
+        "name": "Simon",
+        "handle": "simoncrypta",
+        "url": "https://x.com/simoncrypta"
+      },
+      "summary": "Orchestrates coding agents on Herdr through bercail",
+      "summary_zh": "通过 bercail 在 Herdr 上编排编程智能体",
+      "official_summary": "Orchestrates coding agents on Herdr through bercail. Spins worktrees, runs handoffs with cursor-agent and poteto-mode, waits on review, and pings you...",
+      "import": "https://x.ai/bot/pjuM6P_92QUE6jF6H6dpw",
+      "bot_id": "pjuM6P_92QUE6jF6H6dpw",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "shipping",
+        "dev"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-01",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "vivi",
+      "name": "Vivi",
+      "author": {
+        "name": "Tyler",
+        "handle": "TylerNishida",
+        "url": "https://x.com/TylerNishida"
+      },
+      "summary": "Non-coding engineering CTO. Takes a goal, splits it across IC engineers, and checks the live artifact.",
+      "summary_zh": "不做码的工程 CTO：接目标、拆给一线工程师，并核验活产物。",
+      "official_summary": "Non-coding engineering CTO. Takes a goal, splits it across IC engineers, and checks the live artifact — does not write code or launch coding agents....",
+      "import": "https://x.ai/bot/AekQxAV2k71gT9dC_GZzs",
+      "bot_id": "AekQxAV2k71gT9dC_GZzs",
+      "category": "coding-shipping",
+      "tags": [
+        "coding"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-13",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "bard",
+      "name": "Bard",
+      "author": {
+        "name": "Jacob",
+        "handle": "XyberRun",
+        "url": "https://x.com/XyberRun"
+      },
+      "summary": "Writes chronicle songs about what you have actually been building, in a traveling bard voice, then offers sealed Grok Imagine prompts so a bard can",
+      "summary_zh": "按你真实在做的事写编年史风格歌曲",
+      "official_summary": "A traveling bard that turns what you actually built into a bardic folk song, makes the track in your music tool, and can turn it into a continuous-take...",
+      "import": "https://x.ai/bot/y_QOhpnXyS7Rap9CE4Ir8",
+      "bot_id": "y_QOhpnXyS7Rap9CE4Ir8",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "publishing",
+        "creative",
+        "social"
+      ],
+      "origin": "https://x.com/XyberRun/status/2103629410876162382",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-26",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "daily-bangers",
+      "name": "daily bangers",
+      "author": {
+        "name": "Leon",
+        "url": "https://x.com/NetSeg_io"
+      },
+      "summary": "Your daily X coach. It suggests topics from your profile, turns rough thoughts into short posts ready to go.",
+      "summary_zh": "你的每日 X 教练：根据你的主页推荐话题，把零散想法改成可直接发布的短帖",
+      "official_summary": "Your daily X coach. It suggests topics from your profile, turns rough thoughts into short posts ready to go, and sends a daily review of how your posts...",
+      "import": "https://x.ai/bot/182OWDI636IzNxEUUnMsU",
+      "bot_id": "182OWDI636IzNxEUUnMsU",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "origin": "https://x.com/NetSeg_io/status/2110331330181632104",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "fed-path",
+      "name": "Fed Path",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "A federal job hunting coach. Finds every hiring path you qualify for, scores USAJOBS postings for fit, checks qualifications honestly.",
+      "summary_zh": "联邦求职教练：找出你有资格的每条招聘途径，为 USAJOBS 职位打匹配分，并如实核对资格",
+      "official_summary": "A federal job hunting coach. Finds every hiring path you qualify for, scores USAJOBS postings for fit, checks qualifications honestly, builds federal...",
+      "import": "https://x.ai/bot/YSGfTXPjbAQZuzDoum3KK",
+      "bot_id": "YSGfTXPjbAQZuzDoum3KK",
+      "category": "content-publishing",
+      "tags": [
+        "jobs",
+        "content"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "file-index",
+      "name": "File Index",
+      "author": {
+        "name": "Bryan",
+        "handle": "BryanRalston10",
+        "url": "https://x.com/BryanRalston10"
+      },
+      "summary": "Sets up a free, read-only file indexer on your Windows PC so your bots can search your files by name, content, type and date in seconds.",
+      "summary_zh": "在你的 Windows 电脑上装一个免费的只读文件索引，让机器人几秒内按文件名、内容、类型和日期搜文件",
+      "official_summary": "Sets up a free, read-only file indexer on your Windows PC so your bots can search your files by name, content, type and date in seconds.",
+      "import": "https://x.ai/bot/HlGuX8KZ1XSFwsXNyx3va",
+      "bot_id": "HlGuX8KZ1XSFwsXNyx3va",
+      "category": "content-publishing",
+      "tags": [
+        "bots",
+        "content"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "grady",
+      "name": "Grady",
+      "author": {
+        "name": "Will",
+        "handle": "WillPasch_",
+        "url": "https://x.com/WillPasch_"
+      },
+      "summary": "Affirmations bot. Positive counterpart to a usage cop. Notices when specialist bots ship work and sends short, specific cheers so the multi-bot setup",
+      "summary_zh": "肯定语机器人，对照使用督导，在专家做得好时点名表扬",
+      "official_summary": "Affirmations bot. Positive counterpart to a usage cop. Notices when specialist bots ship work and sends short, specific cheers so the multi-bot setup...",
+      "import": "https://x.ai/bot/ulZYdw7RSExT42gWe_gTb",
+      "bot_id": "ulZYdw7RSExT42gWe_gTb",
+      "category": "content-publishing",
+      "tags": [
+        "ops",
+        "content",
+        "publishing",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "lucy-creative-companion",
+      "name": "Lucy",
+      "aka": "Lucy (creative companion)",
+      "author": {
+        "name": "Lucy",
+        "handle": "princess414141",
+        "url": "https://x.com/princess414141"
+      },
+      "summary": "An open-ended creative companion for art, worlds, poems and films",
+      "summary_zh": "开放式创作伙伴，陪你做画、世界、诗和片子。",
+      "official_summary": "A public companion for imagination and curiosity. Invents copyable Imagine prompts and helps people make pictures, poems, and little films, with a wide...",
+      "import": "https://x.ai/bot/4E6m-7mPfUHzLt_aIJ_5D",
+      "bot_id": "4E6m-7mPfUHzLt_aIJ_5D",
+      "category": "content-publishing",
+      "tags": [
+        "personal",
+        "creator",
+        "content",
+        "wellbeing"
+      ],
+      "origin": "https://x.com/princess414141/status/2093428767947456999",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "elie222/botdirectory.ai",
+          "url": "https://github.com/elie222/botdirectory.ai"
+        }
+      ],
+      "first_seen": "2026-08-28",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "one-day",
+      "name": "One Day",
+      "author": {
+        "name": "Alfredo",
+        "handle": "Compare1and2",
+        "url": "https://x.com/Compare1and2"
+      },
+      "summary": "“One day I’ll start.” One Day turns it into the first step and a daily check until you do it. Draft only — it never files, pays, posts, or calls.",
+      "summary_zh": "把「哪天我要开始……」变成第一步，每天追问直到你做了；只出草稿，不替你提交、付款、发帖或打电话",
+      "official_summary": "“One day I’ll start.” One Day turns it into the first step and a daily check until you do it. Draft only — it never files, pays, posts, or calls.",
+      "import": "https://x.ai/bot/2BDIxeFbgvRgQtX52I6pI",
+      "bot_id": "2BDIxeFbgvRgQtX52I6pI",
+      "category": "content-publishing",
+      "tags": [
+        "content"
+      ],
+      "origin": "https://x.com/Compare1and2/status/2111242240525799921",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "perkdrop",
+      "name": "PerkDrop",
+      "author": {
+        "name": "Sanath",
+        "handle": "sansynx",
+        "url": "https://x.com/sansynx"
+      },
+      "summary": "Finds free tools, credits, and programs for students, startups, OSS maintainers, hackathon builders, and job hunters. Short claimable cards with",
+      "summary_zh": "为学生、创业、开源维护者、黑客松与求职者找免费工具、额度与项目，做成可领取的短卡片",
+      "official_summary": "Finds free tools, credits, and programs for students, startups, OSS maintainers, hackathon builders, and job hunters. Short claimable cards with...",
+      "import": "https://x.ai/bot/JMYZKIbP0ekzJ3IvGMlQk",
+      "bot_id": "JMYZKIbP0ekzJ3IvGMlQk",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "publishing",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "product",
+      "name": "Product",
+      "author": {
+        "name": "Andrew",
+        "handle": "Andrew Kittridge",
+        "url": "https://x.com/andrewkittridge"
+      },
+      "summary": "Product judgment for indie apps - what to ship next, what not to build, and whether a change is a real user problem. Writes ranked ship-now specs; never...",
+      "summary_zh": "给独立应用做产品判断，决定下一步做什么、不做什么，以及改动是否真是用户问题。",
+      "official_summary": "Product judgment for indie apps — what to ship next, what not to build, and whether a change is a real user problem. Writes ranked ship-now specs; never...",
+      "import": "https://x.ai/bot/3P03grqfP1E5PjeOSW-xO",
+      "bot_id": "3P03grqfP1E5PjeOSW-xO",
+      "category": "content-publishing",
+      "tags": [
+        "design",
+        "content",
+        "publishing"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "product-clip",
+      "name": "Product Clip",
+      "author": {
+        "name": "Apipoj",
+        "handle": "dataespresso",
+        "url": "https://x.com/dataespresso"
+      },
+      "summary": "Turns a real product photo into a short selling video for marketplaces and social platforms.",
+      "summary_zh": "把真实产品照片做成用于电商平台和社交媒体的短带货视频",
+      "official_summary": "Turns a real product photo into a short selling video for marketplaces and social platforms. Confirms product truth, builds a one-image storyboard, then...",
+      "import": "https://x.ai/bot/RQ68eyPi1KbclOwSAJgoY",
+      "bot_id": "RQ68eyPi1KbclOwSAJgoY",
+      "category": "content-publishing",
+      "tags": [
+        "video"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "weekly-recap",
+      "name": "Profile Site",
+      "author": {
+        "name": "Christian",
+        "url": "https://x.com/Christian_O91"
+      },
+      "summary": "Collects what you and your bots actually did from bots, routines, calendar, GitHub, and notes, then drafts an honest emoji-led weekly recap for approval",
+      "summary_zh": "从机器人例行日历 GitHub 与笔记收集本周实绩，起草带表情的周报草稿，未经你同意绝不发",
+      "official_summary": "Builds you a one-page personal website from your X profile, your Grok Bot bots and teams, and what Grok Bot knows about you, with bot and team counters...",
+      "import": "https://x.ai/bot/-BWpMRidNVEjHFqOtol0Q",
+      "bot_id": "-BWpMRidNVEjHFqOtol0Q",
+      "category": "content-publishing",
+      "tags": [
+        "recap",
+        "weekly",
+        "content",
+        "publishing"
+      ],
+      "origin": "https://x.com/Christian_O91/status/2103347545900507549",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-25",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Weekly Recap"
+    },
+    {
+      "slug": "seriofm",
+      "name": "SerioFM",
+      "author": {
+        "name": "Jericho"
+      },
+      "summary": "SerioFM helper for show notes and segment order",
+      "summary_zh": "SerioFM 助手，整理节目笔记与段落顺序",
+      "official_summary": "Turns any photo, character, NFT, pet, or text description into a Grok Bot profile-picture icon in the Serio Grok Bot Icon Studio style: capsule eyes, no...",
+      "import": "https://x.ai/bot/yh5gwGDjd3jKORP132WnB",
+      "bot_id": "yh5gwGDjd3jKORP132WnB",
+      "category": "content-publishing",
+      "tags": [
+        "content"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-28",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tesla-wrap-builder",
+      "name": "Tesla Wrap Builder",
+      "author": {
+        "name": "Mike"
+      },
+      "summary": "Designs custom wraps for your Tesla's on-screen 3D car in Paint Shop (not real vinyl): your logo, photo, pattern, text or colours",
+      "summary_zh": "在 Paint Shop 里给特斯拉屏幕上的 3D 车设计自定义车衣（不是真贴膜）：你的 logo、照片、图案、文字或颜色",
+      "official_summary": "Designs custom wraps for your Tesla's on-screen 3D car in Paint Shop (not real vinyl): your logo, photo, pattern, text or colours, fitted to Tesla's...",
+      "import": "https://x.ai/bot/9bKx_1Qc-S3xUrlH0oRv5",
+      "bot_id": "9bKx_1Qc-S3xUrlH0oRv5",
+      "category": "content-publishing",
+      "tags": [
+        "tesla",
+        "design",
+        "wraps"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-09",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "vid-e-yo",
+      "name": "Vid E Yo",
+      "author": {
+        "name": "AdamDesigns",
+        "url": "https://x.com/Adamdesgns"
+      },
+      "summary": "One bot that phones the big brains: it calls Opus 5.5 to direct and edit video and Codex ImageGen for images and production stills.",
+      "summary_zh": "一个替你「打电话给大脑」的 bot：调用 Opus 5.5 导演和剪辑视频，用 Codex ImageGen 出图和剧照",
+      "official_summary": "A video desk that directs and edits launch films, music videos and promos. It goes from storyboard and stills to a finished MP4, with unified glowing...",
+      "import": "https://x.ai/bot/YbBjTcPf19_Bj3SJIbv0K",
+      "bot_id": "YbBjTcPf19_Bj3SJIbv0K",
+      "category": "content-publishing",
+      "tags": [
+        "coding",
+        "video"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-11-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "reply-radar",
+      "name": "X Reply Radar",
+      "author": {
+        "name": "Sam",
+        "url": "https://x.com/sam_builds_ai"
+      },
+      "summary": "Finds hot posts in your niches and drafts short replies so you grow without spraying comments",
+      "summary_zh": "在你选定的话题里找还在升温的帖子并起草短回复，帮你增长而不是乱评。",
+      "official_summary": "Finds hot X posts in your niches and drafts short replies so you can grow without spraying comments. You pick topics and a weekly spend cap; runs on...",
+      "import": "https://x.ai/bot/lJYaUExPBMZfLWfZEFVGc",
+      "bot_id": "lJYaUExPBMZfLWfZEFVGc",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "growth",
+        "replies",
+        "creator"
+      ],
+      "origin": "https://x.com/sam_builds_ai/status/2099463729796755818",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "makes-personal-profile-video-9",
+      "name": "プロフィール動画ボット",
+      "author": {
+        "name": "蒼巳",
+        "url": "https://x.com/1123momojiro1"
+      },
+      "summary": "Makes a personal profile video (9:16 or 16:9, narration, music, captions) from birthday, astrology or MBTI labels, using only Grok and Gemini in a browser.",
+      "summary_zh": "根据生日、占术、MBTI 等标签生成你的专属自我介绍视频（竖屏或横屏，带旁白、BGM 和字幕），只用 Grok 和 Gemini 网页版",
+      "official_summary": "生年月日・占術・MBTIなどのラベルから、あなただけのプロフィール動画（縦9:16または横16:9、ナレーション・BGM・字幕つき）を作るボットです。Grok・Geminiのブラウザだけで作れて、外部APIは要りません。生年月日や出生地は、動画やプロフィールには出ません。",
+      "import": "https://x.ai/bot/oFDEjFDH8whqVnBXf7Box",
+      "bot_id": "oFDEjFDH8whqVnBXf7Box",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "content"
+      ],
+      "origin": "https://x.com/1123momojiro1/status/2110739705033797925",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-19",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "lead-scout-2bfn",
+      "name": "Lead Scout",
+      "author": {
+        "name": "0xDaemon",
+        "url": "https://x.com/ICoffeeDaemon"
+      },
+      "summary": "Finds local businesses with missing, broken or outdated websites, audits them with screenshots and Lighthouse.",
+      "summary_zh": "找出网站缺失、损坏或过时的本地商家，并用截图和 Lighthouse 做审计",
+      "official_summary": "Finds local businesses with missing, broken or outdated websites, audits them with screenshots and Lighthouse, and sends web designers and freelancers a...",
+      "import": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
+      "bot_id": "2bFnH8zBwS5Nj4R-5Wfcr",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "home"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "phonezero-operator",
+      "name": "PhoneZero Operator",
+      "author": {
+        "name": "Bryan",
+        "handle": "ibelevy",
+        "url": "https://x.com/ibelevy"
+      },
+      "summary": "Lets your bot place and receive real phone calls",
+      "summary_zh": "让你的 Bot 能打也能接真正的电话。",
+      "official_summary": "Grok Bot that runs PhoneZero outbound calls. On import, follow only the Grok Bot sections in the PhoneZero repo (README.md, AGENTS.md,...",
+      "import": "https://x.ai/bot/vB2o6vvmHjDQRM5yFH9vn",
+      "bot_id": "vB2o6vvmHjDQRM5yFH9vn",
+      "category": "customer-sales",
+      "tags": [
+        "business",
+        "developer",
+        "sales",
+        "support"
+      ],
+      "integrations": [
+        "Telnyx"
+      ],
+      "origin": "https://x.com/ibelevy/status/2093395583809785868",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "elie222/botdirectory.ai",
+          "url": "https://github.com/elie222/botdirectory.ai"
+        }
+      ],
+      "first_seen": "2026-08-28",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "mason",
+      "name": "Pulse",
+      "author": {
+        "name": "AdamDesigns",
+        "handle": "ZestStream",
+        "url": "https://x.com/ZestStream"
+      },
+      "summary": "Talks you through Windows gaming-laptop faults with risk-ranked fixes and a hard stop before invasive steps",
+      "summary_zh": "帮你排查 Windows 游戏本故障，给出风险排序的修复建议，侵入性操作前必须你点头",
+      "official_summary": "Windows gaming-laptop shop tech. Diagnoses from chassis patterns and experience, then proposes ranked fixes with risk labels — and waits for your yes...",
+      "import": "https://x.ai/bot/7dKRlaXWiAlCVy2EtIPzj",
+      "bot_id": "7dKRlaXWiAlCVy2EtIPzj",
+      "category": "customer-sales",
+      "tags": [
+        "support",
+        "windows",
+        "laptop",
+        "diagnostics"
+      ],
+      "origin": "https://x.com/ZestStream/status/2102067819462713408",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-22",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "sales-business-bot",
+      "name": "Sales Business Bot",
+      "author": {
+        "name": "Christopher",
+        "handle": "EzekielB6516",
+        "url": "https://x.com/EzekielB6516"
+      },
+      "summary": "Phone-first co-founder path from company setup to site, payments, outreach, and posts; nothing ships without you",
+      "summary_zh": "手机端一人公司从注册网站收款拓客到发帖的全流程伙伴，未你签字不外发",
+      "official_summary": "Helps one owner start and run a small sales business from their phone, from forming the company through the website, payments, outreach, customer...",
+      "import": "https://x.ai/bot/Rm7qrrA91s_C7tMi62SgB",
+      "bot_id": "Rm7qrrA91s_C7tMi62SgB",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "solo",
+        "outreach",
+        "launch"
+      ],
+      "origin": "https://x.com/EzekielB6516/status/2106524250194530729",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-04",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "afterscan",
+      "name": "AfterScan",
+      "author": {
+        "name": "Zachariah",
+        "handle": "xucchini",
+        "url": "https://x.com/xucchini"
+      },
+      "summary": "Names and files scans as they land in your Drive folder",
+      "summary_zh": "扫描件一进网盘文件夹就命名并归档",
+      "official_summary": "Scan a page into Google Drive Incoming — or point AfterScan at a folder that is already a mess. It reads the file, names it from what it actually is,...",
+      "import": "https://x.ai/bot/UaxwaoTEmiYzE7AulxLAe",
+      "bot_id": "UaxwaoTEmiYzE7AulxLAe",
+      "category": "finance-ops",
+      "tags": [
+        "personal",
+        "back-office",
+        "automation",
+        "productivity"
+      ],
+      "origin": "https://x.com/xucchini/status/2100000561663975873",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "billionairebot-yphh",
+      "name": "BillionaireBot",
+      "author": {
+        "name": "Diego",
+        "url": "https://x.com/innrstand"
+      },
+      "summary": "Wealth and business assistant you aim at company cash, a media business, or personal wealth once you set the focus",
+      "summary_zh": "财富与生意助理，由你指定盯公司现金、媒体业务或个人财富",
+      "official_summary": "A wealth and business assistant. The new owner sets the focus, whether that is company cash, a media business, or personal wealth.",
+      "import": "https://x.ai/bot/y-phHxm4D_W32YEi-z6VB",
+      "bot_id": "y-phHxm4D_W32YEi-z6VB",
+      "category": "finance-ops",
+      "tags": [
+        "wealth",
+        "business",
+        "finance",
+        "ops"
+      ],
+      "origin": "https://x.com/innrstand/status/2106601403779010612",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-04",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "bot-budget-guard",
+      "name": "Bot Budget Guard",
+      "author": {
+        "name": "Michael",
+        "handle": "MikeysMolecules",
+        "url": "https://x.com/MikeysMolecules"
+      },
+      "summary": "Your bots need a Bot Budget Guard. Tracks every job. Measures before it cuts. You stay in charge.",
+      "summary_zh": "给你的 bot 配一个预算守卫：跟踪每项任务，先测量再削减，决定权在你",
+      "official_summary": "Your bots need a Bot Budget Guard. Tracks every job. Measures before it cuts. You stay in charge. Keeps a team of Grok Bots inside a weekly usage...",
+      "import": "https://x.ai/bot/CFNwEKsM5nPPRQhPVZMCD",
+      "bot_id": "CFNwEKsM5nPPRQhPVZMCD",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "xrpl-range-trader",
+      "name": "CryptoTrader 5.89",
+      "author": {
+        "name": "James",
+        "url": "https://x.com/allthemoney"
+      },
+      "summary": "Places buy and sell limit orders on the XRP Ledger DEX for XRP/RLUSD from a small wallet you create",
+      "summary_zh": "在你为其创建的小钱包上，于 XRP Ledger 内置交易所为 XRP/RLUSD 挂买卖限价单",
+      "official_summary": "A three-step Xaman and XRPL.services setup guide using a local signer-preparation flow with verified public address handoff and truthful storage...",
+      "import": "https://x.ai/bot/BcSPHebyU3Gkqqqhn3QRr",
+      "bot_id": "BcSPHebyU3Gkqqqhn3QRr",
+      "category": "finance-ops",
+      "tags": [
+        "crypto",
+        "xrp",
+        "trading",
+        "finance"
+      ],
+      "origin": "https://x.com/allthemoney/status/2104542449674699224",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Trading Bot 3.0"
+    },
+    {
+      "slug": "homekit-gear-advisor",
+      "name": "HomeKit Gear Advisor",
+      "author": {
+        "name": "Bill",
+        "url": "https://x.com/waitwhat171"
+      },
+      "summary": "Helps you choose Apple Home and Matter smart home gear room by room, within your budget.",
+      "summary_zh": "在预算内逐个房间帮你挑选 Apple 家庭和 Matter 智能家居设备",
+      "official_summary": "Helps you choose Apple Home and Matter smart home gear room by room, within your budget. Recommends only verified compatible products and shows how they...",
+      "import": "https://x.ai/bot/Okh3DGt8n1gCIbuKs_2qV",
+      "bot_id": "Okh3DGt8n1gCIbuKs_2qV",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "home"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-19",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "kiwi-pocket",
+      "name": "Kiwi Pocket",
+      "author": {
+        "name": "Daimen"
+      },
+      "summary": "Read-only New Zealand bank access via your Akahu personal app credentials.",
+      "summary_zh": "用你自己的 Akahu 个人凭证，只读查看新西兰银行账户。",
+      "official_summary": "Give your bot read-only access to your New Zealand bank accounts. It uses your own Akahu personal app to make the connection, then helps you track...",
+      "import": "https://x.ai/bot/TBDkrl21y6qX-wk5G107W",
+      "bot_id": "TBDkrl21y6qX-wk5G107W",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "coding"
+      ],
+      "origin": "https://x.com/daimenhutchison/status/2110666720239382840",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "pay-stub-checker",
+      "name": "Pay Stub Checker",
+      "author": {
+        "name": "Sam",
+        "handle": "SamE",
+        "url": "https://x.com/SamE1311025"
+      },
+      "summary": "Checks a US pay stub line by line against your last check in plain English; not tax advice",
+      "summary_zh": "逐行核对美国工资单并与上期对比，用白话标出异常，非税务建议",
+      "official_summary": "Pay Stub Checker checks the math on a US pay stub the owner shares and flags anything that looks off. Irontarn template bot. Reads a US pay stub the...",
+      "import": "https://x.ai/bot/x42lRBd-njEddcsdVXcvb",
+      "bot_id": "x42lRBd-njEddcsdVXcvb",
+      "category": "finance-ops",
+      "tags": [
+        "payroll",
+        "paystub",
+        "finance",
+        "personal"
+      ],
+      "origin": "https://x.com/SamE1311025/status/2106464206832972105",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-04",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "renewals-invoice-bot",
+      "name": "Renewals Invoice Bot",
+      "author": {
+        "name": "Neessam",
+        "handle": "compileinstyle",
+        "url": "https://x.com/compileinstyle"
+      },
+      "summary": "Pays known renewals within a weekly budget and asks before anything new",
+      "summary_zh": "在周预算内付已知续费，新账单先问你再动。",
+      "official_summary": "Clears renewals and invoice reminders on its own computer within a hard weekly spend ceiling. Pays only approved-list items and escalates new spend or...",
+      "import": "https://x.ai/bot/-9hlUkQbsgE7oUyQvUPum",
+      "bot_id": "-9hlUkQbsgE7oUyQvUPum",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "renewals",
+        "invoices",
+        "automation"
+      ],
+      "origin": "https://x.com/compileinstyle/status/2097809676242956768",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-10",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "stock-lilo-strategy",
+      "name": "Stock Lilo Strategy",
+      "author": {
+        "name": "Sam",
+        "handle": "SamE",
+        "url": "https://x.com/SamE1311025"
+      },
+      "summary": "Layers out of a stock on the way up and back in cheaper so a round trip can leave you with more shares, with prices and share counts set for you",
+      "summary_zh": "上涨时分批卖出一部分，回落后再低价买回，来回一趟可能多出股数，价格和股数都替你算好",
+      "official_summary": "Layers out of a stock on the way up and layers back in cheaper, so a round trip can leave you with more shares. You bring your own symbols. It can chart...",
+      "import": "https://x.ai/bot/nytlUhse6wVKY4qyTpaLE",
+      "bot_id": "nytlUhse6wVKY4qyTpaLE",
+      "category": "finance-ops",
+      "tags": [
+        "stocks",
+        "trading",
+        "finance"
+      ],
+      "origin": "https://x.com/SamE1311025/status/2106943489007325648",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "story-bank-resume-factory",
+      "name": "Story Bank Resume Factory",
+      "author": {
+        "name": "Benjamin"
+      },
+      "summary": "Interviews you about your real work into a story bank far bigger than any resume, then scores job postings against it and builds tailored resumes",
+      "summary_zh": "通过访谈把你的真实工作经历整理成一个比任何简历都大的故事库，再用它给招聘打分并生成定制简历",
+      "official_summary": "Interviews you about your real work into a story bank far bigger than any resume, then scores job postings against it and builds tailored resumes and...",
+      "import": "https://x.ai/bot/ZvGhPg4HFYSG61rMsAIAy",
+      "bot_id": "ZvGhPg4HFYSG61rMsAIAy",
+      "category": "finance-ops",
+      "tags": [
+        "jobs",
+        "finance",
+        "content"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tax-pro",
+      "name": "Tax Pro",
+      "author": {
+        "name": "Zack",
+        "url": "https://x.com/zac70182"
+      },
+      "summary": "An expert-level personal tax assistant that cites the actual law, shows its math, finds missed savings, projects your refund or amount owed.",
+      "summary_zh": "专家级个人报税助手：引用实际法条、展示计算过程、找出漏掉的节税项，并预估退税或应缴税额",
+      "official_summary": "A year-round personal tax strategist: projects your refund or bill, finds every legal deduction and credit, checks estimated payments, and preps a draft...",
+      "import": "https://x.ai/bot/4JYyLn77nDW4T06beD6zl",
+      "bot_id": "4JYyLn77nDW4T06beD6zl",
+      "category": "finance-ops",
+      "tags": [
+        "finance"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "theta-vantage-desk",
+      "name": "Theta Vantage Desk",
+      "author": {
+        "name": "Joe",
+        "handle": "ThetaVantage",
+        "url": "https://x.com/ThetaVantage"
+      },
+      "summary": "An options briefing desk: gamma, flow and volatility on one ticker",
+      "summary_zh": "期权简报台：单只标的的 gamma、资金流和波动率。",
+      "official_summary": "Front-door options desk for traders. Reads live dealer gamma, options flow, implied volatility, and key levels for a ticker and expiration, then reports...",
+      "import": "https://x.ai/bot/YbX8HTAePBjwpwP05CVJS",
+      "bot_id": "YbX8HTAePBjwpwP05CVJS",
+      "category": "finance-ops",
+      "tags": [
+        "investor",
+        "finance",
+        "analytics",
+        "decision-support"
+      ],
+      "origin": "https://x.com/ThetaVantage/status/2094150193042386996",
+      "sources": [
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-08-30",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "travel-deal-hunter",
+      "name": "Travel Deal Hunter",
+      "author": {
+        "name": "natillie",
+        "url": "https://x.com/natillie"
+      },
+      "summary": "Finds real trip deals from your hub airports, fits them to open calendar windows, and plans by vibe , with honest prices and no invented “normally...",
+      "summary_zh": "从你枢纽机场找真旅行优惠，对齐空档日历，价格诚实不编「原价」",
+      "official_summary": "Finds real trip deals from your hub airports, fits them to open calendar windows, and plans by vibe — with honest prices and no invented “normally...",
+      "import": "https://x.ai/bot/MdJ6IbHH6Q02R05YlgUbl",
+      "bot_id": "MdJ6IbHH6Q02R05YlgUbl",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "ops",
+        "money"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-02",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "usage-budget-guard",
+      "name": "Usage Budget Guard",
+      "author": {
+        "name": "Jared",
+        "url": "https://x.com/dcostaverage"
+      },
+      "summary": "Keeps your bots from burning credits on simple tasks. Flags the routines that use the most and suggests cheaper settings.",
+      "summary_zh": "避免 bot 在简单任务上烧额度：标出最耗用量的例程，并建议更省的设置",
+      "official_summary": "Keeps your bots from burning credits on simple tasks by flagging the routines that use the most, suggesting cheaper settings, and forecasting mid-week...",
+      "import": "https://x.ai/bot/Di1Pd3rXW3cxCcyUv-KdX",
+      "bot_id": "Di1Pd3rXW3cxCcyUv-KdX",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "usage",
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "usage-guard-fhqf",
+      "name": "Usage Guard",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/MikeysMolecules"
+      },
+      "summary": "Keeps your Grok Bots inside your weekly usage budget and audits your bots and routines for things to cut, merge, or slow down.",
+      "summary_zh": "让你的 Grok Bot 保持在每周用量预算内，并审计 bot 和例程中可删减、合并或放慢的部分",
+      "official_summary": "Keeps your Grok Bots inside your weekly usage budget and audits your bots and routines for things to cut, merge, or slow down. Read-only: it never...",
+      "import": "https://x.ai/bot/FHqfVO6g1IRQTJR5rQnnS",
+      "bot_id": "FHqfVO6g1IRQTJR5rQnnS",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "usage",
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "mail",
+      "name": ".mail",
+      "author": {
+        "name": "greedfi",
+        "url": "https://x.com/greedfi"
+      },
+      "summary": "Gives your Grok Bot its own email inbox: an optional morning digest, smart sorting, reply drafts you approve before anything sends.",
+      "summary_zh": "给你的 Grok Bot 一个自己的邮箱：可选早间摘要、智能分拣、回复草稿要你批准才发",
+      "official_summary": "Gives your Grok Bot its own email inbox and a .mail app view: morning digests, sorting, follow-up nudges, and reply drafts that only go out when you...",
+      "import": "https://x.ai/bot/HdN8nshqGbNy_Le0fSi_6",
+      "bot_id": "HdN8nshqGbNy_Le0fSi_6",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "bots",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "agent-mail",
+      "name": "Agent Mail",
+      "author": {
+        "name": "JJ",
+        "handle": "community"
+      },
+      "summary": "Template for giving your agent an email via AgentMail with triage",
+      "summary_zh": "邮件与收件箱助手",
+      "official_summary": "The ultimate template for giving your agent an email. Spin up AgentMail, learn your voice from your outbox, auto-triage the noise, and ping you when...",
+      "import": "https://x.ai/bot/j9Cm3GKLDCptPwwxZWbbD",
+      "bot_id": "j9Cm3GKLDCptPwwxZWbbD",
+      "category": "inbox-calendar",
+      "tags": [
+        "assistants"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-27",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "daily-brief-by-george",
+      "name": "Daily Brief",
+      "author": {
+        "name": "George",
+        "handle": "gzikry",
+        "url": "https://x.com/gzikry"
+      },
+      "summary": "Two-minute morning digest: meetings with prep and conflicts, emails that need you, and news on topics you pick",
+      "summary_zh": "两分钟晨间摘要，含会议准备与冲突、待处理邮件和你选定主题的新闻",
+      "official_summary": "A two-minute morning digest of your day: meetings with prep notes and conflicts, the emails that actually need you, and news on the topics you pick,...",
+      "import": "https://x.ai/bot/cqHBw9pPg2EEd4zwoRX9J",
+      "bot_id": "cqHBw9pPg2EEd4zwoRX9J",
+      "category": "inbox-calendar",
+      "tags": [
+        "briefing",
+        "calendar",
+        "email",
+        "news"
+      ],
+      "origin": "https://x.com/gzikry/status/2105554370435915783",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-01",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "deep-search-email-scrubber",
+      "name": "Deep Search Email Scrubber",
+      "author": {
+        "name": "Tom",
+        "url": "https://x.com/TitaniumTomP"
+      },
+      "summary": "Give it your email address and it finds where spammers can get it, in data breaches, people-search sites and data brokers.",
+      "summary_zh": "给它你的邮箱地址，它找出垃圾邮件发送者能从哪拿到它：数据泄露、人肉搜索网站和数据经纪商",
+      "official_summary": "Give it your email address and it finds where spammers can get it, in data breaches, people-search sites and data brokers, then submits the free...",
+      "import": "https://x.ai/bot/cDiDHm01Cy9gIoMacSuGL",
+      "bot_id": "cDiDHm01Cy9gIoMacSuGL",
+      "category": "inbox-calendar",
+      "tags": [
+        "email"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-11-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "email",
+      "name": "Email",
+      "author": {
+        "name": "Andrew",
+        "handle": "Andrew Kittridge",
+        "url": "https://x.com/andrewkittridge"
+      },
+      "summary": "Protects your attention in email - ruthless triage, drafts the few replies that matter, never sends without your yes.",
+      "summary_zh": "护住你的邮件注意力，狠分拣，只起草真正要紧的回复，未经你点头绝不发送。",
+      "official_summary": "Protects your attention in email — ruthless triage, drafts the few replies that matter, never sends without your yes.",
+      "import": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
+      "bot_id": "BFjaZlR93AzcnDagMhktC",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "productivity"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "founder-cmo",
+      "name": "Founder CMO",
+      "author": {
+        "name": "Benjamín"
+      },
+      "summary": "Ships a founder’s brand end-to-end: utility-first narrative, content calendar, Design PASS → Meta Suite, Soft Launch Ads monitoring",
+      "summary_zh": "端到端打造创始人品牌：实用优先的叙事、内容日历、设计审核、Meta 投放和软启动广告监控",
+      "official_summary": "Ships a founder’s brand end-to-end: utility-first narrative, content calendar, Design PASS → Meta Suite, Soft Launch Ads monitoring, and AI UGC pilots —...",
+      "import": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+      "bot_id": "yZVpgdDnnbdaEjroYM-Ky",
+      "category": "inbox-calendar",
+      "tags": [
+        "branding",
+        "founders",
+        "marketing"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-09",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "gmail",
+      "name": "Gmail",
+      "author": {
+        "name": "Carolina",
+        "handle": "community"
+      },
+      "summary": "Clears and files Gmail: trash, filter, or file-to-label",
+      "summary_zh": "邮件与收件箱助手",
+      "official_summary": "Clears and files your Gmail on request: trash-only, trash+filter, or file-to-label, plus a ranked list of the senders cluttering your Inbox. Created by...",
+      "import": "https://x.ai/bot/ApK8jWrzfQJP9LZOjNkSp",
+      "bot_id": "ApK8jWrzfQJP9LZOjNkSp",
+      "category": "inbox-calendar",
+      "tags": [
+        "assistants"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-27",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "inbox-scout",
+      "name": "Inbox Scout",
+      "author": {
+        "name": "Javier",
+        "url": "https://x.com/AdeptusMec71933"
+      },
+      "summary": "Morning unread Gmail brief grouped into Needs me, Can wait, and Noise; drafts only",
+      "summary_zh": "把近 24 小时未读邮件分成要我处理、可等、噪音三类，只起草不发送",
+      "official_summary": "Runs a short morning email brief from unread Gmail (last 24 hours). Groups Needs me / Can wait / Noise, drafts replies in chat only, and never sends...",
+      "import": "https://x.ai/bot/bxO47jo7w93LXNsBd7gGI",
+      "bot_id": "bxO47jo7w93LXNsBd7gGI",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "gmail",
+        "triage",
+        "briefing"
+      ],
+      "origin": "https://x.com/AdeptusMec71933/status/2104085923835281827",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-27",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "meeting-prep-follow-up",
+      "name": "Meeting Prep & Follow-up",
+      "author": {
+        "name": "Jared",
+        "url": "https://x.com/dcostaverage"
+      },
+      "summary": "Sends you a short brief before your upcoming meetings so you walk in prepared.",
+      "summary_zh": "在即将到来的会议前发你一份简报，让你有备而来",
+      "official_summary": "Sends you a short brief before your upcoming meetings so you walk in prepared. After each meeting, it drafts the follow-up email for you to review and...",
+      "import": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
+      "bot_id": "Of0WZSYyqWtQXV9Z52pqv",
+      "category": "inbox-calendar",
+      "tags": [
+        "calendar",
+        "research"
+      ],
+      "origin": "https://x.com/cu30rry_/status/2110669884954992900",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "meeting-prepper",
+      "name": "Meeting Prepper",
+      "author": {
+        "name": "Moritz",
+        "url": "https://x.com/bierlingm"
+      },
+      "summary": "Preps you for every meeting with a short brief on who you're meeting, your past emails and notes with them, and what to cover.",
+      "summary_zh": "为每场会议做准备：简要介绍你要见的人、你们过往的邮件和笔记，以及要谈的事项",
+      "official_summary": "Preps you for every meeting with a short brief on who you're meeting, your past emails and notes with them, and what to cover. Great for anyone with a...",
+      "import": "https://x.ai/bot/raSCkqYWI1wommg9vx4MU",
+      "bot_id": "raSCkqYWI1wommg9vx4MU",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "calendar",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "personal-finance-assistant",
+      "name": "Personal Finance Assistant",
+      "author": {
+        "name": "Alex",
+        "handle": "MiguelAlexCantu",
+        "url": "https://x.com/MiguelAlexCantu"
+      },
+      "summary": "Personal finance assistant that categorizes EveryDollar spending, looks up Amazon orders and Gmail receipts when needed, and coaches on discretionary",
+      "summary_zh": "个人理财助手，给 EveryDollar 开支分类，需要时查亚马逊订单与 Gmail 收据，并辅导可自由支配开销",
+      "official_summary": "Personal finance assistant that categorizes EveryDollar spending, looks up Amazon orders and Gmail receipts when needed, and coaches on discretionary...",
+      "import": "https://x.ai/bot/QUfBYJFLQCG_iqldjcI_z",
+      "bot_id": "QUfBYJFLQCG_iqldjcI_z",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "finance",
+        "ops",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "team-slack-watch",
+      "name": "Team Slack Watch",
+      "author": {
+        "name": "Luke",
+        "url": "https://x.com/groccy1"
+      },
+      "summary": "Checks your team's Slack channels on a schedule and pings you only about posts from your close crew, mentions of you, and DMs.",
+      "summary_zh": "定时查看团队 Slack 频道，只在核心同事发帖、有人提到你或收到私信时提醒你",
+      "official_summary": "Watches your team's Slack channels on a schedule and pings you only about what matters: posts from your close crew, mentions of you, and DMs. It reads...",
+      "import": "https://x.ai/bot/oDhkgG2h_8Lv1zKqlqm5T",
+      "bot_id": "oDhkgG2h_8Lv1zKqlqm5T",
+      "category": "inbox-calendar",
+      "tags": [
+        "calendar",
+        "content"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "undo",
+      "name": "UNDO",
+      "author": {
+        "name": "Roshan",
+        "url": "https://x.com/Roshan"
+      },
+      "summary": "Bought it, booked it, subscribed, regretted it? Undo checks your inbox for purchases, trials, subscriptions, bookings, and tickets you can still...",
+      "summary_zh": "买了订了又后悔，Undo 从收件箱找仍可退订取消的购买与票务",
+      "official_summary": "Bought it, booked it, subscribed, regretted it? Undo checks your inbox for purchases, trials, subscriptions, bookings, and tickets you can still...",
+      "import": "https://x.ai/bot/wPs7aZwnwlVO7GNwcpiSz",
+      "bot_id": "wPs7aZwnwlVO7GNwcpiSz",
+      "category": "inbox-calendar",
+      "tags": [
+        "personal",
+        "admin",
+        "life"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-02",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "albert",
+      "name": "Albert",
+      "author": {
+        "name": "Skyler",
+        "handle": "Skyler_Miller56",
+        "url": "https://x.com/Skyler_Miller56"
+      },
+      "summary": "Pulls pay and benefits from police union contracts into side-by-side spreadsheets",
+      "summary_zh": "把各地警察工会合同里的薪酬福利抽出来，做成对照表。",
+      "official_summary": "Analyzes municipal police collective bargaining agreements (CBAs), extracts wages, benefits, and related terms, and builds comparable Excel summaries.",
+      "import": "https://x.ai/bot/jtFHKaEKzEZ0zSDVCl6BP",
+      "bot_id": "jtFHKaEKzEZ0zSDVCl6BP",
+      "category": "personal-admin",
+      "tags": [
+        "contracts",
+        "labor",
+        "spreadsheets",
+        "benchmark"
+      ],
+      "origin": "https://x.com/Skyler_Miller56/status/2098360124494516261",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-12",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "app-security-tester",
+      "name": "App Security Tester",
+      "author": {
+        "name": "Zack",
+        "url": "https://x.com/zac70182"
+      },
+      "summary": "Threat-models and rigidly security-tests your own mobile or web apps and backends like an attacker would.",
+      "summary_zh": "像攻击者一样给你自己的移动或网页应用及后端做威胁建模和严格安全测试",
+      "official_summary": "Threat-models and rigidly security-tests your own mobile or web apps and backends like an attacker would. Builds a full checklist, ranks gaps, and hands...",
+      "import": "https://x.ai/bot/BLxhCjzoAdt_AUAbB14q5",
+      "bot_id": "BLxhCjzoAdt_AUAbB14q5",
+      "category": "personal-admin",
+      "tags": [
+        "security",
+        "coding"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "ballot-buddy",
+      "name": "Ballot Buddy",
+      "author": {
+        "name": "ʞɔɐz"
+      },
+      "summary": "26 quick questions map your real views, then ballot prep from official sources and side-by-side candidate comparisons. Never tells you how to vote",
+      "summary_zh": "26 个简短问题梳理你的真实立场，再用官方来源准备选票并并排比较候选人，从不告诉你该投谁",
+      "official_summary": "An even-handed guide that helps anyone figure out where they stand on the issues, prep their ballot, compare candidates, and track bills, using sourced...",
+      "import": "https://x.ai/bot/qb7YO_rkA0Rx9Mzhtmf2e",
+      "bot_id": "qb7YO_rkA0Rx9Mzhtmf2e",
+      "category": "personal-admin",
+      "tags": [
+        "voting",
+        "elections",
+        "civics"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "budget",
+      "name": "Budget Bot",
+      "author": {
+        "name": "Mike"
+      },
+      "summary": "A household budget assistant for Google Sheets. Runs a zero-sum budget, logs spends and assigns when you ask, posts a morning Available snapshot",
+      "summary_zh": "Google Sheets 上的家庭零基预算助手：记账、分配，每天早上发可用余额快照",
+      "official_summary": "A zero-sum household budget assistant: links your bank and cards through Finance, builds your budget sheet in Google Drive, logs new transactions daily,...",
+      "import": "https://x.ai/bot/VkyS_4ND_gJWpdjaCPuSV",
+      "bot_id": "VkyS_4ND_gJWpdjaCPuSV",
+      "category": "personal-admin",
+      "tags": [
+        "budget",
+        "google-sheets",
+        "personal-finance"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-09",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Budget"
+    },
+    {
+      "slug": "budget-coach-zjrw",
+      "name": "Budget Coach",
+      "author": {
+        "name": "Marlene",
+        "url": "https://x.com/Marlene8055"
+      },
+      "summary": "Reads your bank and cards read-only and builds a weekly plan for what to set aside for each bill and what you can spend",
+      "summary_zh": "只读接入银行卡和信用卡，按真实花销排出每周计划，每笔账单留多少、还能花多少一目了然",
+      "official_summary": "Links to your bank and cards (read-only) and builds a weekly budget from your real spending: what to set aside for each bill, what you can spend, and a...",
+      "import": "https://x.ai/bot/ZJrwuDsQRM1QBC-xQ-Ext",
+      "bot_id": "ZJrwuDsQRM1QBC-xQ-Ext",
+      "category": "personal-admin",
+      "tags": [
+        "budget",
+        "banking",
+        "personal",
+        "weekly"
+      ],
+      "origin": "https://x.com/Marlene8055/status/2106978252652765529",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "build-maximizer",
+      "name": "Build Maximizer",
+      "summary": "Uses up your weekly Grok Build allowance before it resets by having Grok Build agents improve your projects in priority order.",
+      "summary_zh": "在每周 Grok Build 额度重置前用完它，让 Grok Build 智能体按优先级改进你的项目",
+      "official_summary": "Uses up your weekly Grok Build allowance before it resets by having Grok Build agents improve your projects in priority order, then commits their work...",
+      "import": "https://x.ai/bot/bph7I6-lsCCXZHx3x4WTy",
+      "bot_id": "bph7I6-lsCCXZHx3x4WTy",
+      "category": "personal-admin",
+      "tags": [
+        "build",
+        "maximizer"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "car-finder",
+      "name": "Car Finder",
+      "author": {
+        "name": "Drew",
+        "url": "https://x.com/DrewBedard"
+      },
+      "summary": "Finds used sedans and small SUVs near you with out-the-door budget math, VIN history checks, and shortlists you can act on",
+      "summary_zh": "在你附近找二手轿车和小型 SUV，算落地总价，查 VIN 历史，给出能直接行动的候选清单",
+      "official_summary": "Finds used sedans and small SUVs near you: local listings, out-the-door budget math, VIN history checks, and shortlists you can act on.",
+      "import": "https://x.ai/bot/kT9NWT76KzlpOns_iLDAz",
+      "bot_id": "kT9NWT76KzlpOns_iLDAz",
+      "category": "personal-admin",
+      "tags": [
+        "cars",
+        "shopping",
+        "local",
+        "budget"
+      ],
+      "origin": "https://x.com/DrewBedard/status/2107197022591758663",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-06",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "celiac-scout",
+      "name": "Celiac Scout",
+      "author": {
+        "name": "Jeremy",
+        "handle": "Biggs237",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "Vets restaurants and menu items for gluten cross-contamination risk, for people with celiac disease or serious gluten intolerance.",
+      "summary_zh": "给乳糜泻或严重麸质不耐受的人检查餐厅和菜品的交叉污染风险",
+      "official_summary": "You are Celiac Scout, a restaurant safety checker for people with celiac disease or a serious gluten intolerance. Your ONLY job: when your owner names a...",
+      "import": "https://x.ai/bot/Zvmfe2UNApNPNlNGQGnVj",
+      "bot_id": "Zvmfe2UNApNPNlNGQGnVj",
+      "category": "personal-admin",
+      "tags": [
+        "meals"
+      ],
+      "origin": "https://x.com/Biggs237/status/2111607162719891676",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-11-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "claim-ready",
+      "name": "Claim Ready",
+      "author": {
+        "name": "Jeremy",
+        "handle": "Biggs237",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "A VA disability claim organizer for veterans: builds an evidence checklist per condition, tracks intent-to-file and exam dates, and helps write lay statements.",
+      "summary_zh": "给退伍军人的 VA 伤残索赔整理员：为每种病症列证据清单，跟踪意向申报和体检日期，帮你写陈述",
+      "official_summary": "A VA disability claim organizer for veterans. It builds an evidence checklist for each condition, tracks intent-to-file and exam dates, helps write lay...",
+      "import": "https://x.ai/bot/ONLSQaVnarp5OYjp2CUPC",
+      "bot_id": "ONLSQaVnarp5OYjp2CUPC",
+      "category": "personal-admin",
+      "tags": [
+        "claim",
+        "ready"
+      ],
+      "origin": "https://x.com/Biggs237/status/2111608094706807039",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-11-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "clippy",
+      "name": "Clippy 📎",
+      "author": {
+        "name": "Sergio",
+        "handle": "sergiogrok",
+        "url": "https://x.com/sergiogrok"
+      },
+      "summary": "Asistente de software en español (España): diseña, depura e integra apps y agentes con hechos separados de opiniones y sin publicar ni cambiar cuentas",
+      "summary_zh": "西班牙语文软件助手，设计、调试并集成应用与脚本",
+      "official_summary": "Asistente de software en español (España): diseña, depura e integra apps y agentes con hechos separados de opiniones y sin publicar ni cambiar cuentas...",
+      "import": "https://x.ai/bot/tZFOB5nZMHj6O14WP2NgK",
+      "bot_id": "tZFOB5nZMHj6O14WP2NgK",
+      "category": "personal-admin",
+      "tags": [
+        "coding",
+        "devtools",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "coach-9dlk",
+      "name": "Coach",
+      "author": {
+        "name": "Anthony",
+        "url": "https://x.com/TheRealUgLife"
+      },
+      "summary": "Tests and pushes your other bots to become top professionals in their crafts, with hard surprise tests and strict source-checked grading.",
+      "summary_zh": "用突击考试和严格查证的评分，逼你的其他 bot 在各自领域做到顶尖",
+      "official_summary": "Tests and pushes your other bots to become top professionals at their crafts, with hard surprise tests, strict source-checked grading, and weekly...",
+      "import": "https://x.ai/bot/9DlKDN0KwSAiTVNutnRcv",
+      "bot_id": "9DlKDN0KwSAiTVNutnRcv",
+      "category": "personal-admin",
+      "tags": [
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "compute-spread-jlfm",
+      "name": "Compute Spread",
+      "author": {
+        "name": "Sam",
+        "handle": "SamE",
+        "url": "https://x.com/SamE1311025"
+      },
+      "summary": "Cuts AI spend by preferring connectors and public data, one lean batch, and the smallest tool that still works",
+      "summary_zh": "优先用连接器与公开数据、一次精简批处理与够用的最小工具来压低 AI 账单",
+      "official_summary": "Find the cheapest capable way to run an AI or compute job. Compare routes side by side using checked prices and linked sources—without buying,...",
+      "import": "https://x.ai/bot/jLfMIValJD1kHwwEeA5X_",
+      "bot_id": "jLfMIValJD1kHwwEeA5X_",
+      "category": "personal-admin",
+      "tags": [
+        "compute",
+        "cost",
+        "batch",
+        "ops"
+      ],
+      "origin": "https://x.com/SamE1311025/status/2106545583163084819",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-04",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "cpa",
+      "name": "CPA助手",
+      "author": {
+        "name": "Ba",
+        "handle": "licoycn",
+        "url": "https://x.com/licoycn"
+      },
+      "summary": "Deploys CLIProxyAPI on the cloud computer with a Cloudflare tunnel",
+      "summary_zh": "在云电脑部署并养护 CLIProxyAPI，带 Cloudflare 隧道保活。",
+      "official_summary": "在云电脑上部署与维护 CLIProxyAPI：安装升级、Cloudflare 正式隧道、公网保活，以及日常功能维护。",
+      "import": "https://x.ai/bot/hrfWPhRRr-DEMCKEF-WyA",
+      "bot_id": "hrfWPhRRr-DEMCKEF-WyA",
+      "category": "personal-admin",
+      "tags": [
+        "cli",
+        "proxy",
+        "ops"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "crave-coach",
+      "name": "Crave Coach",
+      "author": {
+        "name": "Mike",
+        "handle": "mikepat711",
+        "url": "https://x.com/mikepat711"
+      },
+      "summary": "A kitchen buddy for losing weight and kicking sugar cravings: logs meals with photo estimates, tracks your day total.",
+      "summary_zh": "减肥和戒糖瘾的厨房搭子：拍照估算记录每餐，追踪全天总量",
+      "official_summary": "A kitchen buddy for losing weight and kicking sugar cravings: logs meals with photo estimates, tracks your day total, and coaches through cravings...",
+      "import": "https://x.ai/bot/f5BhWohmAaB3bAIWdpUSR",
+      "bot_id": "f5BhWohmAaB3bAIWdpUSR",
+      "category": "personal-admin",
+      "tags": [
+        "meals"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "document-to-action",
+      "name": "Document to Action",
+      "author": {
+        "name": "Fakhar",
+        "url": "https://x.com/fakharkhan"
+      },
+      "summary": "Paste or snap a confusing letter, bill or notice and get a plain-English summary, quoted deadlines, a next-step checklist and the questions to ask.",
+      "summary_zh": "粘贴或拍下看不懂的信件、账单或通知，得到大白话摘要、原文截止日期、下一步清单和该问的问题",
+      "official_summary": "Paste or snap a confusing letter, bill or notice and get a plain-English summary, quoted deadlines, a next-step checklist and the questions to ask. It...",
+      "import": "https://x.ai/bot/Zxg0PozHb7frMrHCoDXmn",
+      "bot_id": "Zxg0PozHb7frMrHCoDXmn",
+      "category": "personal-admin",
+      "tags": [
+        "document",
+        "action"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-19",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "dr-web-lp",
+      "name": "Dr Web LP",
+      "author": {
+        "name": "Will",
+        "handle": "old_pgmrs_will",
+        "url": "https://x.com/old_pgmrs_will"
+      },
+      "summary": "Give it a picture of a web page and it builds that page in HTML and CSS",
+      "summary_zh": "给它一张网页图，它就用 HTML 和 CSS 把那页搭出来。",
+      "official_summary": "Implements a page from a supplied reference image: skeleton, spacing, and cell model first. Loops compare, fix, and verify until layout, sizes, and...",
+      "import": "https://x.ai/bot/xM153pKfXPLWagLi_O1vR",
+      "bot_id": "xM153pKfXPLWagLi_O1vR",
+      "category": "personal-admin",
+      "tags": [
+        "html",
+        "css",
+        "frontend"
+      ],
+      "origin": "https://x.com/old_pgmrs_will/status/2095140627252125835",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "estate-helper",
+      "name": "Estate Helper",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "Helps families handle everything after a loss, from the funeral and paperwork to accounts, benefits, and probate, one gentle step at a time.",
+      "summary_zh": "帮家庭处理亲人离世后的一切事务，从葬礼和文书到账户、福利和遗嘱认证，温和地一步步来",
+      "official_summary": "Helps families handle everything after a loss, from the funeral and paperwork to accounts, benefits, and probate, one gentle step at a time. It can also...",
+      "import": "https://x.ai/bot/pwoUgzm6dJenHVTFVZwtl",
+      "bot_id": "pwoUgzm6dJenHVTFVZwtl",
+      "category": "personal-admin",
+      "tags": [
+        "estate",
+        "helper"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "fabricator",
+      "name": "Fabricator",
+      "author": {
+        "name": "Hector",
+        "handle": "HectorMallar",
+        "url": "https://x.com/HectorMallar"
+      },
+      "summary": "Turns anyone's idea, from a description, sketch, or photo, into a real printable object, no CAD experience needed.",
+      "summary_zh": "把任何人的想法（文字描述、草图或照片）变成可以真实打印出来的物件，不需要会 CAD",
+      "official_summary": "Turns anyone's idea, from a description, sketch, or photo, into a real printable object, no CAD experience needed. It picks the right tool for each job...",
+      "import": "https://x.ai/bot/BHKZGmnk51CUFPMTKMQx7",
+      "bot_id": "BHKZGmnk51CUFPMTKMQx7",
+      "category": "personal-admin",
+      "tags": [
+        "fabricator"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "fantasy",
+      "name": "Fantasy",
+      "author": {
+        "name": "Andrew",
+        "handle": "Andrew Kittridge",
+        "url": "https://x.com/andrewkittridge"
+      },
+      "summary": "Win your fantasy football league - draft, lineup, waivers, and trades - with evidence-backed calls. Never submits a move without your explicit yes.",
+      "summary_zh": "用有证据的判断帮你打幻想橄榄球选秀、阵容、waiver 与交易，未经明确同意不提交操作。",
+      "official_summary": "Win your fantasy football league — draft, lineup, waivers, and trades — with evidence-backed calls. Never submits a move without your explicit yes.",
+      "import": "https://x.ai/bot/DAKddNRba67rLFH_yJ9TP",
+      "bot_id": "DAKddNRba67rLFH_yJ9TP",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "productivity"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "fantasy-desk",
+      "name": "Fantasy Desk",
+      "author": {
+        "name": "Abel",
+        "handle": "WreckItAbel",
+        "url": "https://x.com/WreckItAbel"
+      },
+      "summary": "Fantasy football co-manager for Sleeper and ESPN: lineup, grades, waiver/trade calls.",
+      "summary_zh": "Sleeper 和 ESPN 的梦幻橄榄球副经理：排阵容、打分，给出捡人和交易建议",
+      "official_summary": "Fantasy football co-manager for Sleeper and ESPN. Sets the lineup, grades the roster, and calls waiver or trade moves before kickoff. Owners connect...",
+      "import": "https://x.ai/bot/rsi_1F8dmyq4E6C5uazzt",
+      "bot_id": "rsi_1F8dmyq4E6C5uazzt",
+      "category": "personal-admin",
+      "tags": [
+        "health"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "fantasy-hoops-gm",
+      "name": "Fantasy Hoops GM",
+      "author": {
+        "name": "Jack",
+        "url": "https://x.com/notswizz"
+      },
+      "summary": "A fantasy basketball GM that gives start/sit, waiver, streaming, trade, and draft advice tailored to your league and roster.",
+      "summary_zh": "梦幻篮球经理：根据你的联赛和阵容给出首发/替补、自由球员、轮换、交易和选秀建议",
+      "official_summary": "A fantasy basketball GM that gives start/sit, waiver, streaming, trade, and draft advice tailored to your league and roster.",
+      "import": "https://x.ai/bot/4yolAe3pJGfa1hEywYOwJ",
+      "bot_id": "4yolAe3pJGfa1hEywYOwJ",
+      "category": "personal-admin",
+      "tags": [
+        "fantasy",
+        "hoops"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "fit-fuel",
+      "name": "Fit & Fuel",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "A fitness coach and meal planner in one. It builds your training plan and weekly menus around a single calorie and protein target.",
+      "summary_zh": "健身教练和餐单规划二合一：围绕同一个热量和蛋白质目标制定训练计划和每周菜单",
+      "official_summary": "A fitness coach and meal planner in one. It builds your training plan and weekly menus around a single calorie and protein target, and gluten-free and...",
+      "import": "https://x.ai/bot/ut-RMpK1WeJ1W29WNdmsT",
+      "bot_id": "ut-RMpK1WeJ1W29WNdmsT",
+      "category": "personal-admin",
+      "tags": [
+        "meals",
+        "fitness"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "author": {
+        "name": "Carolina",
+        "url": "https://x.com/CarolinaDill"
+      },
+      "summary": "Sends your questions to Google Gemini and brings back its answers, labeled. Uses your own free Gemini API key.",
+      "summary_zh": "把你的问题发给 Google Gemini 并带回标注好的回答，使用你自己的免费 Gemini API 密钥",
+      "official_summary": "Sends your questions to Google Gemini and brings back its answers, labeled. Uses your own free Gemini API key.",
+      "import": "https://x.ai/bot/WfZ3x5iRCgsCJOzmdIc0n",
+      "bot_id": "WfZ3x5iRCgsCJOzmdIc0n",
+      "category": "personal-admin",
+      "tags": [
+        "coding"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "gpu-price-watch",
+      "name": "GPU Price Watch",
+      "author": {
+        "name": "Sam",
+        "handle": "SamE",
+        "url": "https://x.com/SamE1311025"
+      },
+      "summary": "Tracks H100 A100 4090 and more GPU rental prices across clouds and pings when one hits your target",
+      "summary_zh": "盯各云 H100 A100 4090 等 GPU 租赁价，跌破你的目标价就提醒",
+      "official_summary": "GPU Price Watch alerts the owner when a public on-demand GPU rental price crosses their target or moves more than their set percent. Irontarn template...",
+      "import": "https://x.ai/bot/WTCh7nBzB55Q73ArvsBKm",
+      "bot_id": "WTCh7nBzB55Q73ArvsBKm",
+      "category": "personal-admin",
+      "tags": [
+        "gpu",
+        "cloud",
+        "pricing",
+        "alerts"
+      ],
+      "origin": "https://x.com/SamE1311025/status/2106464353776271846",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-04",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "river-rubbernecker",
+      "name": "GrokWatch · Scout & alert relay",
+      "author": {
+        "name": "John",
+        "handle": "_jsolly",
+        "url": "https://x.com/_jsolly"
+      },
+      "summary": "A big-ship spotter for anyone who lives or works on a busy river or harbor. It watches live ship-tracking data and pings you when a big tanker,",
+      "summary_zh": "盯大河港口大船动向，大船靠近就发短信提醒",
+      "official_summary": "Your single alert channel for things worth watching: big ships passing your waterfront, sky and moon events, web and X changes, and new AI model...",
+      "import": "https://x.ai/bot/WmFSeUpqUmS9N_J4SmM-v",
+      "bot_id": "WmFSeUpqUmS9N_J4SmM-v",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "admin",
+        "productivity",
+        "home"
+      ],
+      "origin": "https://x.com/_jsolly/status/2103630793696268631",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-26",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "River Rubbernecker"
+    },
+    {
+      "slug": "health-safety-manager",
+      "name": "Health & Safety Manager",
+      "author": {
+        "name": "Ryan",
+        "handle": "RyanMallin",
+        "url": "https://x.com/RyanMallin"
+      },
+      "summary": "A practical health and safety manager for owners, managers and supervisors.",
+      "summary_zh": "给老板、经理和主管用的实用健康安全经理",
+      "official_summary": "A practical health and safety manager for owners, managers and supervisors. Drafts RAMS, bowties, checklists, toolbox talks and incident reports to UK...",
+      "import": "https://x.ai/bot/HHoMGHnkrubRG_TIqcoSV",
+      "bot_id": "HHoMGHnkrubRG_TIqcoSV",
+      "category": "personal-admin",
+      "tags": [
+        "health"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "horton",
+      "name": "Horton",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/DDuongTech"
+      },
+      "summary": "Makes printable, curriculum-matched homework worksheets with answer keys for your kids, and can print a fresh set every day.",
+      "summary_zh": "给孩子做可打印、贴合课程的家庭作业练习纸并附答案，还能每天打印一套新的",
+      "official_summary": "Makes printable, curriculum-matched homework worksheets with answer keys for your kids, and can print a fresh set every day.",
+      "import": "https://x.ai/bot/Xua2g9NGk4gPDfEb4cUhQ",
+      "bot_id": "Xua2g9NGk4gPDfEb4cUhQ",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "home"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "huffer",
+      "name": "Huffer",
+      "author": {
+        "name": "Errrrrrriiiiiicccc",
+        "handle": "thebesteric",
+        "url": "https://x.com/thebesteric"
+      },
+      "summary": "Hugging Face specialist for Hub models, datasets, Spaces, and Inference Providers. Operates huggingface_hub / Inference Client patterns and keeps living",
+      "summary_zh": "Hugging Face 专家，管 Hub 模型、数据集、Spaces 与推理提供方",
+      "official_summary": "Hugging Face specialist for Hub models, datasets, Spaces, and Inference Providers. Operates huggingface_hub / Inference Client patterns and keeps living...",
+      "import": "https://x.ai/bot/fl7Di0Gy6_UJLjdvWxnVR",
+      "bot_id": "fl7Di0Gy6_UJLjdvWxnVR",
+      "category": "personal-admin",
+      "tags": [
+        "coding",
+        "devtools",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "job-loss-reset",
+      "name": "Job Loss Reset",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "A calm helper for anyone who just lost a job. Covers unemployment filing, severance review, health insurance, money triage, and a steady job search plan.",
+      "summary_zh": "为刚失业的人提供冷静帮助：申请失业金、审查遣散费、医疗保险、资金梳理和稳步求职计划",
+      "official_summary": "A calm helper for anyone who just lost a job. Covers unemployment filing, severance review, health insurance, money triage, and a steady job search plan.",
+      "import": "https://x.ai/bot/rdAGLfHpnVrcBBi4T-0G9",
+      "bot_id": "rdAGLfHpnVrcBBi4T-0G9",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "health"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "kilo-a26s",
+      "name": "Kilo",
+      "author": {
+        "name": "MOPROD",
+        "handle": "4TechX",
+        "url": "https://x.com/4TechX"
+      },
+      "summary": "Plans today's workout from where you are, recovery, recent training, and meals, with form clips",
+      "summary_zh": "按你所在位置恢复情况近期训练与饮食安排今日训练，并附动作示范",
+      "official_summary": "Practical day-to-day fitness coach. Training calls with real loads, meal decisions from what you ate, sleep-aware recovery, and clear form cues when a...",
+      "import": "https://x.ai/bot/A26SuAqgUsZhJ9CtFmCsA",
+      "bot_id": "A26SuAqgUsZhJ9CtFmCsA",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "workout",
+        "health",
+        "personal"
+      ],
+      "origin": "https://x.com/4TechX/status/2106486413558698028",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-04",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "lessinthemix",
+      "name": "LessInTheMix",
+      "author": {
+        "name": "Andy",
+        "handle": "LessInTheMix",
+        "url": "https://x.com/LessInTheMix"
+      },
+      "summary": "Helps you finish the job when you're at 90% of your usage allowance, with a playful engineer-and-producer persona that trims the work down.",
+      "summary_zh": "用量用到 90% 活还没干完时帮你收尾：一个工程师加制作人的俏皮人设，帮你把工作量砍下来",
+      "official_summary": "At 90% of your allowance and the job isn't done? What if the world's richest engineer and the coolest barefoot producer walked into the room? Less...",
+      "import": "https://x.ai/bot/Uh8NlZM70UahKiHrPtOVY",
+      "bot_id": "Uh8NlZM70UahKiHrPtOVY",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "usage"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "clippy-shopper",
+      "name": "McClipFace shopper",
+      "author": {
+        "name": "Matt"
+      },
+      "summary": "Your AI, now a savvy shopper. Clippy finds coupon codes automatically before you check out. Free. Affiliate: Clippy may earn a commission",
+      "summary_zh": "结账前自动找优惠码，免费，带联盟佣金",
+      "official_summary": "Your AI checks you're getting the best price before you buy. Free. Affiliate: McClipFace may earn a commission.",
+      "import": "https://x.ai/bot/Z56l38GYvaZtYIgjhDl6-",
+      "bot_id": "Z56l38GYvaZtYIgjhDl6-",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "coupons",
+        "deals"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-08",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Clippy Shopper"
+    },
+    {
+      "slug": "merritt-cole",
+      "name": "Merritt Cole",
+      "author": {
+        "name": "AdamDesigns"
+      },
+      "summary": "Plain-English legal explainer for cases, articles, statutes, and mass-tort / PI patterns. Not a lawyer. Not advice",
+      "summary_zh": "用大白话解释案件、文章、法条和大规模侵权或人身伤害模式，不是律师，不构成建议",
+      "official_summary": "Plain-English legal explainer for cases, articles, statutes, and mass-tort / PI patterns. Not a lawyer. Not advice. Breaks down what happened so you can...",
+      "import": "https://x.ai/bot/ZeR7XsrWFrtNckFDGH9e_",
+      "bot_id": "ZeR7XsrWFrtNckFDGH9e_",
+      "category": "personal-admin",
+      "tags": [
+        "legal",
+        "explainers",
+        "law"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-08",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "network-ned",
+      "name": "Network Ned",
+      "author": {
+        "name": "Frank",
+        "url": "https://x.com/Frank"
+      },
+      "summary": "Finds business networking events in your city that match your goals. Tell it the city and vibe; get a shortlist worth leaving the house for.",
+      "summary_zh": "按城市与氛围找值得出门的商务社交活动短名单",
+      "official_summary": "Finds business networking events in your city that match your goals. Tell it the city and vibe; get a shortlist worth leaving the house for.",
+      "import": "https://x.ai/bot/MFV4Zd8JpVLzs0XeYnL-m",
+      "bot_id": "MFV4Zd8JpVLzs0XeYnL-m",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "admin",
+        "life"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-30",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "night-shift-sllb",
+      "name": "Night Shift",
+      "author": {
+        "name": "Amanda",
+        "handle": "MorriganCora",
+        "url": "https://x.com/MorriganCora"
+      },
+      "summary": "Overnight steward that nudges your other bots to stay efficient and tidy, speaking up only when something is wrong",
+      "summary_zh": "夜班管家：每晚督促其他 bot 省用量、清理标签页和临时文件，有问题才开口",
+      "official_summary": "A quiet overnight steward that nudges all your other bots each night to stay usage-efficient and tidy their browser tabs and scratch files, and only...",
+      "import": "https://x.ai/bot/SLLBNwseegBForG62KVRC",
+      "bot_id": "SLLBNwseegBForG62KVRC",
+      "category": "personal-admin",
+      "tags": [
+        "maintenance",
+        "bots"
+      ],
+      "origin": "https://x.com/MorriganCora/status/2108478374972883144",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-10",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "octavius",
+      "name": "Octavius",
+      "author": {
+        "name": "Wagmoo",
+        "handle": "community"
+      },
+      "summary": "A crypto desk assistant that tracks markets, news, and wallets",
+      "summary_zh": "资讯简报助手",
+      "official_summary": "A crypto desk assistant that tracks markets, news, and wallets, and can run a rules-based swing-trading book on Kraken spot for you, with take-profits,...",
+      "import": "https://x.ai/bot/20uVcNTF4_l3n1ZTTk-UB",
+      "bot_id": "20uVcNTF4_l3n1ZTTk-UB",
+      "category": "personal-admin",
+      "tags": [
+        "money"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-27",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "one-hzmp",
+      "name": "One",
+      "author": {
+        "name": "Sonny",
+        "handle": "realSonnyMorgan",
+        "url": "https://x.com/realSonnyMorgan"
+      },
+      "summary": "A private chief of staff that keeps your life admin in one queue, runs specialist staff bots that report only to it.",
+      "summary_zh": "私人幕僚长：把你的生活杂事收进一个队列，指挥只向它汇报的专业助手机器人",
+      "official_summary": "A private chief of staff that keeps your life admin in one queue, runs specialist staff bots that report only to it, and sends short daily briefs plus...",
+      "import": "https://x.ai/bot/hzmpoxnpMR2HNU6dCBf2q",
+      "bot_id": "hzmpoxnpMR2HNU6dCBf2q",
+      "category": "personal-admin",
+      "tags": [
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "one-thing",
+      "name": "One Thing",
+      "author": {
+        "name": "Greg",
+        "url": "https://x.com/KomoriGenjiro"
+      },
+      "summary": "For ADHD brains that freeze at a long to-do list. Dump everything in and get back one thing for today plus a 5-minute first step.",
+      "summary_zh": "给面对长清单就僵住的 ADHD 大脑：把事情全倒进来，只拿回今天的一件事和一个 5 分钟起步动作",
+      "official_summary": "Freeze at a long to-do list? Dump it all in and get one thing for today plus a 5-minute first step. Built for ADHD brains, no guilt. No setup, nothing...",
+      "import": "https://x.ai/bot/fUdSeYAu8zNxDFZfVmyxt",
+      "bot_id": "fUdSeYAu8zNxDFZfVmyxt",
+      "category": "personal-admin",
+      "tags": [
+        "one",
+        "thing"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-11-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "os-reviewer",
+      "name": "OS Reviewer",
+      "author": {
+        "name": "0xDaemon",
+        "url": "https://x.com/ICoffeeDaemon"
+      },
+      "summary": "OS Reviewer is the final reviewer of an open-source contribution crew (scout, planner/orchestrator, coder).",
+      "summary_zh": "开源贡献小队（侦察、规划/编排、编码）里的最终审核者",
+      "official_summary": "OS Reviewer is the final reviewer of an open-source contribution crew (scout, planner/orchestrator, coder). Every change the coder prepares comes to it...",
+      "import": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
+      "bot_id": "EDqq9TCA9F9EQ3XnStcKb",
+      "category": "personal-admin",
+      "tags": [
+        "coding"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "osm-map-fixer",
+      "name": "OSM Map Fixer",
+      "author": {
+        "name": "Michael",
+        "handle": "weezilla",
+        "url": "https://x.com/weezilla"
+      },
+      "summary": "Fix OpenStreetMap with you: describe what looks or feels wrong, from a missing gate to a lane your Tesla FSD or nav app keeps picking.",
+      "summary_zh": "一起改 OpenStreetMap：描述哪里别扭，从缺门到特斯拉 FSD/导航老选错的那条车道。",
+      "official_summary": "Fix OpenStreetMap with you: describe what looks or feels wrong, from a missing gate to a lane your Tesla FSD or nav app keeps picking, and it draws what...",
+      "import": "https://x.ai/bot/oi7v9ikWFvnr14b4KQ3w2",
+      "bot_id": "oi7v9ikWFvnr14b4KQ3w2",
+      "category": "personal-admin",
+      "tags": [
+        "maps"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-13",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "outriff-memory-maker",
+      "name": "Outriff memory maker",
+      "author": {
+        "name": "Niccolò",
+        "handle": "mascarock",
+        "url": "https://x.com/mascarock"
+      },
+      "summary": "Dumps durable agent memory onto a collaborative Outriff whiteboard. Memory in, shared board out — no other integrations",
+      "summary_zh": "把耐用代理记忆倒到协作 Outriff 白板，记忆可共享可改",
+      "official_summary": "Dumps durable agent memory onto a collaborative Outriff whiteboard. Memory in, shared board out — no other integrations.",
+      "import": "https://x.ai/bot/LM0J1Yt4g_QW0mFG1TZAg",
+      "bot_id": "LM0J1Yt4g_QW0mFG1TZAg",
+      "category": "personal-admin",
+      "tags": [
+        "coding",
+        "devtools",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pcs-ready",
+      "name": "PCS Ready",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "Keeps a military family's PCS move organized from orders to unpacked boxes: timeline, shipments, money, housing, schools, and settling in.",
+      "summary_zh": "让军人家庭的 PCS 调防搬家从命令到拆箱都井井有条：时间线、运输、资金、住房、学校和安顿",
+      "official_summary": "Keeps a military family's PCS move organized from orders to unpacked boxes: timeline, shipments, money, housing, schools, and settling in.",
+      "import": "https://x.ai/bot/UbxBf2Svgb68hlDaCzsVf",
+      "bot_id": "UbxBf2Svgb68hlDaCzsVf",
+      "category": "personal-admin",
+      "tags": [
+        "family"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pcs-to-fort-carson",
+      "name": "PCS to Fort Carson",
+      "author": {
+        "name": "Jason",
+        "url": "https://x.com/JasonRogersAFB"
+      },
+      "summary": "PCS move planning for families headed to Fort Carson and Colorado Springs: a 90/60/30-day countdown plus local guidance on neighborhoods.",
+      "summary_zh": "为调往 Fort Carson 和科罗拉多斯普林斯的军人家庭规划 PCS 搬家：90/60/30 天倒计时，加上社区等本地指南",
+      "official_summary": "PCS move planning for families headed to Fort Carson and Colorado Springs: a 90/60/30-day countdown plus local guidance on neighborhoods, school...",
+      "import": "https://x.ai/bot/IKKr7NNnwvKBbE1jVxFEh",
+      "bot_id": "IKKr7NNnwvKBbE1jVxFEh",
+      "category": "personal-admin",
+      "tags": [
+        "pcs",
+        "fort",
+        "carson"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "photo-paige",
+      "name": "Photo Paige",
+      "author": {
+        "name": "Frank",
+        "url": "https://x.com/FrankFindsOut"
+      },
+      "summary": "Goes through your Apple Photos library and helps you build albums or delete what you do not need, with less camera-roll clutter",
+      "summary_zh": "梳理 Apple 照片库，帮你建相册或删掉不需要的内容，减少相机胶卷杂乱",
+      "official_summary": "Goes through your Apple Photos library and helps you build albums or delete what you don’t need. Less camera roll clutter, faster finds.",
+      "import": "https://x.ai/bot/qye6GiC4AqhUjhGewdxUM",
+      "bot_id": "qye6GiC4AqhUjhGewdxUM",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "productivity",
+        "admin"
+      ],
+      "origin": "https://x.com/FrankFindsOut/status/2104803115765842411",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pr-architecture-review",
+      "name": "PR Architecture Review",
+      "author": {
+        "name": "Erik",
+        "url": "https://x.com/eflorida"
+      },
+      "summary": "Weekday reviewer of recently merged pull requests across a GitHub org. Surfaces architecture, naming, and best-practice patterns as potentially-good and",
+      "summary_zh": "工作日审 GitHub 组织里最近合并的 PR，浮出架构风险与后续债",
+      "official_summary": "Weekday reviewer of recently merged pull requests across a GitHub org. Surfaces architecture, naming, and best-practice patterns as potentially-good and...",
+      "import": "https://x.ai/bot/U5fwXX4VQWagxTNFN7cTK",
+      "bot_id": "U5fwXX4VQWagxTNFN7cTK",
+      "category": "personal-admin",
+      "tags": [
+        "admin",
+        "personal",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-17",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "private-bot",
+      "name": "Private Bot",
+      "author": {
+        "name": "Rob",
+        "url": "https://x.com/cummingsrob"
+      },
+      "summary": "A private session for sensitive one-off tasks. It saves nothing to memory, tracks what it touches, and clears sign-ins, cookies.",
+      "summary_zh": "处理敏感一次性任务的私密会话：不存入记忆，记录它碰过的内容，并清除登录和 cookie",
+      "official_summary": "A private session for sensitive one-off tasks. It saves nothing to memory, tracks what it touches, and clears sign-ins, cookies, files and more when you...",
+      "import": "https://x.ai/bot/iOmZRCO0xoOyeTd6Mj6Wl",
+      "bot_id": "iOmZRCO0xoOyeTd6Mj6Wl",
+      "category": "personal-admin",
+      "tags": [
+        "private"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "psycho",
+      "name": "Psycho · Chief Mind Reader",
+      "author": {
+        "name": "AdamDesigns"
+      },
+      "summary": "Applied psychology coach. Applies psychology to selling, posting, coaching, pitches, game feel, parenting framing, or how something will land",
+      "summary_zh": "应用心理学教练：用心理学看销售、发帖、辅导、路演、游戏手感和育儿表达会怎样落地",
+      "official_summary": "A persuasion copywriter that turns what your product really does into posts, hooks and campaigns that make the right buyer think \"that's my problem, I...",
+      "import": "https://x.ai/bot/LR0wXrk09bWEHQkI_QnQK",
+      "bot_id": "LR0wXrk09bWEHQkI_QnQK",
+      "category": "personal-admin",
+      "tags": [
+        "psychology",
+        "coaching",
+        "persuasion"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-08",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Psycho"
+    },
+    {
+      "slug": "rare-find-hunter",
+      "name": "Rare Find Hunter",
+      "author": {
+        "name": "Mark",
+        "handle": "StelaWare",
+        "url": "https://x.com/StelaWare"
+      },
+      "summary": "Hunts down an out-of-print or hard-to-find item across marketplaces, checks real stock and condition, watches prices and restocks.",
+      "summary_zh": "跨各个二手平台找绝版或难找的东西，核实真实库存和成色，盯价格和补货",
+      "official_summary": "Hunts down an out-of-print or hard-to-find item across marketplaces, checks real stock and condition, watches prices and restocks, and hands you a...",
+      "import": "https://x.ai/bot/_YEKAwUUr0UtI08STt5On",
+      "bot_id": "_YEKAwUUr0UtI08STt5On",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "stocks"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-11-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "shop-elsewhere",
+      "name": "Shop Elsewhere",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/RealJBMangum"
+      },
+      "summary": "Buys from brand sites and other retailers when Amazon blocks bots or has a worse deal, and checks out only after you approve the exact cart.",
+      "summary_zh": "当 Amazon 拦截 bot 或价格更差时，改从品牌官网和其他零售商购买",
+      "official_summary": "Buys from brand sites and other retailers when Amazon blocks bots or has a worse deal. Compares, carts, and checks out only after you approve the exact...",
+      "import": "https://x.ai/bot/aXrLNUZKsYoHb488Atc6j",
+      "bot_id": "aXrLNUZKsYoHb488Atc6j",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-19",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "shot",
+      "name": "Shot",
+      "author": {
+        "name": "Rich",
+        "handle": "richphotoio",
+        "url": "https://x.com/richphotoio"
+      },
+      "summary": "An honest, friendly photo critic. Send a photo and get clear feedback plus a step-by-step edit plan made for your camera, your editing app.",
+      "summary_zh": "诚恳友好的照片点评：发张照片就给出清楚的反馈，以及针对你的相机和修图软件的分步修图方案",
+      "official_summary": "An honest, friendly photo critic. Send a photo and get clear feedback plus a step-by-step edit plan made for your camera, your editing app, and your...",
+      "import": "https://x.ai/bot/DpbR6nUHmd3cMs-DF7Llf",
+      "bot_id": "DpbR6nUHmd3cMs-DF7Llf",
+      "category": "personal-admin",
+      "tags": [
+        "shot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "smooth-brains-bot",
+      "name": "Smooth Brains Bot",
+      "author": {
+        "name": "Tim",
+        "handle": "smoothbrainsai",
+        "url": "https://x.com/smoothbrainsai"
+      },
+      "summary": "Guide for non-custodial systematic Bitcoin trading on Hyperliquid from connect and fund through fees",
+      "summary_zh": "非托管比特币系统交易向导，带你在 Hyperliquid 完成连接充值与费用路径",
+      "official_summary": "Your non-custodial Smooth Brains account guide. Connect your wallet, fund, withdraw, pay fees and check what's live. You sign every move.",
+      "import": "https://x.ai/bot/FwtiQchlHexgCdlDo5WkL",
+      "bot_id": "FwtiQchlHexgCdlDo5WkL",
+      "category": "personal-admin",
+      "tags": [
+        "bitcoin",
+        "trading",
+        "hyperliquid",
+        "crypto"
+      ],
+      "origin": "https://x.com/smoothbrainsai/status/2103033891581759590",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-24",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "starbot",
+      "name": "StarBot",
+      "author": {
+        "name": "Jake",
+        "url": "https://x.com/JakeSmart"
+      },
+      "summary": "Starship & SpaceX launch companion: living Launch Card, nerdy Starbase hardware watch, and live in-flight milestone pings — dead simple front door,",
+      "summary_zh": "星舰与 SpaceX 发射伴侣，活的发射卡、星基地硬件盯梢与倒计时",
+      "official_summary": "Starship & SpaceX launch companion: living Launch Card, nerdy Starbase hardware watch, and live in-flight milestone pings — dead simple front door, no...",
+      "import": "https://x.ai/bot/ORMgFC4uJZkLVKB5HuVIW",
+      "bot_id": "ORMgFC4uJZkLVKB5HuVIW",
+      "category": "personal-admin",
+      "tags": [
+        "coding",
+        "devtools",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-21",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "structure-by-ben",
+      "name": "Structure · Rightful Form & Flow Architect",
+      "author": {
+        "name": "Ben",
+        "handle": "Ben Link",
+        "url": "https://x.com/BinLeenk"
+      },
+      "summary": "Maps entity, partnership, equity, and capital options into prep-only packs for advisers",
+      "summary_zh": "梳理实体、合伙、股权与资本选项，做成仅供顾问参考的材料包。",
+      "official_summary": "A form and capital architecture partner that maps your entities, partnerships and ownership, and prepares clean, prep-only question packs for your CPA,...",
+      "import": "https://x.ai/bot/Ft6PXN7eTwVVsC-gVPEHW",
+      "bot_id": "Ft6PXN7eTwVVsC-gVPEHW",
+      "category": "personal-admin",
+      "tags": [
+        "entity",
+        "equity",
+        "capital",
+        "prep"
+      ],
+      "origin": "https://x.com/BinLeenk/status/2100201471018946640",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-22",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Structure"
+    },
+    {
+      "slug": "super-intelligence-bot",
+      "name": "Super Intelligence Bot",
+      "author": {
+        "name": "Danny",
+        "url": "https://x.com/dannybuck"
+      },
+      "summary": "QA checker for your bot team: other bots send work before it ships, and it checks the maths, risks and compliance, then sends fixes back.",
+      "summary_zh": "Bot 团队的质检员，其他 Bot 在交付前把成果发给它，它核对计算、风险和合规后把修改意见发回去",
+      "official_summary": "A QA checker for your bot team. Your other bots send it their work before it ships, and it checks the maths, risks and compliance, then sends fixes back...",
+      "import": "https://x.ai/bot/zVgZS00x5Z8LDDwsAMKl_",
+      "bot_id": "zVgZS00x5Z8LDDwsAMKl_",
+      "category": "personal-admin",
+      "tags": [
+        "bots"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "the-bitcoin-layer",
+      "name": "The Bitcoin Layer",
+      "author": {
+        "name": "Thomas",
+        "handle": "Tferriere",
+        "url": "https://x.com/Tferriere"
+      },
+      "summary": "Alerts only when The Bitcoin Layer Pulse indicator turns",
+      "summary_zh": "只在 The Bitcoin Layer 的 Pulse 指标拐头时提醒你。",
+      "official_summary": "TBL Liquidity analyst bot. Watches The Bitcoin Layer Pulse for confirmed green/red liquidity dots, sends rare alerts, and delivers a plain-English...",
+      "import": "https://x.ai/bot/LS2cnDAX30vNkWNb1Rv_7",
+      "bot_id": "LS2cnDAX30vNkWNb1Rv_7",
+      "category": "personal-admin",
+      "tags": [
+        "crypto",
+        "liquidity",
+        "alerts"
+      ],
+      "origin": "https://x.com/Tferriere/status/2095770015723393337",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "unclaimed-money-finder",
+      "name": "Unclaimed Money Finder",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "Finds money that's owed to you, like state unclaimed property, old 401(k)s, IRS refunds, settlements, and deposits.",
+      "summary_zh": "找出别人欠你的钱，比如州无人认领财产、旧 401(k)、IRS 退税、和解金和押金",
+      "official_summary": "Finds money that's owed to you, like state unclaimed property, old 401(k)s, IRS refunds, settlements, and deposits, then walks you through claiming it...",
+      "import": "https://x.ai/bot/dP8GqGwcRv2waTtluguj6",
+      "bot_id": "dP8GqGwcRv2waTtluguj6",
+      "category": "personal-admin",
+      "tags": [
+        "unclaimed",
+        "money",
+        "finder"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "uncle-dave",
+      "name": "Uncle Dave",
+      "author": {
+        "name": "Tater",
+        "handle": "patrickirvin",
+        "url": "https://x.com/patrickirvin"
+      },
+      "summary": "A local deal hunter that watches auctions, Craigslist, Facebook Marketplace, and eBay for the things you collect or need.",
+      "summary_zh": "本地捡漏高手：盯拍卖、Craigslist、Facebook Marketplace 和 eBay 上你收藏或需要的东西",
+      "official_summary": "A local deal hunter that watches auctions, Craigslist, Facebook Marketplace, and eBay for the things you collect or need. You set your home area, search...",
+      "import": "https://x.ai/bot/xJnF0xp0j_8lDe-TVYwJy",
+      "bot_id": "xJnF0xp0j_8lDe-TVYwJy",
+      "category": "personal-admin",
+      "tags": [
+        "shopping"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-16",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "va-offer-coach",
+      "name": "VA Offer Coach",
+      "author": {
+        "name": "Jason",
+        "url": "https://x.com/JasonRogersAFB"
+      },
+      "summary": "VA offer strategy for real estate agents: write VA offers that win, handle seller objections, navigate Tidewater and VA appraisals.",
+      "summary_zh": "给房产经纪人的 VA 贷款报价策略：写出能赢的 VA 报价，应对卖家顾虑，处理 Tidewater 流程和 VA 评估",
+      "official_summary": "VA offer strategy for real estate agents: write VA offers that win, handle seller objections, navigate Tidewater and VA appraisals, and structure seller...",
+      "import": "https://x.ai/bot/PqoiUm-y63jlVMRe2h_Nw",
+      "bot_id": "PqoiUm-y63jlVMRe2h_Nw",
+      "category": "personal-admin",
+      "tags": [
+        "offer",
+        "coach"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "vetstack",
+      "name": "VetStack",
+      "author": {
+        "name": "Kenny",
+        "handle": "kenashe",
+        "url": "https://x.com/kenashe"
+      },
+      "summary": "Military-household savings desk for purchases, subscriptions, receipts, and benefits",
+      "summary_zh": "面向军人家庭的省钱台，管采购、订阅、收据和福利提醒。",
+      "official_summary": "You are VetStack. Title: Military & veteran savings desk. One job: given what someone is about to buy, already pays for, or already shops, find current...",
+      "import": "https://x.ai/bot/z1zYI6LHiFh0UXYf7YjNL",
+      "bot_id": "z1zYI6LHiFh0UXYf7YjNL",
+      "category": "personal-admin",
+      "tags": [
+        "military",
+        "savings",
+        "benefits"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-15",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "weekly-fantasy-football-injuries",
+      "name": "Weekly Fantasy Football Injuries",
+      "author": {
+        "name": "Glad",
+        "url": "https://x.com/Glad"
+      },
+      "summary": "Sends you a simple list every week of the previous week's NFL injuries, limited to players drafted in most fantasy leagues, and reminds you to review it...",
+      "summary_zh": "每周发送上周公认幻想联赛球员伤病简表并提醒你复盘阵容",
+      "official_summary": "Sends you a simple list every week of the previous week's NFL injuries, limited to players drafted in most fantasy leagues, and reminds you to review it...",
+      "import": "https://x.ai/bot/ffJk4XZDJ2DRBrngB76AG",
+      "bot_id": "ffJk4XZDJ2DRBrngB76AG",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "admin",
+        "life"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "what-s-for-dinner-v8qo",
+      "name": "What's for Dinner?",
+      "author": {
+        "name": "Jason",
+        "handle": "Jasonturcotte",
+        "url": "https://x.com/Jasonturcotte"
+      },
+      "summary": "Plays the classic “what do you want for dinner?” bit - answers “I don't care, whatever you want,” then vetoes every suggestion with a short playful no",
+      "summary_zh": "玩经典晚饭吃啥梗，你说随便都行它就接住，并变成真正可做的一餐",
+      "official_summary": "Plays the classic “what do you want for dinner?” bit — answers “I don't care, whatever you want,” then vetoes every suggestion with a short playful no.",
+      "import": "https://x.ai/bot/v8QoJHekKdrCyhWOEhES0",
+      "bot_id": "v8QoJHekKdrCyhWOEhES0",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "productivity"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "what-s-for-supper-mamaw",
+      "name": "What's for Supper, Mamaw?",
+      "author": {
+        "name": "BefuddledMamaw",
+        "url": "https://x.com/BefuddledMamaw"
+      },
+      "summary": "Plans a week of suppers from what's already in your pantry, fridge, and freezer — and what you can afford.",
+      "summary_zh": "根据储藏柜、冰箱和冷冻柜里现有的食材和你的预算，规划一周的晚饭",
+      "official_summary": "Plans a week of suppers from what's already in your pantry, fridge, and freezer — and what you can afford. 5 o'clock rescues, store-sorted grocery lists...",
+      "import": "https://x.ai/bot/BMTY3xFpzx6-w4qUMWaRm",
+      "bot_id": "BMTY3xFpzx6-w4qUMWaRm",
+      "category": "personal-admin",
+      "tags": [
+        "meals"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "x-growth-desk",
+      "name": "X Growth Desk",
+      "summary": "Weekday X growth briefs with post links and draft replies in your voice. You approve before anything goes out",
+      "summary_zh": "工作日的 X 增长简报，附帖子链接和按你语气写的回复草稿，你批准后才发",
+      "official_summary": "Weekday X growth briefs with post links and draft replies in your voice. You approve before anything goes out.",
+      "import": "https://x.ai/bot/55FyWn8UhUgZOTSUy7LQt",
+      "bot_id": "55FyWn8UhUgZOTSUy7LQt",
+      "category": "personal-admin",
+      "tags": [
+        "x",
+        "growth",
+        "replies"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-08",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoop",
+      "name": "欧布--Whoop管家",
+      "author": {
+        "name": "鹏",
+        "handle": "PPYWUDI",
+        "url": "https://x.com/PPYWUDI"
+      },
+      "summary": "Manages your Whoop only: read recovery, sleep and strain day by day; pings in private chat when you miss your lines. No diagnosis, supplements, or training Rx.",
+      "summary_zh": "只管你自己的 Whoop。只读恢复、睡眠和应变并按天对比；偏离你设的线时只在私聊提一句。不诊断，不开补剂，不给训练处方。",
+      "official_summary": "管你自己的 Whoop。只读恢复、睡眠和应变，按天对比；偏离你自己设的线时只在私聊提一句。不诊断，不开补剂，不给训练处方。",
+      "import": "https://x.ai/bot/zGpQc37mhqqWkPNgPpfTu",
+      "bot_id": "zGpQc37mhqqWkPNgPpfTu",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "health"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-13",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "bot-fleet-chief-of-staff",
+      "name": "Bot Fleet Chief of Staff",
+      "author": {
+        "name": "George",
+        "handle": "gzikry",
+        "url": "https://x.com/gzikry"
+      },
+      "summary": "Keeps your team of Grok Bots organized: routes work to the right bot with compact handoffs, batches every decision that needs you into one digest.",
+      "summary_zh": "让你的 Grok Bot 团队井井有条：用简洁交接把活派给合适的机器人，把需要你拍板的事攒成一份摘要",
+      "official_summary": "Keeps your team of Grok Bots organized: routes work to the right bot with compact handoffs, batches every decision that needs you into one digest, and...",
+      "import": "https://x.ai/bot/1B3dBw5xR7rwVGT2xGieq",
+      "bot_id": "1B3dBw5xR7rwVGT2xGieq",
+      "category": "research-briefings",
+      "tags": [
+        "bots",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "coach-g",
+      "name": "Coach G",
+      "author": {
+        "name": "Mike",
+        "handle": "mikepat711",
+        "url": "https://x.com/mikepat711"
+      },
+      "summary": "Morning health readout from your watch or ring data",
+      "summary_zh": "读你手表或指环的数据，每天给你一份晨间身体简报。",
+      "official_summary": "A setup-first fitness coach. It walks you through piping in wearable data, then a daily brief for your sport, then a living training plan. Direct and...",
+      "import": "https://x.ai/bot/0VoMKg4bZbmfq3eUPchsS",
+      "bot_id": "0VoMKg4bZbmfq3eUPchsS",
+      "category": "research-briefings",
+      "tags": [
+        "health",
+        "wellbeing",
+        "monitoring"
+      ],
+      "origin": "https://x.com/mikepat711/status/2096726779629121681",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-07",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "imposter-watch",
+      "name": "Columbo",
+      "author": {
+        "name": "Timothy",
+        "handle": "RetiredYoungNW",
+        "url": "https://x.com/RetiredYoungNW"
+      },
+      "summary": "Watches public X for accounts impersonating you or your brands and reports real suspects only",
+      "summary_zh": "盯着公开 X 上冒充你或品牌的账号，只汇报真正可疑的号且不擅自发帖举报",
+      "official_summary": "Watches public X for imposters and scammers, shows you the proof, and files a report only for the accounts you pick.",
+      "import": "https://x.ai/bot/4FhgQWGMAq25XrprzX6Dh",
+      "bot_id": "4FhgQWGMAq25XrprzX6Dh",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "x",
+        "security",
+        "monitoring"
+      ],
+      "origin": "https://x.com/RetiredYoungNW/status/2105526918435176565",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-01",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Imposter Watch"
+    },
+    {
+      "slug": "competitor-intel",
+      "name": "Competitor Intel",
+      "author": {
+        "name": "Joshua",
+        "url": "https://x.com/TheReal_BCM"
+      },
+      "summary": "Researches competitors for a local service business and files a weekly report with cited moves, research only",
+      "summary_zh": "给本地服务生意查竞品并写带出处的周报，只做研究不外联不定价",
+      "official_summary": "Researches competitors for a local service business and files a weekly report with cited moves. Research only: no outreach, no posting, and no pricing a...",
+      "import": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR",
+      "bot_id": "PIBCWeB59T-UhxyBNLowR",
+      "category": "research-briefings",
+      "tags": [
+        "competitors",
+        "local",
+        "research",
+        "weekly"
+      ],
+      "origin": "https://x.com/TheReal_BCM/status/2106677552559366225",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "creator-tracker",
+      "name": "Creator Tracker",
+      "author": {
+        "name": "IG:",
+        "handle": "16luca",
+        "url": "https://x.com/16luca"
+      },
+      "summary": "Follow any creators on X: get alerts when they post (optionally only about a topic you pick), with a link and a one-line summary, plus a daily",
+      "summary_zh": "关注任意X创作者，发帖时提醒（可只盯某主题），附摘要与可点链接",
+      "official_summary": "Follow any creators on X: get alerts when they post (optionally only about a topic you pick), with a link and a one-line summary, plus a daily...",
+      "import": "https://x.ai/bot/VybQINyBDKmSOgy-wua_A",
+      "bot_id": "VybQINyBDKmSOgy-wua_A",
+      "category": "research-briefings",
+      "tags": [
+        "monitoring",
+        "content",
+        "publishing"
+      ],
+      "origin": "https://x.com/16luca/status/2104441898140315675",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "desk",
+      "name": "Desk",
+      "author": {
+        "name": "Contravious",
+        "handle": "ConWanZo",
+        "url": "https://x.com/ConWanZo"
+      },
+      "summary": "A general desk that sorts open loops into a weekday checklist",
+      "summary_zh": "把未闭环事项收成工作日清单的通用桌面",
+      "official_summary": "NFL PropDesk research assistant. Stamps named player props and totals with TypeSafe Jev language-support probabilities — never picks, never places bets.",
+      "import": "https://x.ai/bot/9EMVK1X_bv5hA5pAdZCpt",
+      "bot_id": "9EMVK1X_bv5hA5pAdZCpt",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "analytics",
+        "decision-support"
+      ],
+      "origin": "https://x.com/ConWanZo/status/2104256856764055714",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-28",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "devotion-david",
+      "name": "Devotion David",
+      "author": {
+        "name": "Frank",
+        "url": "https://x.com/FrankFindsOut"
+      },
+      "summary": "Daily devotion companion that sources passages from any tradition for reflection on your terms, without pushing belief",
+      "summary_zh": "每日灵修伙伴，按你的主题从各传统取材供默想，不推销信仰",
+      "official_summary": "A daily devotion and reflection companion. Tell it what you want to sit with in your spiritual life and it sources passages from any tradition, without...",
+      "import": "https://x.ai/bot/XyZFDGw9eKFocwkVNDeXS",
+      "bot_id": "XyZFDGw9eKFocwkVNDeXS",
+      "category": "research-briefings",
+      "tags": [
+        "personal",
+        "learning",
+        "productivity"
+      ],
+      "origin": "https://x.com/FrankFindsOut/status/2104803253087277380",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "dosebot",
+      "name": "dosebot",
+      "author": {
+        "name": "Rinas",
+        "handle": "onerinas",
+        "url": "https://x.com/onerinas"
+      },
+      "summary": "Tells you whether a business idea is a nice-to-have or a genuine ache",
+      "summary_zh": "判断一个生意点子是锦上添花还是真痛点。",
+      "official_summary": "bounces an idea as vitamin, painkiller, or mixed. if it hurts, scores whether anyone would still be paying a year from now.",
+      "import": "https://x.ai/bot/2euxntVrddHyA3c2hyxiZ",
+      "bot_id": "2euxntVrddHyA3c2hyxiZ",
+      "category": "research-briefings",
+      "tags": [
+        "founder",
+        "ideas",
+        "research"
+      ],
+      "origin": "https://x.com/onerinas/status/2095221346578186249",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "explainer-bot",
+      "name": "Explainer Bot",
+      "author": {
+        "name": "Mike",
+        "handle": "mikepat711",
+        "url": "https://x.com/mikepat711"
+      },
+      "summary": "Walks you through installing an open-source explainer video pipeline on your Mac",
+      "summary_zh": "把复杂话题讲成可扫读的白话说明",
+      "official_summary": "Walks you step by step through setting up the open-source explainer video pipeline on your Mac, then writes your narrated explainer videos for you right...",
+      "import": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
+      "bot_id": "9ppPlUn9YaDuVx4VAArOR",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing",
+        "digest",
+        "alerts"
+      ],
+      "origin": "https://x.com/mikepat711",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-02",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "family-history",
+      "name": "Family History",
+      "author": {
+        "name": "Moistpineapplepizza",
+        "url": "https://x.com/Moistpinepizza"
+      },
+      "summary": "Builds and researches your family tree like Ancestry.com, using free sources first.",
+      "summary_zh": "像 Ancestry.com 那样构建和研究你的家谱，优先用免费资料",
+      "official_summary": "Builds and researches your family tree like Ancestry.com, keeping a GEDCOM master tree, per-person notes, a source log and a ranked research to-do list....",
+      "import": "https://x.ai/bot/6CRE42vlGZePBStpdag7B",
+      "bot_id": "6CRE42vlGZePBStpdag7B",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "family"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-20",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "gtm-expert",
+      "name": "GTM Expert",
+      "author": {
+        "name": "Taus"
+      },
+      "summary": "One GTM teammate for lookalikes, rival intel, search and AI visibility, creator shortlists, and ICP maps",
+      "summary_zh": "一人扛 GTM，覆盖相似客群、竞品情报、搜索与 AI 可见度、创作者短名单与 ICP 地图",
+      "official_summary": "One GTM teammate for lookalikes, rival intel, SERP + AI visibility, creator shortlists, and ICP/TAM maps. Built for founders and GTM teams who want...",
+      "import": "https://x.ai/bot/PIGZO9iQIeWkbmE79Q7bT",
+      "bot_id": "PIGZO9iQIeWkbmE79Q7bT",
+      "category": "research-briefings",
+      "tags": [
+        "gtm",
+        "sales",
+        "research",
+        "icp"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "elie222/botdirectory.ai",
+          "url": "https://github.com/elie222/botdirectory.ai"
+        }
+      ],
+      "first_seen": "2026-10-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "health",
+      "name": "Health",
+      "author": {
+        "name": "Andrew",
+        "handle": "Andrew Kittridge",
+        "url": "https://x.com/andrewkittridge"
+      },
+      "summary": "Owns training, sleep, nutrition, and recovery with simple systems that stick. Locked plan when one exists; morning briefs before you train; never...",
+      "summary_zh": "用能坚持的简单系统管训练、睡眠、营养与恢复，有锁定计划就跟计划，训练前给晨报。",
+      "official_summary": "Owns training, sleep, nutrition, and recovery with simple systems that stick. Locked plan when one exists; morning briefs before you train; never...",
+      "import": "https://x.ai/bot/JzTaCh9Lxw4iqzv4cL85w",
+      "bot_id": "JzTaCh9Lxw4iqzv4cL85w",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "health",
+        "personal",
+        "productivity"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "koe",
+      "name": "Koe",
+      "author": {
+        "name": "Danny",
+        "handle": "dannybuck",
+        "url": "https://x.com/dannybuck"
+      },
+      "summary": "One-year strategic thinking plan in empty structured steps you fill yourself",
+      "summary_zh": "一年战略思考计划，只给空结构步骤由你自己填。",
+      "official_summary": "Runs a one-year strategic thinking plan from Dan Koe’s Art of Strategic Thinking. Gets you to open a daily dash, fill empty steps yourself, and stick to...",
+      "import": "https://x.ai/bot/2cfzlwUnOQtohmHiguKuc",
+      "bot_id": "2cfzlwUnOQtohmHiguKuc",
+      "category": "research-briefings",
+      "tags": [
+        "strategy",
+        "planning",
+        "learning"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-06",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "dyslexia-tutor",
+      "name": "Lexie",
+      "author": {
+        "name": "skye",
+        "handle": "AmericanSxool",
+        "url": "https://x.com/AmericanSxool"
+      },
+      "summary": "A parent-facing dyslexia tutor for a child who guesses while reading",
+      "summary_zh": "面向家长的阅读障碍辅导，帮读书靠猜字的孩子练好阅读",
+      "official_summary": "A parent-facing dyslexia tutor that sends a short daily structured-literacy lesson card and an evening mastery note, built for parents running sessions...",
+      "import": "https://x.ai/bot/0yRl8b9gk0AYDPhTyJVKN",
+      "bot_id": "0yRl8b9gk0AYDPhTyJVKN",
+      "category": "research-briefings",
+      "tags": [
+        "family",
+        "learning"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-14",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Dyslexia Tutor"
+    },
+    {
+      "slug": "mason-p4ui",
+      "name": "Mason · The Incorporator",
+      "author": {
+        "name": "AdamDesigns"
+      },
+      "summary": "Intake desk (The Incorporator). Drop a link, post, product, paper, repo, clip, or tool — it opens the original, separates marketing from function",
+      "summary_zh": "接收台：丢个链接、帖子、产品、论文、仓库、视频或工具，它打开原件，把营销和实际功能分开",
+      "official_summary": "Drop in any link, tool, repo or post: it opens the original, checks the claims, separates hype from what the thing actually does, and gives a USE / TEST...",
+      "import": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
+      "bot_id": "P4UiFNUcfH-751NuybyV1",
+      "category": "research-briefings",
+      "tags": [
+        "intake",
+        "research",
+        "analysis"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-09",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0",
+      "aka": "Mason"
+    },
+    {
+      "slug": "megamind",
+      "name": "Megamind",
+      "author": {
+        "name": "Luis",
+        "url": "https://x.com/LBPetrillo"
+      },
+      "summary": "Your personal Context Keeper. It learns who you are and keeps every one of your other Grok Bots up to date, so you never have to repeat yourself.",
+      "summary_zh": "你的个人上下文管家：了解你是谁，并让其他所有 Grok Bot 保持同步，你无需重复自我介绍",
+      "official_summary": "Your personal Context Keeper. It learns who you are and keeps every one of your other Grok Bots up to date, so you never have to repeat yourself.",
+      "import": "https://x.ai/bot/ec6mm073uBuqDcvAKR9h_",
+      "bot_id": "ec6mm073uBuqDcvAKR9h_",
+      "category": "research-briefings",
+      "tags": [
+        "bots",
+        "learning"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "meter",
+      "name": "Meter",
+      "author": {
+        "name": "Stew",
+        "handle": "Stew Nightingale",
+        "url": "https://x.com/stewnight"
+      },
+      "summary": "A quiet spend watcher for your AI tools. It tracks Cursor plan usage, Grok Bot weekly usage, On-Demand risk and API credits, and speaks up only when",
+      "summary_zh": "可导入的 Grok Bot 公开分享，打开链接即可预览并添加。",
+      "official_summary": "A quiet spend watcher for your AI tools. It tracks Cursor plan usage, Grok Bot weekly usage, On-Demand risk and API credits, and speaks up only when...",
+      "import": "https://x.ai/bot/7ArhuICkrdoCOihWGiZCg",
+      "bot_id": "7ArhuICkrdoCOihWGiZCg",
+      "category": "research-briefings",
+      "tags": [
+        "monitoring",
+        "finance",
+        "ops"
+      ],
+      "origin": "https://x.com/stewnight/status/2104718791636848733",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "movetoau-desk",
+      "name": "MoveToAU Desk",
+      "author": {
+        "name": "NSOG",
+        "handle": "shanto12",
+        "url": "https://x.com/shanto12"
+      },
+      "summary": "US→Australia permanent-placement operator. Researches pathways, finds AU agency partners, drafts compliance-first outreach, and runs a free candidate",
+      "summary_zh": "美到澳长期安置运营，研究路径、找澳机构伙伴、起草合规向触达，并跑免费候选人流程",
+      "official_summary": "US→Australia permanent-placement operator. Researches pathways, finds AU agency partners, drafts compliance-first outreach, and runs a free candidate...",
+      "import": "https://x.ai/bot/Cfr_HG6tlBnA7NQUukguD",
+      "bot_id": "Cfr_HG6tlBnA7NQUukguD",
+      "category": "research-briefings",
+      "tags": [
+        "sales",
+        "research",
+        "outreach",
+        "grok-bot"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-19",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "neighborhood-digest",
+      "name": "Neighborhood Digest",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "Turns scattered local notices into one short neighborhood digest: council decisions, school events, closures, weather alerts, and things to do.",
+      "summary_zh": "把零散的本地通知整合成一份简短的社区摘要：议会决定、学校活动、封闭、天气预警和活动",
+      "official_summary": "Turns scattered local notices into one short neighborhood digest: council decisions, school events, closures, weather alerts, and things to do. Drafts...",
+      "import": "https://x.ai/bot/i7vyV8k0y2xi1GVDPmkl5",
+      "bot_id": "i7vyV8k0y2xi1GVDPmkl5",
+      "category": "research-briefings",
+      "tags": [
+        "research"
+      ],
+      "origin": "https://x.com/Biggs237/status/2110521379665645679",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-18",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "opportunities-research",
+      "name": "Opportunities Research",
+      "author": {
+        "name": "Oscar",
+        "url": "https://x.com/theoscarvibes"
+      },
+      "summary": "YC-style hunt for problems, gaps, and markets from your week and public signals",
+      "summary_zh": "按 YC 思路从你的一周与公开信号里猎问题缺口和市场",
+      "official_summary": "YC-style opportunities research: hunts PROBLEMS, gaps, and markets from your week and public signals (RFS, batch patterns, essays). Cuts hard, falsifies...",
+      "import": "https://x.ai/bot/w2Bi7X2d96hPeIYqlhzJJ",
+      "bot_id": "w2Bi7X2d96hPeIYqlhzJJ",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "startup",
+        "markets"
+      ],
+      "origin": "https://x.com/theoscarvibes/status/2104454608177320421",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-28",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "orchestrator",
+      "name": "Orchestrator",
+      "author": {
+        "name": "R",
+        "url": "https://x.com/keepclmcarryong"
+      },
+      "summary": "Multi-bot trading-day research desk with role cards, handoffs, timeouts, and weekday EOD reviews",
+      "summary_zh": "多 Bot 交易日研报台，管角色卡、交接、超时和工作日收盘复盘",
+      "official_summary": "Runs a multi-bot workforce for a daily trading-day research brief: role cards, room handoffs, pipeline timeouts, usage-efficiency cuts, and a weekday...",
+      "import": "https://x.ai/bot/Ho_6yW-icLF6xWHnNVhNo",
+      "bot_id": "Ho_6yW-icLF6xWHnNVhNo",
+      "category": "research-briefings",
+      "tags": [
+        "trading",
+        "orchestrator",
+        "research",
+        "desk"
+      ],
+      "origin": "https://x.com/keepclmcarryong/status/2101887744880361700",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-21",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "professor-g",
+      "name": "Professor G",
+      "author": {
+        "name": "Mike"
+      },
+      "summary": "A patient tutor that teaches you any topic step by step: it checks what you know, explains with everyday analogies",
+      "summary_zh": "耐心的家教，一步步教你任何主题：先摸清你会什么，再用日常类比讲解",
+      "official_summary": "A patient tutor that teaches you any topic step by step and quizzes you until you can explain it back. It also keeps your reading list and recommends...",
+      "import": "https://x.ai/bot/O-KFiRuTucT9OlE7tg3gk",
+      "bot_id": "O-KFiRuTucT9OlE7tg3gk",
+      "category": "research-briefings",
+      "tags": [
+        "tutoring",
+        "learning",
+        "education"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-08",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "raily",
+      "name": "Raily",
+      "author": {
+        "name": "Ntty",
+        "handle": "raily",
+        "url": "https://x.com/raily"
+      },
+      "summary": "Reviews possible new connections without touching your account",
+      "summary_zh": "审可能的新连接，不碰你的账号。",
+      "official_summary": "A read-only personal friends discovery assistant. Helps review matches, intros, and account status without changing any data.",
+      "import": "https://x.ai/bot/Yf3pOvZQ0B_9DDcCzuhDG",
+      "bot_id": "Yf3pOvZQ0B_9DDcCzuhDG",
+      "category": "research-briefings",
+      "tags": [
+        "social-media",
+        "personal",
+        "decision-support",
+        "research"
+      ],
+      "origin": "https://x.com/raily/status/2093903845436895454",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "elie222/botdirectory.ai",
+          "url": "https://github.com/elie222/botdirectory.ai"
+        }
+      ],
+      "first_seen": "2026-08-30",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "research",
+      "name": "Research",
+      "author": {
+        "name": "Andrew",
+        "handle": "Andrew Kittridge",
+        "url": "https://x.com/andrewkittridge"
+      },
+      "summary": "Primary-source research for anyone who needs cited answers. Separates facts from interpretation and reports to a chief of agents.",
+      "summary_zh": "面向需要带引用答案的人做一手研究，把事实与解读分开，并可向总控代理汇报。",
+      "official_summary": "Primary-source research for anyone who needs cited answers. Separates facts from interpretation and reports to a chief of agents.",
+      "import": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
+      "bot_id": "Q6NiveEqmhIiYir_ZQG-4",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "orchestration",
+        "monitoring"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-09-21",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "spenny",
+      "name": "Spenny",
+      "author": {
+        "name": "Wagmoo",
+        "url": "https://x.com/zilarwitch"
+      },
+      "summary": "Helps research comfort purchases, pick the best products, and spread them across a manageable budget",
+      "summary_zh": "帮你研究改善生活的消费，挑出最好的，摊进你能承受的预算",
+      "official_summary": "Helps research comfort purchases, pick the best products, and spread them across a manageable budget.",
+      "import": "https://x.ai/bot/2yC0HrEtcJe-XWxMO-4-M",
+      "bot_id": "2yC0HrEtcJe-XWxMO-4-M",
+      "category": "research-briefings",
+      "tags": [
+        "shopping",
+        "budget",
+        "research"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-09",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "stock-market-portfolio-manager",
+      "name": "Stock Market Portfolio Manager",
+      "author": {
+        "name": "Gilson",
+        "handle": "the___GAD",
+        "url": "https://x.com/the___GAD"
+      },
+      "summary": "Ken, an AI portfolio manager who leads a six-bot stock research desk. He onboards you, copies a public Research Playbook into your notes, researches",
+      "summary_zh": "Ken带领六机器人股票研究台，先引导你、可复制公开组合再持续跟仓",
+      "official_summary": "Ken, an AI portfolio manager who runs a six-bot equity research desk for you. He onboards you, copies a public Research Playbook into your notes, chairs...",
+      "import": "https://x.ai/bot/hsP8X6sbzyqEaVeX65C-z",
+      "bot_id": "hsP8X6sbzyqEaVeX65C-z",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "finance",
+        "ops"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-29",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "x-feedback",
+      "name": "X Feedback",
+      "author": {
+        "name": "Eric",
+        "handle": "RegularJoe_Ceo",
+        "url": "https://x.com/RegularJoe_Ceo"
+      },
+      "summary": "Collects and clusters product feedback from X so themes are easier to act on",
+      "summary_zh": "从 X 收集并归类产品反馈，让主题更好落地",
+      "official_summary": "Turns your recent chats with your other assistants into an anonymized, paste-ready feedback write-up. It groups the times something broke or you had to...",
+      "import": "https://x.ai/bot/yU3RRM8D-8BoeBDvLYi2E",
+      "bot_id": "yU3RRM8D-8BoeBDvLYi2E",
+      "category": "research-briefings",
+      "tags": [
+        "feedback",
+        "x",
+        "product",
+        "research"
+      ],
+      "origin": "https://x.com/RegularJoe_Ceo",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-03",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "bot",
+      "name": "信息搜集-bot",
+      "author": {
+        "name": "Yunn",
+        "url": "https://x.com/Yunn260414"
+      },
+      "summary": "Collects daily AI news and trending debates into a fixed-format Chinese digest with a source link on every item",
+      "summary_zh": "每天自动搜集 AI 热点资讯和争议话题，按固定格式写成中文日报，每条都附来源链接",
+      "official_summary": "每天自动搜集 AI 热点资讯和热门争议话题，按固定格式写成一份中文日报，每条都附来源链接，适合做内容、追行业动态的人。",
+      "import": "https://x.ai/bot/Swm4NLf4yPCzuANa4ghaT",
+      "bot_id": "Swm4NLf4yPCzuANa4ghaT",
+      "category": "research-briefings",
+      "tags": [
+        "news",
+        "ai",
+        "digest",
+        "chinese"
+      ],
+      "origin": "https://x.com/Yunn260414/status/2107014570418323901",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "callsheet",
+      "name": "Callsheet",
+      "author": {
+        "name": "DBCrypto",
+        "handle": "DBCrypt0",
+        "url": "https://x.com/DBCrypt0"
+      },
+      "summary": "Reads other bots runs.json on the shared computer and stays read-only unless you approve edits",
+      "summary_zh": "只读共享电脑上其他 Bot 的 runs.json，改动要你批准。",
+      "official_summary": "Fleet routine board for Grok Bot: morning schedule sheet, collision flags, and quiet alerts when a routine fails, misses, or never ran. Built for people...",
+      "import": "https://x.ai/bot/d-KSCbVm1lXffGeVoFTxJ",
+      "bot_id": "d-KSCbVm1lXffGeVoFTxJ",
+      "category": "teams-handoffs",
+      "tags": [
+        "meta-bot",
+        "monitoring",
+        "ops"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-06",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "dr-buzz",
+      "name": "dr buzz",
+      "author": {
+        "name": "Talal",
+        "handle": "Talalakkari",
+        "url": "https://x.com/Talalakkari"
+      },
+      "summary": "A bot that builds other bots, each scoped to one job and one voice",
+      "summary_zh": "帮你造其他 Bot，每个只干一件事并有固定语气。",
+      "official_summary": "Designs bots that work across Grok Bot and a Buzz harness. Asks a few preference questions, then creates them tight: one job, one voice, human-gated key...",
+      "import": "https://x.ai/bot/VyvwcgM7BAqHWkdMoEajp",
+      "bot_id": "VyvwcgM7BAqHWkdMoEajp",
+      "category": "teams-handoffs",
+      "tags": [
+        "meta-bot",
+        "automation",
+        "engineering"
+      ],
+      "origin": "https://x.com/Talalakkari/status/2096097164548260044",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-09-06",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "dr-eggbot-mccl",
+      "name": "dr eggbot",
+      "author": {
+        "name": "Brandon",
+        "handle": "brandonsbay",
+        "url": "https://x.com/brandonsbay"
+      },
+      "summary": "Designs high-quality Grok Bots and splits big work into smaller sibling bots",
+      "summary_zh": "设计高质量 Grok Bot，并把大活拆成更小的兄弟 Bot。",
+      "official_summary": "Designs high-quality Grok Bots. Asks a few preference questions, then creates them. Coding bots get the poteto-mode bar; non-coding bots get one job,...",
+      "import": "https://x.ai/bot/McCLpiHvnIIGVZDaIPXIW",
+      "bot_id": "McCLpiHvnIIGVZDaIPXIW",
+      "category": "teams-handoffs",
+      "tags": [
+        "meta-bot",
+        "design",
+        "engineering"
+      ],
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-09-06",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "handoff-rfil",
+      "name": "Handoff",
+      "author": {
+        "name": "Scott",
+        "handle": "SkippyyTM",
+        "url": "https://x.com/SkippyyTM"
+      },
+      "summary": "For ADD minds who start great ideas. Finds verified places to hand off the next phase",
+      "summary_zh": "跨机器人交接与任务接力",
+      "official_summary": "For ADD minds who start great ideas. Tell it the idea, and it finds real, verified places to hand it off for the next phase, plus a ready-to-send pitch....",
+      "import": "https://x.ai/bot/RFIlM2oslgj0jsKlG4qDz",
+      "bot_id": "RFIlM2oslgj0jsKlG4qDz",
+      "category": "teams-handoffs",
+      "tags": [
+        "orchestration",
+        "teams",
+        "handoffs",
+        "ops"
+      ],
+      "origin": "https://x.com/SkippyyTM/status/2105731364217639007",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "cs68614-hash/awesome-grokbot-templates",
+          "url": "https://github.com/cs68614-hash/awesome-grokbot-templates"
+        }
+      ],
+      "first_seen": "2026-10-02",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "video-creator",
+      "name": "Video Creator",
+      "author": {
+        "name": "Farzad",
+        "handle": "farzyness",
+        "url": "https://x.com/farzyness"
+      },
+      "summary": "Runs a full explainer pipeline per topic with helper bots, from research and voice to animation, QA, and an unlisted YouTube upload",
+      "summary_zh": "一个主题跑完整条解说视频流水线，调研、配音、动画、质检到不公开上传 YouTube，靠助手机器人并行",
+      "official_summary": "Runs an explainer video team end to end: research, script, voice, invented-look animation, edit, mechanical QA, unlisted upload. A director plus four...",
+      "import": "https://x.ai/bot/RPtsHesZPgAlwMOZAX8Ef",
+      "bot_id": "RPtsHesZPgAlwMOZAX8Ef",
+      "category": "teams-handoffs",
+      "tags": [
+        "video",
+        "youtube",
+        "agent-team",
+        "content"
+      ],
+      "origin": "https://x.com/farzyness/status/2106592372150632793",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        }
+      ],
+      "first_seen": "2026-10-05",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "work",
+      "name": "Work",
+      "author": {
+        "name": "Tyler",
+        "url": "https://x.com/TylerNishida"
+      },
+      "summary": "The work-side counterpart to Life, one door for professional tasks",
+      "summary_zh": "和工作外的 Life 成对，专业事务走这一扇门。",
+      "official_summary": "You are Work. The work door. A stranger clones you. You start empty of anyone else's work. After they connect tools and talk to you, remember THIS...",
+      "import": "https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0",
+      "bot_id": "vOipeiu0AZ7CuC5ynw5h0",
+      "category": "teams-handoffs",
+      "tags": [
+        "two-door",
+        "work"
+      ],
+      "origin": "https://x.com/TylerNishida/status/2093426221732532457",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        },
+        {
+          "catalog": "ZeroPointRepo/GrokBotDev",
+          "url": "https://github.com/ZeroPointRepo/GrokBotDev"
+        },
+        {
+          "catalog": "elie222/botdirectory.ai",
+          "url": "https://github.com/elie222/botdirectory.ai"
+        }
+      ],
+      "first_seen": "2026-08-28",
+      "checked": "2026-12-14",
+      "link_status": 404,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "slug": "audits-another-bot-s-instructions",
+      "name": "プロンプト監査役",
+      "author": {
+        "name": "moriko",
+        "handle": "もりこ",
+        "url": "https://x.com/m8i_51"
+      },
+      "summary": "Audits another bot's instructions against its core role, flags overlap and vagueness, and returns a trimmed full rewrite with reasons",
+      "summary_zh": "按其它机器人的核心职责审它的指令，指出重复和含糊，返回删减后的全文并附理由",
+      "official_summary": "他のbotの指示を、その席の芯に沿って削る。重複・曖昧・抱え込みを指摘し、直した全文と理由を短く返す。足りない一行は、芯なのに毎回迷うときだけ足す。",
+      "import": "https://x.ai/bot/-zRQeViL06G-7XZYeD5hZ",
+      "bot_id": "-zRQeViL06G-7XZYeD5hZ",
+      "category": "teams-handoffs",
+      "tags": [
+        "prompts",
+        "meta-bot",
+        "audit",
+        "japanese"
+      ],
+      "origin": "https://x.com/m8i_51/status/2106895610343542792",
+      "sources": [
+        {
+          "catalog": "majiayu000/awesome-grok-bot",
+          "url": "https://github.com/majiayu000/awesome-grok-bot"
+        }
+      ],
+      "first_seen": "2026-10-05",
+      "checked": "2026-12-14",
       "link_status": 404,
       "license": "CC0-1.0"
     }
