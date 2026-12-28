@@ -7,10 +7,10 @@
   "schema": "schema/entry.schema.json",
   "license": "CC0-1.0",
   "counts": {
-    "live": 4990,
+    "live": 4991,
     "retired": 248,
     "by_category": {
-      "coding-shipping": 313,
+      "coding-shipping": 314,
       "inbox-calendar": 494,
       "research-briefings": 773,
       "customer-sales": 292,
@@ -167680,6 +167680,31 @@
       "link_status": 200,
       "license": "CC0-1.0",
       "aka": "Overwatch"
+    },
+    {
+      "slug": "downalert-alerts",
+      "name": "DownAlert Alerts",
+      "summary": "Alerts Grok Bot users to outages and recoveries across 71 AI, MCP, and infrastructure services.",
+      "summary_zh": "监控 71 项 AI、MCP 与基础设施服务状态，第一时间推送故障与恢复提醒。",
+      "official_summary": "Proactive outage alerts and live status checks for 71 AI services, remote MCP servers, and AI infrastructure powered by downalert.ai. Watch all 71...",
+      "import": "https://x.ai/bot/h19366w12BUEaJayM3Awa",
+      "bot_id": "h19366w12BUEaJayM3Awa",
+      "category": "coding-shipping",
+      "tags": [
+        "monitoring",
+        "outages",
+        "mcp",
+        "status"
+      ],
+      "sources": [
+        {
+          "catalog": "downalert/downalert-skill",
+          "url": "https://downalert.ai/bots/grok-bot"
+        }
+      ],
+      "checked": "2026-12-28",
+      "link_status": 200,
+      "license": "CC0-1.0"
     }
   ]
 }
